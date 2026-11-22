@@ -723,7 +723,7 @@ app.get('/api/sensei/limit/me', _requireAuth, async (req, res) => {
 // ════════════════════════════════════════ AI FEEDBACK (thumbs up/down) ════════════════════════════════════════
 
 app.post('/api/ai-feedback', _requireAuth, async (req, res) => {
-  const { feature, rating, response_excerpt, lang } = req.body;
+  const { feature, rating, response_excerpt, lang, question } = req.body;
   const userId = req.userId;
 
   const VALID_FEATURES = ['sensei', 'scouting', 'journal'];
@@ -741,10 +741,14 @@ app.post('/api/ai-feedback', _requireAuth, async (req, res) => {
   // slao ogroman proizvoljan string kroz ovo polje).
   const excerpt = typeof response_excerpt === 'string' ? response_excerpt.slice(0, 4000) : null;
 
+  // DODATAK (22.11.2026): pitanje korisnika (samo uz 'down' ocenu Sensei odgovora, vidi sendAiFeedback u
+  // index.html) - da se u dashboardu vidi na sta je odgovor bio lose ocenjen. Skraceno na 1000 znakova.
+  const q = (rating === 'down' && typeof question === 'string') ? question.slice(0, 1000) : null;
+
   try {
     await db.query(
-      'INSERT INTO ai_feedback (user_id, feature, rating, response_excerpt, lang) VALUES ($1, $2, $3, $4, $5)',
-      [userId, feature, rating, excerpt, lang || null]
+      'INSERT INTO ai_feedback (user_id, feature, rating, response_excerpt, lang, question) VALUES ($1, $2, $3, $4, $5, $6)',
+      [userId, feature, rating, excerpt, lang || null, q]
     );
     res.json({ success: true });
   } catch (err) { _sendServerError(res, err); }
@@ -1397,6 +1401,11 @@ const _SQL_EFFECTIVE_SOURCE = `(CASE WHEN ${_SQL_PLAY_ACTIVE} THEN subscription_
 // Idempotentna sema + jednokratni backfill pri startu servera (bezbedno ponavljati). Backfill
 // prebacuje postojece promo grant-ove (subscription_source='promo_code') u promo_premium_until.
 async function _ensurePromoSchema() {
+  try {
+    await db.query('ALTER TABLE ai_feedback ADD COLUMN IF NOT EXISTS question TEXT');
+  } catch (e) {
+    console.error('[schema] ai_feedback.question greska:', e.message);
+  }
   try {
     await db.query('ALTER TABLE users ADD COLUMN IF NOT EXISTS promo_premium_until TIMESTAMP');
     const bf = await db.query(
@@ -2978,7 +2987,7 @@ app.get('/api/admin/dashboard', adminLimiter, async (req, res) => {
         GROUP BY 1, 2 ORDER BY 1, 2
       `),
       ai_feedback_recent_negative: q(`
-        SELECT feature, response_excerpt, lang, created_at
+        SELECT feature, response_excerpt, question, lang, created_at
         FROM ai_feedback
         WHERE rating = 'down' AND created_at > now() - interval '30 days'
         ORDER BY created_at DESC LIMIT 50
