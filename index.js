@@ -726,7 +726,7 @@ app.post('/api/ai-feedback', _requireAuth, async (req, res) => {
   const { feature, rating, response_excerpt, lang, question } = req.body;
   const userId = req.userId;
 
-  const VALID_FEATURES = ['sensei', 'scouting', 'journal'];
+  const VALID_FEATURES = ['sensei', 'scouting', 'journal', 'progress'];
   const VALID_RATINGS = ['up', 'down'];
   if (!VALID_FEATURES.includes(feature)) {
     return res.status(400).json({ error: 'Nevalidan feature' });
@@ -1406,6 +1406,18 @@ async function _ensurePromoSchema() {
   } catch (e) {
     console.error('[schema] ai_feedback.question greska:', e.message);
   }
+  // DODATAK (26.11.2026, v1.19): evidencija AI analiza "Mesecni izvestaj o progresu" po korisniku i mesecu.
+  try {
+    await db.query(`CREATE TABLE IF NOT EXISTS progress_ai_usage (
+      user_id TEXT NOT NULL,
+      period_key VARCHAR(7) NOT NULL,
+      n INTEGER NOT NULL DEFAULT 0,
+      updated_at TIMESTAMP NOT NULL DEFAULT NOW(),
+      PRIMARY KEY (user_id, period_key)
+    )`);
+  } catch (e) {
+    console.error('[schema] progress_ai_usage greska:', e.message);
+  }
   try {
     await db.query('ALTER TABLE users ADD COLUMN IF NOT EXISTS promo_premium_until TIMESTAMP');
     const bf = await db.query(
@@ -1795,6 +1807,23 @@ app.post('/api/sensei/ask', aiLimiter, _requireAuth, _requireIntegrity, async (r
   // vrednost) radi kompatibilnosti sa starijim verzijama klijenta koje ne salju feature.
   const isScouting = feature === 'scouting';
   const isJournal = feature === 'journal';
+  // DODATAK (26.11.2026, v1.19): 'progress' = "Analiziraj moj napredak" (mesecni izvestaj). Samo Premium,
+  // vezano za ZAVRSEN mesec (period 'YYYY-MM'), najvise PROGRESS_AI_MAX_PER_PERIOD pokusaja po mesecu
+  // (1 uspesna analiza + rezerva za slucaj da odgovor stigne a klijent ga izgubi). Nema dnevnog brojaca.
+  const isProgress = feature === 'progress';
+  const PROGRESS_AI_MAX_PER_PERIOD = 2;
+  let progressPeriod = null;
+  if (isProgress) {
+    progressPeriod = typeof req.body.period === 'string' ? req.body.period : '';
+    if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(progressPeriod)) {
+      return res.status(400).json({ error: 'Nevalidan period' });
+    }
+    // Mesec mora biti zavrsen; tolerancija za vremenske zone (do UTC+14): gornja granica = "danas + 14h".
+    const _upperKey = new Date(Date.now() + 14 * 3600 * 1000).toISOString().slice(0, 7);
+    if (progressPeriod >= _upperKey) {
+      return res.status(400).json({ error: 'Mesec jos nije zavrsen' });
+    }
+  }
 
   // FIX (11.09.2026, security review): ranije se ovde koristio system.includes(potpis), sto
   // znaci da je bilo dovoljno da potpis postoji BILO GDE u stringu - napadac (sa validnim auth
@@ -1828,53 +1857,83 @@ app.post('/api/sensei/ask', aiLimiter, _requireAuth, _requireIntegrity, async (r
   // FOR UPDATE lock-om PRE poziva ka Anthropic-u - isti obrazac kao /api/promo/redeem. Ako
   // Anthropic poziv posle toga ipak ne uspe, rezervacija se vraca (decrement) da korisnik ne
   // izgubi pokusaj koji nije stvarno iskoristio.
-  const client = await db.connect();
   let reserved = false;
-  try {
-    await client.query('BEGIN');
-    const userResult = await client.query(
-      `SELECT ${counterColumn}, ${resetColumn}, subscription_tier, subscription_expires, promo_premium_until FROM users WHERE id = $1 FOR UPDATE`,
-      [userId]
-    );
-    if (userResult.rows.length === 0) {
-      await client.query('ROLLBACK');
-      return res.status(404).json({ error: 'Korisnik nije pronadjen' });
-    }
-    const user = userResult.rows[0];
-    const isPremium = _isPremiumActive(user);
-    let usedCount = user[counterColumn];
-
-    if (isPremium) {
-      const today = new Date().toDateString();
-      const lastReset = new Date(user[resetColumn]).toDateString();
-      if (today !== lastReset) {
-        await client.query(`UPDATE users SET ${counterColumn} = 0, ${resetColumn} = NOW() WHERE id = $1`, [userId]);
-        usedCount = 0;
+  if (isProgress) {
+    try {
+      const ur = await db.query('SELECT subscription_tier, subscription_expires, promo_premium_until FROM users WHERE id = $1', [userId]);
+      if (ur.rows.length === 0) return res.status(404).json({ error: 'Korisnik nije pronadjen' });
+      if (!_isPremiumActive(ur.rows[0])) {
+        return res.status(403).json({ error: 'Izvestaj o progresu je Premium funkcija', premiumRequired: true });
       }
+      const rr = await db.query(
+        `INSERT INTO progress_ai_usage (user_id, period_key, n) VALUES ($1, $2, 1)
+         ON CONFLICT (user_id, period_key) DO UPDATE SET n = progress_ai_usage.n + 1, updated_at = NOW()
+         WHERE progress_ai_usage.n < $3 RETURNING n`,
+        [userId, progressPeriod, PROGRESS_AI_MAX_PER_PERIOD]
+      );
+      if (rr.rows.length === 0) {
+        return res.status(429).json({ error: 'Analiza za ovaj mesec je vec napravljena', limit: PROGRESS_AI_MAX_PER_PERIOD, used: PROGRESS_AI_MAX_PER_PERIOD });
+      }
+      reserved = true;
+    } catch (err) {
+      return _sendServerError(res, err);
     }
-    // FIX 08.09.2026: ispravljeno da odgovara zvanicnom Terms of Use (Free/Premium tabela) -
-    // ranije se ovde koristio isti broj za Premium dnevni i Free lifetime limit po feature-u,
-    // sto je za Scouting bilo pogresno (davalo je Free korisnicima 5x doživotno umesto tacnih 3x).
-    // Vidi identican fix i identican komentar u GET /api/sensei/limit/me iznad - ta dva mesta
-    // MORAJU ostati usaglasena (limit/limit/me samo PRIKAZUJE koliko je ostalo, ovde se limit
-    // stvarno PRIMENJUJE - razlicite vrednosti izmedju njih bi znacile da korisnik vidi jedan
-    // broj a stvarno mu se dozvoljava drugi).
-    const limit = isPremium
-      ? (isJournal ? 3 : 5)                        // Premium: Sensei 5/dan, Scouting 5/dan, Journal 3/dan
-      : (isScouting ? 3 : (isJournal ? 3 : 5));    // Free: Sensei 5x, Scouting 3x, Journal 3x - doživotno
-    if (usedCount >= limit) {
-      await client.query('ROLLBACK');
-      return res.status(429).json({ error: 'Dostignut je limit pitanja', limit: limit, used: usedCount });
-    }
+  } else {
+    const client = await db.connect();
+    try {
+      await client.query('BEGIN');
+      const userResult = await client.query(
+        `SELECT ${counterColumn}, ${resetColumn}, subscription_tier, subscription_expires, promo_premium_until FROM users WHERE id = $1 FOR UPDATE`,
+        [userId]
+      );
+      if (userResult.rows.length === 0) {
+        await client.query('ROLLBACK');
+        return res.status(404).json({ error: 'Korisnik nije pronadjen' });
+      }
+      const user = userResult.rows[0];
+      const isPremium = _isPremiumActive(user);
+      let usedCount = user[counterColumn];
 
-    await client.query(`UPDATE users SET ${counterColumn} = ${counterColumn} + 1 WHERE id = $1`, [userId]);
-    await client.query('COMMIT');
-    reserved = true;
-  } catch (err) {
-    await client.query('ROLLBACK').catch(() => {});
-    return _sendServerError(res, err);
-  } finally {
-    client.release();
+      if (isPremium) {
+        const today = new Date().toDateString();
+        const lastReset = new Date(user[resetColumn]).toDateString();
+        if (today !== lastReset) {
+          await client.query(`UPDATE users SET ${counterColumn} = 0, ${resetColumn} = NOW() WHERE id = $1`, [userId]);
+          usedCount = 0;
+        }
+      }
+      // FIX 08.09.2026: ispravljeno da odgovara zvanicnom Terms of Use (Free/Premium tabela) -
+      // ranije se ovde koristio isti broj za Premium dnevni i Free lifetime limit po feature-u,
+      // sto je za Scouting bilo pogresno (davalo je Free korisnicima 5x doživotno umesto tacnih 3x).
+      // Vidi identican fix i identican komentar u GET /api/sensei/limit/me iznad - ta dva mesta
+      // MORAJU ostati usaglasena (limit/limit/me samo PRIKAZUJE koliko je ostalo, ovde se limit
+      // stvarno PRIMENJUJE - razlicite vrednosti izmedju njih bi znacile da korisnik vidi jedan
+      // broj a stvarno mu se dozvoljava drugi).
+      const limit = isPremium
+        ? (isJournal ? 3 : 5)                        // Premium: Sensei 5/dan, Scouting 5/dan, Journal 3/dan
+        : (isScouting ? 3 : (isJournal ? 3 : 5));    // Free: Sensei 5x, Scouting 3x, Journal 3x - doživotno
+      if (usedCount >= limit) {
+        await client.query('ROLLBACK');
+        return res.status(429).json({ error: 'Dostignut je limit pitanja', limit: limit, used: usedCount });
+      }
+
+      await client.query(`UPDATE users SET ${counterColumn} = ${counterColumn} + 1 WHERE id = $1`, [userId]);
+      await client.query('COMMIT');
+      reserved = true;
+    } catch (err) {
+      await client.query('ROLLBACK').catch(() => {});
+      return _sendServerError(res, err);
+    } finally {
+      client.release();
+    }
+  }
+
+  async function _releaseAiReservation() {
+    if (isProgress) {
+      await db.query('UPDATE progress_ai_usage SET n = GREATEST(n - 1, 0) WHERE user_id = $1 AND period_key = $2', [userId, progressPeriod]).catch(() => {});
+    } else {
+      await db.query(`UPDATE users SET ${counterColumn} = GREATEST(${counterColumn} - 1, 0) WHERE id = $1`, [userId]).catch(() => {});
+    }
   }
 
   try {
@@ -1958,13 +2017,13 @@ app.post('/api/sensei/ask', aiLimiter, _requireAuth, _requireIntegrity, async (r
 
     // Anthropic poziv nije uspeo - vrati rezervisano mesto nazad (korisnik ne gubi pokusaj)
     if (data.error && reserved) {
-      await db.query(`UPDATE users SET ${counterColumn} = GREATEST(${counterColumn} - 1, 0) WHERE id = $1`, [userId]).catch(() => {});
+      await _releaseAiReservation();
     }
 
     res.json(data);
   } catch (err) {
     if (reserved) {
-      await db.query(`UPDATE users SET ${counterColumn} = GREATEST(${counterColumn} - 1, 0) WHERE id = $1`, [userId]).catch(() => {});
+      await _releaseAiReservation();
     }
     _sendServerError(res, err);
   }
