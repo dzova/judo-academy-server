@@ -387,7 +387,7 @@
     "sr": {
       "q": "Kako se zove odeća za džudo?",
       "opts": [
-        "Džudogi (kimono)",
+        "Džudogi",
         "Karategi",
         "Kimono budo",
         "Trenerka"
@@ -398,7 +398,7 @@
     "en": {
       "q": "What is the judo uniform called?",
       "opts": [
-        "Judogi (kimono)",
+        "Judogi",
         "Karategi",
         "Budo kimono",
         "Tracksuit"
@@ -409,7 +409,7 @@
     "de": {
       "q": "Wie heißt die Judouniform?",
       "opts": [
-        "Judogi (Kimono)",
+        "Judogi",
         "Karategi",
         "Budo-Kimono",
         "Trainingsanzug"
@@ -420,7 +420,7 @@
     "fr": {
       "q": "Comment s'appelle la tenue de judo ?",
       "opts": [
-        "Judogi (kimono)",
+        "Judogi",
         "Karategi",
         "Budo kimono",
         "Survêtement"
@@ -431,7 +431,7 @@
     "es": {
       "q": "¿Cómo se llama el uniforme de judo?",
       "opts": [
-        "Judogi (kimono)",
+        "Judogi",
         "Karategi",
         "Kimono de budo",
         "Chándal"
@@ -442,7 +442,7 @@
     "it": {
       "q": "Come si chiama l'uniforme del judo?",
       "opts": [
-        "Judogi (kimono)",
+        "Judogi",
         "Karategi",
         "Budo kimono",
         "Tuta"
@@ -453,7 +453,7 @@
     "pt": {
       "q": "Como se chama o uniforme de judô?",
       "opts": [
-        "Judogi (kimono)",
+        "Judogi",
         "Karategi",
         "Kimono de budo",
         "Agasalho"
@@ -464,7 +464,7 @@
     "ru": {
       "q": "Как называется форма дзюдоиста?",
       "opts": [
-        "Дзюдоги (кимоно)",
+        "Дзюдоги",
         "Каратэги",
         "Будо-кимоно",
         "Спортивный костюм"
@@ -2382,7 +2382,7 @@
     "sr": {
       "q": "Ko vodi džudo borbu na tatamiju?",
       "opts": [
-        "Shushin (glavni sudija)",
+        "Shushin",
         "Zapisničar za stolom",
         "Trener",
         "Kapiten tima"
@@ -2393,7 +2393,7 @@
     "en": {
       "q": "Who leads the judo contest on the Tatami?",
       "opts": [
-        "Shushin (main referee)",
+        "Shushin",
         "The table official / scorekeeper",
         "The coach",
         "The team captain"
@@ -2404,7 +2404,7 @@
     "de": {
       "q": "Wer leitet den Judokampf auf der Tatami?",
       "opts": [
-        "Shushin (Hauptkampfrichter)",
+        "Shushin",
         "Der Tischoffizielle / Punktezähler",
         "Der Trainer",
         "Der Mannschaftskapitän"
@@ -2415,7 +2415,7 @@
     "fr": {
       "q": "Qui dirige le combat de judo sur le Tatami ?",
       "opts": [
-        "Le Shushin (arbitre principal)",
+        "Le Shushin",
         "L'officiel de table / le marqueur",
         "L'entraîneur",
         "Le capitaine d'équipe"
@@ -2426,7 +2426,7 @@
     "es": {
       "q": "¿Quién dirige el combate de judo en el Tatami?",
       "opts": [
-        "El Shushin (árbitro principal)",
+        "El Shushin",
         "El oficial de mesa / anotador",
         "El entrenador",
         "El capitán del equipo"
@@ -2437,7 +2437,7 @@
     "it": {
       "q": "Chi dirige l'incontro di judo sul Tatami?",
       "opts": [
-        "Lo Shushin (arbitro principale)",
+        "Lo Shushin",
         "Il segnapunti al tavolo",
         "Il coach",
         "Il capitano della squadra"
@@ -2448,7 +2448,7 @@
     "pt": {
       "q": "Quem dirige o combate de judô no Tatame?",
       "opts": [
-        "Shushin (árbitro principal)",
+        "Shushin",
         "O oficial de mesa / marcador",
         "O treinador",
         "O capitão de equipe"
@@ -2459,7 +2459,7 @@
     "ru": {
       "q": "Кто руководит схваткой на Татами?",
       "opts": [
-        "Сюсин (главный арбитр)",
+        "Сюсин",
         "Секретарь за столом / судья-секундометрист",
         "Тренер",
         "Капитан команды"
@@ -3902,7 +3902,7 @@
     "sr": {
       "q": "Koji je bio Kanov najveći doprinos olimpizmu osim džudoa?",
       "opts": [
-        "Postao prvi azijski član MOK-a (1909.)",
+        "Postao prvi azijski član MOK-a",
         "Bio prvi azijski predsednik MOK-a",
         "Organizovao prve azijske igre",
         "Stvorio olimpijsku zastavu"
@@ -3913,7 +3913,7 @@
     "en": {
       "q": "What was Kano's greatest contribution to the Olympic movement aside from judo itself?",
       "opts": [
-        "He became the first Asian IOC member (1909)",
+        "He became the first Asian IOC member",
         "Became the first Asian president of the IOC",
         "He organised the first Asian Games",
         "He created the Olympic flag"
@@ -3924,7 +3924,7 @@
     "de": {
       "q": "Was war Kanos größter Beitrag zur olympischen Bewegung, abgesehen vom Judo selbst?",
       "opts": [
-        "Er wurde das erste asiatische IOC-Mitglied (1909)",
+        "Er wurde das erste asiatische IOC-Mitglied",
         "Er wurde erster asiatischer IOC-Präsident",
         "Er organisierte die ersten Asienspiele",
         "Er schuf die olympische Flagge"
@@ -3935,7 +3935,7 @@
     "fr": {
       "q": "Quelle a été la plus grande contribution de Kano au mouvement olympique, en dehors du judo lui-même ?",
       "opts": [
-        "Il est devenu le premier membre asiatique du CIO (1909)",
+        "Il est devenu le premier membre asiatique du CIO",
         "Il est devenu le premier président asiatique du CIO",
         "Il a organisé les premiers Jeux asiatiques",
         "Il a créé le drapeau olympique"
@@ -3946,7 +3946,7 @@
     "es": {
       "q": "¿Cuál fue la mayor contribución de Kano al movimiento olímpico, aparte del judo en sí?",
       "opts": [
-        "Se convirtió en el primer miembro asiático del COI (1909)",
+        "Se convirtió en el primer miembro asiático del COI",
         "Fue el primer presidente asiático del COI",
         "Organizó los primeros Juegos Asiáticos",
         "Creó la bandera olímpica"
@@ -3957,7 +3957,7 @@
     "it": {
       "q": "Qual è stato il maggiore contributo di Kano al movimento olimpico, al di là del judo stesso?",
       "opts": [
-        "Divenne il primo membro asiatico del CIO (1909)",
+        "Divenne il primo membro asiatico del CIO",
         "Fu il primo presidente asiatico del CIO",
         "Organizzò i primi Giochi Asiatici",
         "Creò la bandiera olimpica"
@@ -3968,7 +3968,7 @@
     "pt": {
       "q": "Qual foi a maior contribuição de Kano para o movimento olímpico, além do judô em si?",
       "opts": [
-        "Tornou-se o primeiro membro asiático do COI (1909)",
+        "Tornou-se o primeiro membro asiático do COI",
         "Foi o primeiro presidente asiático do COI",
         "Organizou os primeiros Jogos Asiáticos",
         "Criou a bandeira olímpica"
@@ -3979,7 +3979,7 @@
     "ru": {
       "q": "Каким был главный вклад Кано в олимпийское движение, помимо самого дзюдо?",
       "opts": [
-        "Он стал первым азиатским членом МОК (1909)",
+        "Он стал первым азиатским членом МОК",
         "Стал первым азиатским президентом МОК",
         "Он организовал первые Азиатские игры",
         "Он создал олимпийский флаг"
@@ -4282,13 +4282,13 @@
     "sr": {
       "q": "U borbi je 0-0 na kraju vremena. Šta se dešava?",
       "opts": [
-        "Golden Score – borba traje dok neko ne postigne bilo koju ocenu",
+        "Golden Score – borba traje dok neko ne postigne bilo koji bod",
         "Pobeđuje borac sa manje Shida do tog trenutka",
         "Sudija odmah po isteku vremena bira pobednika",
         "Proglašava se remi i oba borca dobijaju po jedan poen"
       ],
       "c": 0,
-      "exp": "Golden Score! U seniorskoj kategoriji borba se nastavlja bez vremenskog limita – ko prvi postigne bilo koju ocenu (Yuko, Waza-ari ili Ippon), pobeđuje. Shido tu ne odlučuje borbu, osim trećeg Shida koji znači Hansoku-make. U mlađim kategorijama, gde je Golden Score vremenski ograničen, Shido može odlučiti."
+      "exp": "Golden Score! U seniorskoj kategoriji borba se nastavlja bez vremenskog limita – ko prvi postigne bilo koji bod (Yuko, Waza-ari ili Ippon), pobeđuje. Shido tu ne odlučuje borbu, osim trećeg Shida koji znači Hansoku-make. U mlađim kategorijama, gde je Golden Score vremenski ograničen, Shido može odlučiti."
     },
     "en": {
       "q": "You are tied 0-0 at the end of regulation time. What happens?",
@@ -4388,7 +4388,7 @@
     "en": {
       "q": "What is Morote-seoi-nage?",
       "opts": [
-        "Double shoulder throw (both hands)",
+        "Double shoulder throw",
         "Single shoulder throw",
         "Hip-and-shoulder combination",
         "One-handed throw"
@@ -4399,7 +4399,7 @@
     "de": {
       "q": "Was ist Morote-seoi-nage?",
       "opts": [
-        "Doppelter Schulterwurf (beide Hände)",
+        "Doppelter Schulterwurf",
         "Einhändiger Schulterwurf",
         "Kombination aus Hüfte und Schulter",
         "Einarmiger Wurf"
@@ -4443,7 +4443,7 @@
     "pt": {
       "q": "O que é o Morote-seoi-nage?",
       "opts": [
-        "Projeção de ombro dupla (com as duas mãos)",
+        "Projeção de ombro dupla",
         "Projeção de ombro simples",
         "Combinação de quadril e ombro",
         "Projeção com uma mão"
@@ -4662,7 +4662,7 @@
     "sr": {
       "q": "Koji je džudoka najviše uticao na razvoj brazilskog Jiu-Jitsua (BJJ)?",
       "opts": [
-        "Mitsuyo Maeda (Kanov učenik)",
+        "Mitsuyo Maeda",
         "Kyuzo Mifune",
         "Carlos Gracie sam",
         "Helio Gracie od nule"
@@ -4673,7 +4673,7 @@
     "en": {
       "q": "Which judoka had the greatest influence on the development of Brazilian Jiu-Jitsu (BJJ)?",
       "opts": [
-        "Mitsuyo Maeda (Kano's student)",
+        "Mitsuyo Maeda",
         "Kyuzo Mifune",
         "Carlos Gracie alone",
         "Helio Gracie from scratch"
@@ -4684,7 +4684,7 @@
     "de": {
       "q": "Welcher Judoka hatte den größten Einfluss auf die Entwicklung des brasilianischen Jiu-Jitsu (BJJ)?",
       "opts": [
-        "Mitsuyo Maeda (Schüler von Kano)",
+        "Mitsuyo Maeda",
         "Kyuzo Mifune",
         "Carlos Gracie allein",
         "Helio Gracie von Grund auf"
@@ -4695,7 +4695,7 @@
     "fr": {
       "q": "Quel judoka a eu la plus grande influence sur le développement du jiu-jitsu brésilien (JJB) ?",
       "opts": [
-        "Mitsuyo Maeda (élève de Kano)",
+        "Mitsuyo Maeda",
         "Kyuzo Mifune",
         "Carlos Gracie seul",
         "Helio Gracie en partant de zéro"
@@ -4706,7 +4706,7 @@
     "es": {
       "q": "¿Qué judoka tuvo mayor influencia en el desarrollo del jiu-jitsu brasileño (BJJ)?",
       "opts": [
-        "Mitsuyo Maeda (alumno de Kano)",
+        "Mitsuyo Maeda",
         "Kyuzo Mifune",
         "Carlos Gracie por sí solo",
         "Helio Gracie desde cero"
@@ -4717,7 +4717,7 @@
     "it": {
       "q": "Quale judoka ha avuto la maggiore influenza sullo sviluppo del Jiu-Jitsu Brasiliano (BJJ)?",
       "opts": [
-        "Mitsuyo Maeda (allievo di Kano)",
+        "Mitsuyo Maeda",
         "Kyuzo Mifune",
         "Carlos Gracie da solo",
         "Helio Gracie da zero"
@@ -4728,7 +4728,7 @@
     "pt": {
       "q": "Qual judoca mais influenciou o desenvolvimento do Jiu-Jitsu Brasileiro (BJJ)?",
       "opts": [
-        "Mitsuyo Maeda (aluno de Kano)",
+        "Mitsuyo Maeda",
         "Kyuzo Mifune",
         "Carlos Gracie sozinho",
         "Helio Gracie do zero"
@@ -4739,7 +4739,7 @@
     "ru": {
       "q": "Какой дзюдоист оказал наибольшее влияние на развитие бразильского джиу-джитсу (БЖЖ)?",
       "opts": [
-        "Мицуё Маэда (ученик Кано)",
+        "Мицуё Маэда",
         "Кюдзо Мифунэ",
         "Только Карлос Грейси",
         "Хелио Грейси, создавший стиль с нуля"
@@ -5517,7 +5517,7 @@
     "sr": {
       "q": "Protivnik čvrsto drži i uopšte ti ne dozvoljava da se pomeriš. Šta prvo probaš?",
       "opts": [
-        "Promeniš hvat (Kumi-kata) da dobiješ bolju poziciju",
+        "Promeniš hvat da dobiješ bolju poziciju",
         "Odustaneš od hvata i tražiš pauzu",
         "Guraš ga svom snagom pravo unazad",
         "Čekaš da sudija prekine borbu"
@@ -5528,7 +5528,7 @@
     "en": {
       "q": "Your opponent has a very tight grip and won't let you move at all. What do you try first?",
       "opts": [
-        "Change your grip (kumi-kata) to get a better position",
+        "Change your grip to get a better position",
         "Let go of the grip and ask for a break",
         "Push straight back with all your strength",
         "Wait for the referee to stop the match"
@@ -5539,7 +5539,7 @@
     "de": {
       "q": "Dein Gegner hält dich sehr fest und lässt dich überhaupt nicht bewegen. Was versuchst du zuerst?",
       "opts": [
-        "Den Griff wechseln (Kumi-kata), um eine bessere Position zu bekommen",
+        "Den Griff wechseln, um eine bessere Position zu bekommen",
         "Den Griff loslassen und eine Pause verlangen",
         "Mit voller Kraft geradewegs zurückdrücken",
         "Warten, bis der Kampfrichter den Kampf unterbricht"
@@ -5550,7 +5550,7 @@
     "fr": {
       "q": "Ton adversaire te tient très fermement et ne te laisse pas bouger. Que fais-tu en premier ?",
       "opts": [
-        "Tu changes de prise (kumi-kata) pour obtenir une meilleure position",
+        "Tu changes de prise pour obtenir une meilleure position",
         "Tu lâches la prise et demandes une pause",
         "Tu pousses de toutes tes forces vers l'arrière",
         "Tu attends que l'arbitre arrête le combat"
@@ -5561,7 +5561,7 @@
     "es": {
       "q": "Tu rival te agarra muy fuerte y no te deja moverte. ¿Qué intentas primero?",
       "opts": [
-        "Cambiar el agarre (kumi-kata) para conseguir una mejor posición",
+        "Cambiar el agarre para conseguir una mejor posición",
         "Soltar el agarre y pedir un descanso",
         "Empujar hacia atrás con toda tu fuerza",
         "Esperar a que el árbitro detenga el combate"
@@ -5572,7 +5572,7 @@
     "it": {
       "q": "Il tuo avversario ti tiene molto stretto e non ti lascia muovere. Cosa cerchi di fare per prima cosa?",
       "opts": [
-        "Cambiare la presa (kumi-kata) per ottenere una posizione migliore",
+        "Cambiare la presa per ottenere una posizione migliore",
         "Lasciare la presa e chiedere una pausa",
         "Spingere all'indietro con tutta la forza",
         "Aspettare che l'arbitro fermi l'incontro"
@@ -5583,7 +5583,7 @@
     "pt": {
       "q": "Seu adversário agarra você com muita força e não deixa você se mexer. O que você tenta primeiro?",
       "opts": [
-        "Mudar a pegada (kumi-kata) para conseguir uma posição melhor",
+        "Mudar a pegada para conseguir uma posição melhor",
         "Largar a pegada e pedir uma pausa",
         "Empurrar para trás com toda a força",
         "Esperar que o árbitro pare o combate"
@@ -5594,7 +5594,7 @@
     "ru": {
       "q": "Соперник крепко держит тебя и вообще не даёт двигаться. Что ты пробуешь в первую очередь?",
       "opts": [
-        "Сменить захват (куми-ката), чтобы занять лучшую позицию",
+        "Сменить захват, чтобы занять лучшую позицию",
         "Отпустить захват и попросить перерыв",
         "Толкать изо всех сил прямо назад",
         "Ждать, пока судья остановит схватку"
@@ -6277,7 +6277,7 @@
     "sr": {
       "q": "Na japanskom 'Arigatou gozaimasu' znači?",
       "opts": [
-        "Hvala lepo (formalno)",
+        "Hvala lepo",
         "Izvolite",
         "Oprosti",
         "Dobar trening"
@@ -6573,7 +6573,7 @@
     "en": {
       "q": "What is 'Grip' in judo?",
       "opts": [
-        "The grip or hold taken on the opponent's judogi (uniform)",
+        "The grip or hold taken on the opponent's judogi",
         "A specific category of throwing technique used to score in competition",
         "A posture adopted to signal or celebrate victory after a match",
         "A breakfall technique for landing safely after being thrown"
@@ -7702,7 +7702,7 @@
     "sr": {
       "q": "Šta je razlika između 'Nage' i 'Katame' waza?",
       "opts": [
-        "Nage = tehnike bacanja, Katame = tehnike kontrole na podu (zadržavanja, gušenja, poluge)",
+        "Nage = tehnike bacanja, Katame = tehnike kontrole na podu",
         "Nage su žrtvena bacanja, a Katame stojeća bacanja",
         "Nage označava napadačke, a Katame odbrambene džudo tehnike",
         "Nage su tehnike za takmičenje, a Katame za kata"
@@ -7713,7 +7713,7 @@
     "en": {
       "q": "What is the difference between 'Nage' and 'Katame' waza?",
       "opts": [
-        "Nage = throwing techniques, Katame = grappling techniques (holds, chokes, joint locks)",
+        "Nage = throwing techniques, Katame = grappling techniques",
         "Nage are sacrifice throws and Katame are standing throws",
         "Nage refers to attacking and Katame to defensive techniques",
         "Nage are for competition and Katame for kata"
@@ -7724,7 +7724,7 @@
     "de": {
       "q": "Was ist der Unterschied zwischen 'Nage' und 'Katame' waza?",
       "opts": [
-        "Nage = Wurftechniken, Katame = Grifftechniken (Haltegriffe, Würgegriffe, Hebel)",
+        "Nage = Wurftechniken, Katame = Grifftechniken",
         "Nage sind Opferwürfe, Katame Standwürfe",
         "Nage bezeichnet Angriffstechniken, Katame Verteidigungstechniken",
         "Nage sind für den Wettkampf, Katame für Kata"
@@ -7735,7 +7735,7 @@
     "fr": {
       "q": "Quelle est la différence entre Nage-waza et Katame-waza ?",
       "opts": [
-        "Nage = techniques de projection, Katame = techniques de contrôle (immobilisations, étranglements, clés)",
+        "Nage = techniques de projection, Katame = techniques de contrôle",
         "Les nage sont des sacrifices, les katame des projections debout",
         "Nage désigne les techniques d'attaque et Katame les techniques défensives",
         "Nage sert en compétition, katame en kata"
@@ -7746,7 +7746,7 @@
     "es": {
       "q": "¿Cuál es la diferencia entre Nage-waza y Katame-waza?",
       "opts": [
-        "Nage = técnicas de proyección, Katame = técnicas de control (inmovilizaciones, estrangulaciones, luxaciones)",
+        "Nage = técnicas de proyección, Katame = técnicas de control",
         "Nage son de sacrificio y Katame de pie",
         "Nage se refiere a las técnicas de ataque y Katame a las de defensa",
         "Nage es para competir y Katame para kata"
@@ -7757,7 +7757,7 @@
     "it": {
       "q": "Qual è la differenza tra Nage-waza e Katame-waza?",
       "opts": [
-        "Nage = tecniche di proiezione, Katame = tecniche di controllo (immobilizzazioni, strangolamenti, leve articolari)",
+        "Nage = tecniche di proiezione, Katame = tecniche di controllo",
         "Nage sono di sacrificio e Katame in piedi",
         "Nage riguarda le tecniche di attacco e Katame quelle di difesa",
         "Nage è per la gara e Katame per il kata"
@@ -7768,7 +7768,7 @@
     "pt": {
       "q": "Qual é a diferença entre Nage-waza e Katame-waza?",
       "opts": [
-        "Nage = técnicas de projeção, Katame = técnicas de controle (imobilizações, estrangulamentos, chaves)",
+        "Nage = técnicas de projeção, Katame = técnicas de controle",
         "Nage são de sacrifício e Katame em pé",
         "Nage se refere a técnicas de ataque e Katame a técnicas de defesa",
         "Nage é para competição e Katame para kata"
@@ -7779,7 +7779,7 @@
     "ru": {
       "q": "В чём разница между Нагэ-вадза и Катамэ-вадза?",
       "opts": [
-        "Нагэ = техники бросков, Катамэ = техники контроля (удержания, удушения, болевые)",
+        "Нагэ = техники бросков, Катамэ = техники контроля",
         "Нагэ — жертвенные броски, а катамэ — броски в стойке",
         "Нагэ — атакующие техники, а Катамэ — защитные",
         "Нагэ — для соревнований, катамэ — для ката"
@@ -8093,7 +8093,7 @@
     "en": {
       "q": "Who are 'Tori' and 'Uke' in practice?",
       "opts": [
-        "The performer (Tori) and the receiver (Uke) of a judo technique",
+        "The performer and the receiver of a judo technique",
         "Two competing opponents facing each other in a judo match",
         "The contest referee and the competing judoka in a formal match",
         "The judo coach and the student training together in the dojo"
@@ -8104,7 +8104,7 @@
     "de": {
       "q": "Wer sind 'Tori' und 'Uke' im Training?",
       "opts": [
-        "Der Ausführende (Tori) und der Empfangende (Uke) einer Judotechnik",
+        "Der Ausführende und der Empfangende einer Judotechnik",
         "Zwei Wettkampfgegner, die sich in einem Judokampf gegenüberstehen",
         "Der Kampfrichter und der kämpfende Judoka bei einem offiziellen Kampf",
         "Der Judo-Sensei und der Schüler, die zusammen im Dojo trainieren"
@@ -8115,7 +8115,7 @@
     "fr": {
       "q": "Qui sont Tori et Uke à l'entraînement ?",
       "opts": [
-        "Celui qui exécute la technique (Tori) et celui qui la reçoit (Uke)",
+        "Celui qui exécute la technique et celui qui la reçoit",
         "Deux adversaires qui s'affrontent dans un Shiai",
         "L'arbitre du combat et le judoka qui concourt",
         "Le Sensei et l'élève qui s'entraînent ensemble au Dojo"
@@ -8126,7 +8126,7 @@
     "es": {
       "q": "¿Quiénes son Tori y Uke en el entrenamiento?",
       "opts": [
-        "El que ejecuta la técnica (Tori) y el que la recibe (Uke)",
+        "El que ejecuta la técnica y el que la recibe",
         "Dos adversarios que se enfrentan en un combate de judo",
         "El árbitro del combate y el judoka que compite en un shiai oficial",
         "El Sensei y el alumno que entrenan juntos en el Dojo"
@@ -8137,7 +8137,7 @@
     "it": {
       "q": "Chi sono Tori e Uke nell'allenamento?",
       "opts": [
-        "Chi esegue la tecnica (Tori) e chi la riceve (Uke)",
+        "Chi esegue la tecnica e chi la riceve",
         "Due avversari che si affrontano in un incontro di judo",
         "L'arbitro dell'incontro e il judoka in gara",
         "L'allenatore di judo e l'allievo che si allenano insieme nel Dojo"
@@ -8148,7 +8148,7 @@
     "pt": {
       "q": "Quem são o Tori e o Uke no treino?",
       "opts": [
-        "O que executa (Tori) e o que recebe (Uke) a técnica de judô",
+        "O que executa e o que recebe a técnica de judô",
         "Dois adversários que se defrontam em um combate de judô",
         "O árbitro do combate e o judoca que compete em um combate formal",
         "O treinador de judô e o aluno que treinam juntos no Dojo"
@@ -9222,7 +9222,7 @@
     "sr": {
       "q": "Da li se dva Waza-ari sabiraju u Ippon?",
       "opts": [
-        "Da – dva Waza-ari = Ippon (pobeda)",
+        "Da – dva Waza-ari = Ippon",
         "Ne – ostaju kao dva pola poena",
         "Samo u finalnim borbama",
         "Zavisi od sudije"
@@ -9233,7 +9233,7 @@
     "en": {
       "q": "Do two Waza-ari add up to Ippon?",
       "opts": [
-        "Yes – two Waza-ari = Ippon (victory)",
+        "Yes – two Waza-ari = Ippon",
         "No – they remain as two half-points",
         "Only in final contests",
         "Depends on the referee"
@@ -9244,7 +9244,7 @@
     "de": {
       "q": "Ergeben zwei Waza-ari zusammen ein Ippon?",
       "opts": [
-        "Ja – zwei Waza-ari = Ippon (Sieg)",
+        "Ja – zwei Waza-ari = Ippon",
         "Nein – sie bleiben als zwei halbe Punkte",
         "Nur in Finalkämpfen",
         "Hängt vom Kampfrichter ab"
@@ -9255,7 +9255,7 @@
     "fr": {
       "q": "Deux Waza-ari valent-ils Ippon ?",
       "opts": [
-        "Oui – deux Waza-ari = Ippon (victoire)",
+        "Oui – deux Waza-ari = Ippon",
         "Non – ils restent deux demi-points",
         "Seulement lors des finales",
         "Ça dépend de l'arbitre"
@@ -9266,7 +9266,7 @@
     "es": {
       "q": "¿Dos Waza-ari equivalen a un Ippon?",
       "opts": [
-        "Sí – dos Waza-ari = Ippon (victoria)",
+        "Sí – dos Waza-ari = Ippon",
         "No – siguen siendo dos medios puntos",
         "Solo en las finales",
         "Depende del árbitro"
@@ -9277,7 +9277,7 @@
     "it": {
       "q": "Due Waza-ari equivalgono a un Ippon?",
       "opts": [
-        "Sì – due Waza-ari = Ippon (vittoria)",
+        "Sì – due Waza-ari = Ippon",
         "No – rimangono come due mezzi punti",
         "Solo nelle finali",
         "Dipende dall'arbitro"
@@ -9288,7 +9288,7 @@
     "pt": {
       "q": "Dois Waza-ari equivalem a Ippon?",
       "opts": [
-        "Sim – dois Waza-ari = Ippon (vitória)",
+        "Sim – dois Waza-ari = Ippon",
         "Não – ficam como dois meios pontos",
         "Só nas finais",
         "Depende do árbitro"
@@ -9299,7 +9299,7 @@
     "ru": {
       "q": "Дают ли два Вадза-ари Иппон?",
       "opts": [
-        "Да – два Вадза-ари = Иппон (победа)",
+        "Да – два Вадза-ари = Иппон",
         "Нет – они остаются двумя половинными оценками",
         "Только в финальных схватках",
         "Зависит от судьи"
@@ -9317,13 +9317,13 @@
     "sr": {
       "q": "Šta je 'Golden Score' period?",
       "opts": [
-        "Produžetak bez limita – prva postignuta ocena donosi pobedu",
+        "Produžetak bez limita – prvi postignuti bod donosi pobedu",
         "Bonus period od tačno 3 minuta sa normalnim bodovanjem",
         "Period u kom se jedino Ippon računa kao rezultat",
         "Specijalni krug sa novim parovima boraca"
       ],
       "c": 0,
-      "exp": "Golden Score = produžetak bez vremenskog ograničenja u seniorskoj kategoriji. Borba se nastavlja dok jedan takmičar ne postigne ocenu (Yuko, Waza-ari ili Ippon). Shido ne odlučuje, osim trećeg Shida (Hansoku-make). U mlađim kategorijama Golden Score je vremenski ograničen i Shido može odlučiti."
+      "exp": "Golden Score = produžetak bez vremenskog ograničenja u seniorskoj kategoriji. Borba se nastavlja dok jedan takmičar ne postigne bod (Yuko, Waza-ari ili Ippon). Shido ne odlučuje, osim trećeg Shida (Hansoku-make). U mlađim kategorijama Golden Score je vremenski ograničen i Shido može odlučiti."
     },
     "en": {
       "q": "What is the 'Golden Score' period?",
@@ -9993,7 +9993,7 @@
     "en": {
       "q": "What is 'Kodokan Goshin Jutsu' Kata?",
       "opts": [
-        "Self-defence Kata (modern, 1956)",
+        "Self-defence Kata",
         "Classical throwing Kata",
         "Ground techniques Kata",
         "A kata for competition performances"
@@ -10004,7 +10004,7 @@
     "de": {
       "q": "Was ist die 'Kodokan Goshin Jutsu'-Kata?",
       "opts": [
-        "Selbstverteidigungs-Kata (modern, 1956)",
+        "Selbstverteidigungs-Kata",
         "Klassische Wurf-Kata",
         "Bodentechniken-Kata",
         "Eine Kata für Wettkampfauftritte"
@@ -10015,7 +10015,7 @@
     "fr": {
       "q": "Qu'est-ce que le Kata 'Kodokan Goshin Jutsu' ?",
       "opts": [
-        "Kata de self-défense (moderne, 1956)",
+        "Kata de self-défense",
         "Kata de projections classiques",
         "Kata de techniques au sol",
         "Un kata de compétition"
@@ -10026,7 +10026,7 @@
     "es": {
       "q": "¿Qué es el Kata 'Kodokan Goshin Jutsu'?",
       "opts": [
-        "Kata de autodefensa (moderno, 1956)",
+        "Kata de autodefensa",
         "Kata clásico de proyecciones",
         "Kata de técnicas de suelo",
         "Un kata para actuaciones de competición"
@@ -10037,7 +10037,7 @@
     "it": {
       "q": "Cos'è il Kata 'Kodokan Goshin Jutsu'?",
       "opts": [
-        "Kata di autodifesa (moderno, 1956)",
+        "Kata di autodifesa",
         "Kata classico di proiezioni",
         "Kata di tecniche a terra",
         "Un kata per le esibizioni di gara"
@@ -10048,7 +10048,7 @@
     "pt": {
       "q": "O que é o Kata 'Kodokan Goshin Jutsu'?",
       "opts": [
-        "Kata de autodefesa (moderno, 1956)",
+        "Kata de autodefesa",
         "Kata clássico de projeções",
         "Kata de técnicas de solo",
         "Um kata para apresentações de competição"
@@ -10059,7 +10059,7 @@
     "ru": {
       "q": "Что такое Ката «Кодокан Госин Дзюцу»?",
       "opts": [
-        "Ката самообороны (современная, 1956 год)",
+        "Ката самообороны",
         "Классическая Ката бросков",
         "Ката техник работы в партере",
         "Ката для соревновательных выступлений"
@@ -10848,7 +10848,7 @@
     "en": {
       "q": "What is 'Randori no ri' – the principle of free practice?",
       "opts": [
-        "Real practice (Randori) builds adaptability and decision-making that Kata cannot develop",
+        "Real practice builds adaptability and decision-making that Kata cannot develop",
         "Randori is the only real form of contest in judo practice",
         "Kata is a superior method of training compared to randori",
         "Free practice exists purely for enjoyment with no learning goal"
@@ -10859,7 +10859,7 @@
     "de": {
       "q": "Was ist 'Randori no ri' – das Prinzip des freien Übens?",
       "opts": [
-        "Echtes Üben (Randori) entwickelt Anpassungsfähigkeit und Entscheidungsvermögen, die Kata nicht entwickeln kann",
+        "Echtes Üben entwickelt Anpassungsfähigkeit und Entscheidungsvermögen, die Kata nicht entwickeln kann",
         "Randori ist die einzige echte Wettkampfform im Judo-Training",
         "Kata ist eine überlegene Trainingsmethode im Vergleich zu Randori",
         "Freies Üben dient nur zum Vergnügen und hat kein Lernziel"
@@ -10870,7 +10870,7 @@
     "fr": {
       "q": "Qu'est-ce que le 'Randori no ri' – le principe de la pratique libre ?",
       "opts": [
-        "La pratique réelle (Randori) développe l'adaptabilité et la prise de décision que le Kata ne peut pas apporter",
+        "La pratique réelle développe l'adaptabilité et la prise de décision que le Kata ne peut pas apporter",
         "Le Randori est la seule vraie forme de combat dans la pratique du judo",
         "Le Kata est une méthode d'entraînement supérieure au Randori",
         "La pratique libre existe uniquement pour le plaisir, sans objectif d'apprentissage"
@@ -10881,7 +10881,7 @@
     "es": {
       "q": "¿Qué es 'Randori no ri' – el principio de la práctica libre?",
       "opts": [
-        "La práctica real (Randori) desarrolla la adaptabilidad y la toma de decisiones que Kata no puede desarrollar",
+        "La práctica real desarrolla la adaptabilidad y la toma de decisiones que Kata no puede desarrollar",
         "Randori es la única forma real de combate en la práctica del judo",
         "Kata es un método de entrenamiento superior comparado con el Randori",
         "La práctica libre existe únicamente por diversión, sin ningún objetivo de aprendizaje"
@@ -10892,7 +10892,7 @@
     "it": {
       "q": "Cos'è il 'Randori no ri' – il principio della pratica libera?",
       "opts": [
-        "La pratica reale (Randori) sviluppa adattabilità e capacità decisionale che il Kata non può sviluppare",
+        "La pratica reale sviluppa adattabilità e capacità decisionale che il Kata non può sviluppare",
         "Il Randori è l'unica vera forma di combattimento nella pratica del judo",
         "Il Kata è un metodo di allenamento superiore rispetto al Randori",
         "La pratica libera esiste solo per il piacere, senza alcun obiettivo di apprendimento"
@@ -10903,7 +10903,7 @@
     "pt": {
       "q": "O que é 'Randori no ri' – o princípio da prática livre?",
       "opts": [
-        "A prática real (Randori) desenvolve adaptabilidade e tomada de decisão que o Kata não consegue desenvolver",
+        "A prática real desenvolve adaptabilidade e tomada de decisão que o Kata não consegue desenvolver",
         "O Randori é a única forma real de combate na prática do judô",
         "O Kata é um método de treino superior ao Randori",
         "A prática livre existe apenas para diversão, sem qualquer objetivo de aprendizagem"
@@ -10914,7 +10914,7 @@
     "ru": {
       "q": "Что такое «Рандори-но ри» – принцип свободной практики?",
       "opts": [
-        "Реальная практика (Рандори) развивает гибкость и принятие решений, которых Ката дать не может",
+        "Реальная практика развивает гибкость и принятие решений, которых Ката дать не может",
         "Рандори – единственная настоящая форма схватки в тренировках по дзюдо",
         "Ката – более высокий метод тренировки по сравнению с Рандори",
         "Свободная практика существует исключительно для удовольствия, без цели обучения"
@@ -11597,7 +11597,7 @@
     "sr": {
       "q": "Protivnik je mnogo teži od tebe. Koji džudo princip koristiš?",
       "opts": [
-        "Koristiš masu i pokret protivnika protiv njega samog (Ju no ri)",
+        "Koristiš masu i pokret protivnika protiv njega samog",
         "Napadaš direktno i koristiš sopstvenu snagu frontalno",
         "Čekaš da se protivnik umori i tek onda napadaš",
         "Igraš odbrambeno u nadi da će protivnik skupiti dovoljno Shida"
@@ -12078,7 +12078,7 @@
         "Stari džudo izraz za dobru kontrolu hvata protivnika"
       ],
       "c": 0,
-      "exp": "Koka je bila najniža ocena starih pravila, ispod Yuko. IJF ju je ukinula 2013. jer je komplikovala suđenje. Yuko je ukinut 2017, ali se vratio u važeća pravila: broji se posebno i nikad se ne sabira u Waza-ari."
+      "exp": "Koka je bila najniži bod starih pravila, ispod Yuko. IJF ju je ukinula 2013. jer je komplikovala suđenje. Yuko je ukinut 2017, ali se vratio u važeća pravila: broji se posebno i nikad se ne sabira u Waza-ari."
     },
     "en": {
       "q": "What was 'Koka' in the old IJF rules and why was it abolished?",
@@ -12222,7 +12222,7 @@
     "it": {
       "q": "Cos'è il 'Budokan' e che legame ha con il judo?",
       "opts": [
-        "L'arena nazionale delle arti marziali giapponesi (Budo) dove il judo fu disputato alle Olimpiadi del 1964",
+        "L'arena nazionale delle arti marziali giapponesi dove il judo fu disputato alle Olimpiadi del 1964",
         "La sede ufficiale mondiale dell'organizzazione IJF",
         "La palestra all'interno del Kodokan usata per gli allenamenti quotidiani",
         "Il dojo originale dove Kano fondò il judo nel 1882"
@@ -12357,7 +12357,7 @@
     "sr": {
       "q": "Šta je 'Hikite' u bacanju?",
       "opts": [
-        "Ruka koja povlači (obično za rukav) i vodi bacanje",
+        "Ruka koja povlači i vodi bacanje",
         "Ruka koja hvata rever i podiže ga",
         "Noga koja pokosi Ukeovu nogu oslonca",
         "Tehnika povlačenja Ukea dole u ne-waza"
@@ -13400,12 +13400,12 @@
     "type": "situacija",
     "videoId": null,
     "sr": {
-      "q": "Izveo si uspešno bacanje, ali nije ocenjeno ipponom. Uke je pao, ali na bok. Zašto?",
+      "q": "Izveo si uspešno bacanje, ali nije dobilo Ippon. Uke je pao, ali na bok. Zašto?",
       "opts": [
         "Sudija je pogrešio jer je bacanje izgledalo jako",
         "Ippon zahteva pad uglavnom na leđa sa snagom, brzinom i kontrolom",
         "Treba da si zadržao hvat duže",
-        "Bacanje je bilo prebrzo za ocenu"
+        "Bacanje je bilo prebrzo za bod"
       ],
       "c": 1,
       "exp": "Ippon se dodeljuje kada Uke pada uglavnom na leđa sa značajnom snagom, brzinom i kontrolom. Pad uglavnom na bok donosi samo Yuko."
@@ -13433,12 +13433,12 @@
       "exp": "Ippon wird gegeben, wenn Uke mit erheblicher Kraft, Geschwindigkeit und Kontrolle weitgehend auf den Rücken fällt. Ein Sturz weitgehend auf die Seite bringt nur Yuko."
     },
     "fr": {
-      "q": "Tu as réussi une projection mais elle n'a pas été notée Ippon. Uke est tombé sur le côté. Pourquoi ?",
+      "q": "Tu as réussi une projection mais elle n'a pas valu Ippon. Uke est tombé sur le côté. Pourquoi ?",
       "opts": [
         "L'arbitre a fait une erreur car la projection semblait puissante",
         "L'Ippon exige une chute en grande partie sur le dos avec force, vitesse et contrôle",
         "Tu aurais dû maintenir la prise plus longtemps",
-        "La projection était trop rapide pour être notée"
+        "La projection était trop rapide pour marquer"
       ],
       "c": 1,
       "exp": "Ippon est accordé quand Uke tombe largement sur le dos avec une force, une vitesse et un contrôle importants. Une chute largement sur le côté ne marque que Yuko."
@@ -13878,7 +13878,7 @@
       "q": "Sudija ti je dosudio Shido, a ne znaš zašto. Šta radiš?",
       "opts": [
         "Glasno protestujem pred sudijom",
-        "Pitam trenera za razlog tokom pauze (Matte) ili posle borbe",
+        "Pitam trenera za razlog tokom pauze ili posle borbe",
         "Zanemarujem i nastavljam borbu",
         "Zahtevam objašnjenje od sudije tokom borbe"
       ],
@@ -13889,7 +13889,7 @@
       "q": "The referee awards a Shido against you but you do not know why. What do you do?",
       "opts": [
         "Protest loudly toward the referee",
-        "Ask the coach for the reason during a break (Matte) or after the contest",
+        "Ask the coach for the reason during a break or after the contest",
         "Ignore it and continue the match",
         "Demand an explanation from the referee during the match"
       ],
@@ -13900,7 +13900,7 @@
       "q": "Der Kampfrichter gibt dir ein Shido, aber du weißt nicht warum. Was machst du?",
       "opts": [
         "Lautstark gegen den Kampfrichter protestieren",
-        "Den Trainer in einer Unterbrechung (Matte) oder nach dem Kampf nach dem Grund fragen",
+        "Den Trainer in einer Unterbrechung oder nach dem Kampf nach dem Grund fragen",
         "Es ignorieren und den Kampf fortsetzen",
         "Während des Kampfes eine Erklärung vom Kampfrichter verlangen"
       ],
@@ -13911,7 +13911,7 @@
       "q": "L'arbitre te donne un Shido, mais tu ne sais pas pourquoi. Que fais-tu ?",
       "opts": [
         "Protester bruyamment auprès de l'arbitre",
-        "Demander la raison à ton coach pendant une interruption (Matte) ou après le combat",
+        "Demander la raison à ton coach pendant une interruption ou après le combat",
         "L'ignorer et continuer le combat",
         "Exiger une explication de l'arbitre pendant le combat"
       ],
@@ -13922,7 +13922,7 @@
       "q": "El árbitro te da un Shido pero no sabes por qué. ¿Qué haces?",
       "opts": [
         "Protestar en voz alta hacia el árbitro",
-        "Preguntar al entrenador el motivo durante una pausa (Matte) o después del combate",
+        "Preguntar al entrenador el motivo durante una pausa o después del combate",
         "Ignorarlo y continuar el combate",
         "Exigir una explicación al árbitro durante el combate"
       ],
@@ -13933,7 +13933,7 @@
       "q": "L'arbitro ti assegna uno Shido ma non sai perché. Cosa fai?",
       "opts": [
         "Protestare ad alta voce verso l'arbitro",
-        "Chiedere il motivo al coach durante una pausa (Matte) o dopo il combattimento",
+        "Chiedere il motivo al coach durante una pausa o dopo il combattimento",
         "Ignorarlo e continuare il combattimento",
         "Chiedere una spiegazione all'arbitro durante il combattimento"
       ],
@@ -13944,7 +13944,7 @@
       "q": "O árbitro dá um Shido a você, mas você não sabe por quê. O que você faz?",
       "opts": [
         "Protestar em voz alta com o árbitro",
-        "Perguntar o motivo ao treinador durante uma pausa (Matte) ou depois do combate",
+        "Perguntar o motivo ao treinador durante uma pausa ou depois do combate",
         "Ignorar e continuar o combate",
         "Exigir uma explicação do árbitro durante o combate"
       ],
@@ -13955,7 +13955,7 @@
       "q": "Судья назначает тебе Шидо, но ты не понимаешь за что. Что делать?",
       "opts": [
         "Громко высказать протест судье",
-        "Спросить тренера о причине во время остановки (Маттэ) или после схватки",
+        "Спросить тренера о причине во время остановки или после схватки",
         "Не обращать внимания и продолжать схватку",
         "Потребовать объяснений у судьи прямо во время схватки"
       ],
@@ -15397,7 +15397,7 @@
     "sr": {
       "q": "Takmičar koristi Kani-basami (makaze nogama). Šta sudija radi?",
       "opts": [
-        "Ocenjuje kao Ippon jer je tehnika bila čista",
+        "Dodeljuje Ippon jer je tehnika bila čista",
         "Dosuđuje Hansoku-make jer je Kani-basami zabranjena tehnika",
         "Dosuđuje Shido zbog opasnog zahvata",
         "Prekida borbu za proveru povrede"
@@ -21285,15 +21285,15 @@
     "type": "situacija",
     "videoId": null,
     "sr": {
-      "q": "U Golden Scoreu uspešno kontriraš tehnikom O-soto-gaeshi. Šta mora biti zadovoljeno da bi bilo ocenjeno?",
+      "q": "U Golden Scoreu uspešno kontriraš tehnikom O-soto-gaeshi. Šta mora biti zadovoljeno da bi bila bodovana?",
       "opts": [
         "Mora biti potpuno bacanje sa Ukeom na leđima",
         "Kontra mora biti kontrolisana, a pad jasan",
-        "Kontra se ne ocenjuje ako Uke padne na bok",
+        "Kontra se ne boduje ako Uke padne na bok",
         "Dovoljno je da Uke dodirne tatami kolenom"
       ],
       "c": 1,
-      "exp": "Isti kriterijumi kao u regularnom vremenu važe i u Golden Scoreu. Za Ippon: Uke pada uglavnom na leđa sa snagom, brzinom i kontrolom. Za Waza-ari: pada ka leđima, ali nedostaje jedan element Ippona. Za Yuko: pada na bok. Kontra koja samo pomera protivnika bez jasnog pada se ne ocenjuje — a u Golden Scoreu prva ocena odmah donosi pobedu."
+      "exp": "Isti kriterijumi kao u regularnom vremenu važe i u Golden Scoreu. Za Ippon: Uke pada uglavnom na leđa sa snagom, brzinom i kontrolom. Za Waza-ari: pada ka leđima, ali nedostaje jedan element Ippona. Za Yuko: pada na bok. Kontra koja samo pomera protivnika bez jasnog pada se ne boduje — a u Golden Scoreu prvi bod odmah donosi pobedu."
     },
     "en": {
       "q": "In Golden Score you successfully counter with O-soto-gaeshi. What must be satisfied for it to be scored?",
@@ -21322,7 +21322,7 @@
       "opts": [
         "Ce doit être une projection complète avec Uke sur le dos",
         "Le contre doit être contrôlé et la chute nette",
-        "Un contre n'est pas noté si Uke tombe sur le côté",
+        "Un contre ne marque pas si Uke tombe sur le côté",
         "Il suffit qu'Uke touche le tatami avec un genou"
       ],
       "c": 1,
@@ -23379,7 +23379,7 @@
       "opts": [
         "Za-rei je naklon sudiji, Ritsu-rei naklon treneru",
         "Za-rei se izvodi samo na takmičenju, Ritsu-rei samo na treningu",
-        "Za-rei je naklon iz klečećeg položaja (Seiza), Ritsu-rei naklon iz stojećeg stava",
+        "Za-rei je naklon iz klečećeg položaja, Ritsu-rei naklon iz stojećeg stava",
         "To su dva naziva za isti naklon"
       ],
       "c": 2,
@@ -23390,7 +23390,7 @@
       "opts": [
         "Za-rei is a bow to the referee, Ritsu-rei to the coach",
         "Za-rei is used only in competition, Ritsu-rei only in training",
-        "Za-rei is the kneeling bow (from Seiza), Ritsu-rei the standing bow",
+        "Za-rei is the kneeling bow, Ritsu-rei the standing bow",
         "They are two names for the same bow"
       ],
       "c": 2,
@@ -23401,7 +23401,7 @@
       "opts": [
         "Za-rei ist ein Gruß an den Kampfrichter, Ritsu-rei an den Trainer",
         "Za-rei gibt es nur im Wettkampf, Ritsu-rei nur im Training",
-        "Za-rei ist der Gruß im Knien (aus dem Seiza), Ritsu-rei der Gruß im Stehen",
+        "Za-rei ist der Gruß im Knien, Ritsu-rei der Gruß im Stehen",
         "Es sind zwei Namen für denselben Gruß"
       ],
       "c": 2,
@@ -23412,7 +23412,7 @@
       "opts": [
         "Za-rei est un salut à l'arbitre, Ritsu-rei à l'entraîneur",
         "Za-rei ne se fait qu'en compétition, Ritsu-rei qu'à l'entraînement",
-        "Za-rei est le salut à genoux (depuis Seiza), Ritsu-rei le salut debout",
+        "Za-rei est le salut à genoux, Ritsu-rei le salut debout",
         "Ce sont deux noms pour le même salut"
       ],
       "c": 2,
@@ -23423,7 +23423,7 @@
       "opts": [
         "Za-rei es un saludo al árbitro y Ritsu-rei al entrenador",
         "Za-rei solo se hace en competición y Ritsu-rei solo en el entrenamiento",
-        "Za-rei es el saludo de rodillas (desde Seiza) y Ritsu-rei el saludo de pie",
+        "Za-rei es el saludo de rodillas y Ritsu-rei el saludo de pie",
         "Son dos nombres para el mismo saludo"
       ],
       "c": 2,
@@ -23434,7 +23434,7 @@
       "opts": [
         "Za-rei è un saluto all'arbitro, Ritsu-rei all'allenatore",
         "Za-rei si fa solo in gara, Ritsu-rei solo in allenamento",
-        "Za-rei è il saluto in ginocchio (da Seiza), Ritsu-rei il saluto in piedi",
+        "Za-rei è il saluto in ginocchio, Ritsu-rei il saluto in piedi",
         "Sono due nomi per lo stesso saluto"
       ],
       "c": 2,
@@ -23445,7 +23445,7 @@
       "opts": [
         "Za-rei é uma saudação ao árbitro e Ritsu-rei ao treinador",
         "Za-rei só se faz em competição e Ritsu-rei só no treino",
-        "Za-rei é a saudação de joelhos (a partir de Seiza) e Ritsu-rei a saudação em pé",
+        "Za-rei é a saudação de joelhos e Ritsu-rei a saudação em pé",
         "São dois nomes para a mesma saudação"
       ],
       "c": 2,
@@ -23456,7 +23456,7 @@
       "opts": [
         "Дза-рэй – поклон судье, Рицу-рэй – тренеру",
         "Дза-рэй бывает только на соревнованиях, Рицу-рэй – только на тренировке",
-        "Дза-рэй – поклон на коленях (из Сэйдза), Рицу-рэй – поклон стоя",
+        "Дза-рэй – поклон на коленях, Рицу-рэй – поклон стоя",
         "Это два названия одного и того же поклона"
       ],
       "c": 2,
@@ -23663,7 +23663,7 @@
       "q": "Šta su Ai-yotsu i Kenka-yotsu?",
       "opts": [
         "Ai-yotsu = oba hvataju za rever, Kenka-yotsu = oba za rukav",
-        "Ai-yotsu = oba borca hvataju istom stranom (npr. oba desno), Kenka-yotsu = suprotnim stranama (desni protiv levog)",
+        "Ai-yotsu = oba borca hvataju istom stranom, Kenka-yotsu = suprotnim stranama",
         "Ai-yotsu = odbrambeni hvat, Kenka-yotsu = napadački hvat",
         "Ai-yotsu = hvat za rukav, Kenka-yotsu = hvat za pojas"
       ],
@@ -23674,7 +23674,7 @@
       "q": "What are Ai-yotsu and Kenka-yotsu?",
       "opts": [
         "Ai-yotsu = both grip the lapel, Kenka-yotsu = both grip the sleeve",
-        "Ai-yotsu = both grip on the same side (e.g. both right), Kenka-yotsu = opposite sides (right vs left)",
+        "Ai-yotsu = both grip on the same side, Kenka-yotsu = opposite sides",
         "Ai-yotsu = defensive grip, Kenka-yotsu = attacking grip",
         "Ai-yotsu = sleeve grip, Kenka-yotsu = belt grip"
       ],
@@ -23685,7 +23685,7 @@
       "q": "Was sind Ai-yotsu und Kenka-yotsu?",
       "opts": [
         "Ai-yotsu = beide am Revers, Kenka-yotsu = beide am Ärmel",
-        "Ai-yotsu = beide greifen auf derselben Seite (z. B. beide rechts), Kenka-yotsu = gegengleich (rechts gegen links)",
+        "Ai-yotsu = beide greifen auf derselben Seite, Kenka-yotsu = gegengleich",
         "Ai-yotsu = Verteidigungsgriff, Kenka-yotsu = Angriffsgriff",
         "Ai-yotsu = Ärmelgriff, Kenka-yotsu = Gürtelgriff"
       ],
@@ -23696,7 +23696,7 @@
       "q": "Que sont Ai-yotsu et Kenka-yotsu ?",
       "opts": [
         "Ai-yotsu = les deux au revers, kenka-yotsu = les deux à la manche",
-        "Ai-yotsu = les deux saisissent du même côté (par ex. tous deux à droite), Kenka-yotsu = côtés opposés (droitier contre gaucher)",
+        "Ai-yotsu = les deux saisissent du même côté, Kenka-yotsu = côtés opposés",
         "Ai-yotsu = saisie défensive, kenka-yotsu = saisie offensive",
         "Ai-yotsu = saisie de manche, Kenka-yotsu = saisie de ceinture"
       ],
@@ -23707,7 +23707,7 @@
       "q": "¿Qué son Ai-yotsu y Kenka-yotsu?",
       "opts": [
         "Ai-yotsu = ambos de la solapa, Kenka-yotsu = ambos de la manga",
-        "Ai-yotsu = ambos agarran del mismo lado (p. ej. los dos diestros), Kenka-yotsu = lados opuestos (diestro contra zurdo)",
+        "Ai-yotsu = ambos agarran del mismo lado, Kenka-yotsu = lados opuestos",
         "Ai-yotsu = agarre defensivo, Kenka-yotsu = agarre ofensivo",
         "Ai-yotsu = agarre de manga, Kenka-yotsu = agarre de cinturón"
       ],
@@ -23718,7 +23718,7 @@
       "q": "Cosa sono Ai-yotsu e Kenka-yotsu?",
       "opts": [
         "Ai-yotsu = entrambi al bavero, Kenka-yotsu = entrambi alla manica",
-        "Ai-yotsu = entrambi afferrano dallo stesso lato (ad es. entrambi a destra), Kenka-yotsu = lati opposti (destro contro mancino)",
+        "Ai-yotsu = entrambi afferrano dallo stesso lato, Kenka-yotsu = lati opposti",
         "Ai-yotsu = presa difensiva, Kenka-yotsu = presa offensiva",
         "Ai-yotsu = presa alla manica, Kenka-yotsu = presa alla cintura"
       ],
@@ -23729,7 +23729,7 @@
       "q": "O que são Ai-yotsu e Kenka-yotsu?",
       "opts": [
         "Ai-yotsu = ambos na lapela, Kenka-yotsu = ambos na manga",
-        "Ai-yotsu = ambos agarram do mesmo lado (por ex. os dois destros), Kenka-yotsu = lados opostos (destro contra canhoto)",
+        "Ai-yotsu = ambos agarram do mesmo lado, Kenka-yotsu = lados opostos",
         "Ai-yotsu = pegada defensiva, Kenka-yotsu = pegada ofensiva",
         "Ai-yotsu = pegada na manga, Kenka-yotsu = pegada na faixa"
       ],
@@ -23740,7 +23740,7 @@
       "q": "Что такое Аи-ёцу и Кэнка-ёцу?",
       "opts": [
         "Аи-ёцу — оба за отворот, кэнка-ёцу — оба за рукав",
-        "Аи-ёцу = оба берут захват с одной стороны (например, оба правши), Кэнка-ёцу = с разных сторон (правша против левши)",
+        "Аи-ёцу = оба берут захват с одной стороны, Кэнка-ёцу = с разных сторон",
         "Аи-ёцу — защитный захват, кэнка-ёцу — атакующий",
         "Аи-ёцу = захват за рукав, Кэнка-ёцу = захват за пояс"
       ],
@@ -24333,7 +24333,7 @@
         "Kuzushi, Tsukuri, Kake i Zanshin"
       ],
       "c": 2,
-      "exp": "Za Ippon u bacanju moraju biti ispunjena sva četiri kriterijuma: brzina, snaga, pad na leđa i veština, odnosno kontrola do samog kraja pada. Ako nešto nedostaje, dosuđuje se niža ocena."
+      "exp": "Za Ippon u bacanju moraju biti ispunjena sva četiri kriterijuma: brzina, snaga, pad na leđa i veština, odnosno kontrola do samog kraja pada. Ako nešto nedostaje, dosuđuje se niži bod."
     },
     "en": {
       "q": "Which four criteria must a throw meet to score Ippon?",
@@ -24425,7 +24425,7 @@
         "Ništa, ako je bacanje uspelo",
         "Hansoku-make – direktna diskvalifikacija zbog opasnosti po vrat",
         "Shido",
-        "Ocena se poništava, ali bez kazne"
+        "Bod se poništava, ali bez kazne"
       ],
       "c": 1,
       "exp": "Ronjenje glavom napred u tatami pri izvođenju tehnike kažnjava se direktnim Hansoku-make, jer preti teškom povredom vrata i kičme. Bezbednost je iznad poena."
@@ -24994,7 +24994,7 @@
       "opts": [
         "Peking 2008.",
         "London 2012.",
-        "Tokio 2020. (održane 2021.)",
+        "Tokio 2020.",
         "Rio 2016."
       ],
       "c": 2,
@@ -25005,7 +25005,7 @@
       "opts": [
         "Beijing 2008",
         "London 2012",
-        "Tokyo 2020 (held in 2021)",
+        "Tokyo 2020",
         "Rio 2016"
       ],
       "c": 2,
@@ -25016,7 +25016,7 @@
       "opts": [
         "Peking 2008",
         "London 2012",
-        "Tokio 2020 (ausgetragen 2021)",
+        "Tokio 2020",
         "Rio 2016"
       ],
       "c": 2,
@@ -25027,7 +25027,7 @@
       "opts": [
         "Pékin 2008",
         "Londres 2012",
-        "Tokyo 2020 (disputés en 2021)",
+        "Tokyo 2020",
         "Rio 2016"
       ],
       "c": 2,
@@ -25038,7 +25038,7 @@
       "opts": [
         "Pekín 2008",
         "Londres 2012",
-        "Tokio 2020 (celebrados en 2021)",
+        "Tokio 2020",
         "Río 2016"
       ],
       "c": 2,
@@ -25049,7 +25049,7 @@
       "opts": [
         "Pechino 2008",
         "Londra 2012",
-        "Tokyo 2020 (disputati nel 2021)",
+        "Tokyo 2020",
         "Rio 2016"
       ],
       "c": 2,
@@ -25060,7 +25060,7 @@
       "opts": [
         "Pequim 2008",
         "Londres 2012",
-        "Tóquio 2020 (realizados em 2021)",
+        "Tóquio 2020",
         "Rio 2016"
       ],
       "c": 2,
@@ -25071,7 +25071,7 @@
       "opts": [
         "Пекин 2008",
         "Лондон 2012",
-        "Токио 2020 (проведены в 2021 году)",
+        "Токио 2020",
         "Рио 2016"
       ],
       "c": 2,
@@ -25467,7 +25467,7 @@
     "sr": {
       "q": "Koliko kategorija je imao džudo na prvim olimpijskim takmičenjima 1964. u Tokiju?",
       "opts": [
-        "4 – laka, srednja, teška i apsolutna (open)",
+        "4 – laka, srednja, teška i apsolutna",
         "7 – kao danas",
         "2 – laka i teška",
         "10 – po 5 za muškarce i žene"
@@ -25511,7 +25511,7 @@
     "es": {
       "q": "¿Cuántas categorías tuvo el judo en su primer torneo olímpico, Tokio 1964?",
       "opts": [
-        "4: ligero, medio, pesado y open (absoluta)",
+        "4: ligero, medio, pesado y open",
         "7, como hoy",
         "2: ligero y pesado",
         "10: 5 para hombres y 5 para mujeres"
@@ -25522,7 +25522,7 @@
     "it": {
       "q": "Quante categorie aveva il judo nel primo torneo olimpico di Tokyo 1964?",
       "opts": [
-        "4 – leggeri, medi, massimi e open (assoluti)",
+        "4 – leggeri, medi, massimi e open",
         "7 – come oggi",
         "2 – leggeri e massimi",
         "10 – 5 per gli uomini e 5 per le donne"
@@ -25533,7 +25533,7 @@
     "pt": {
       "q": "Quantas categorias teve o judô no primeiro torneio olímpico, Tóquio 1964?",
       "opts": [
-        "4 – leve, médio, pesado e absoluto (open)",
+        "4 – leve, médio, pesado e absoluto",
         "7 – como hoje",
         "2 – leve e pesado",
         "10 – 5 para homens e 5 para mulheres"
@@ -26418,12 +26418,12 @@
       "q": "Šta je Yuko u važećim IJF pravilima?",
       "opts": [
         "Kazna za pasivnost",
-        "Ocena veća od Ippona",
-        "Ocena niža od Waza-ari",
+        "Bod veći od Ippona",
+        "Bod niži od Waza-ari",
         "Drugi naziv za Waza-ari"
       ],
       "c": 2,
-      "exp": "Yuko je ocena ispod Waza-ari. Dobija se za bacanje koje završi na boku, na zadnjici ili na gornjem delu leđa, i za zadržavanje od 5 do 9 sekundi. Ukinut je 2017, a u važećim pravilima se vratio."
+      "exp": "Yuko je bod ispod Waza-ari. Dobija se za bacanje koje završi na boku, na zadnjici ili na gornjem delu leđa, i za zadržavanje od 5 do 9 sekundi. Ukinut je 2017, a u važećim pravilima se vratio."
     },
     "en": {
       "q": "What is Yuko in the current IJF rules?",
@@ -26989,7 +26989,7 @@
       "opts": [
         "Pometanje stopalom protiv noge koja korača napred",
         "Žrtveno bacanje u kom Tori pada unazad",
-        "Bacanje preko Torijevih ramena (vatrogasno nošenje)",
+        "Bacanje preko Torijevih ramena",
         "Gušenje s leđa"
       ],
       "c": 2,
@@ -27000,7 +27000,7 @@
       "opts": [
         "A foot sweep against the advancing leg",
         "A sacrifice throw where Tori falls backward",
-        "A throw with Uke lifted across Tori's shoulders (fireman's carry)",
+        "A throw with Uke lifted across Tori's shoulders",
         "A choke applied from behind"
       ],
       "c": 2,
@@ -27011,7 +27011,7 @@
       "opts": [
         "Ein Fußfeger gegen das vorrückende Bein",
         "Ein Opferwurf, bei dem Tori nach hinten fällt",
-        "Ein Wurf mit Uke quer über Toris Schultern (Feuerwehrgriff)",
+        "Ein Wurf mit Uke quer über Toris Schultern",
         "Ein Würgegriff von hinten"
       ],
       "c": 2,
@@ -27022,7 +27022,7 @@
       "opts": [
         "Un balayage de pied contre la jambe qui avance",
         "Une projection en sacrifice où Tori tombe en arrière",
-        "Une projection avec Uke soulevé sur les épaules de Tori (portage de pompier)",
+        "Une projection avec Uke soulevé sur les épaules de Tori",
         "Un étranglement réalisé par derrière"
       ],
       "c": 2,
@@ -27033,7 +27033,7 @@
       "opts": [
         "Un barrido de pie contra la pierna que avanza",
         "Una proyección de sacrificio en la que Tori cae hacia atrás",
-        "Una proyección con Uke levantado sobre los hombros de Tori (transporte de bombero)",
+        "Una proyección con Uke levantado sobre los hombros de Tori",
         "Una estrangulación aplicada por la espalda"
       ],
       "c": 2,
@@ -27044,7 +27044,7 @@
       "opts": [
         "Una spazzata al piede contro la gamba che avanza",
         "Una proiezione di sacrificio in cui Tori cade all'indietro",
-        "Una proiezione con Uke sollevato sulle spalle di Tori (trasporto del pompiere)",
+        "Una proiezione con Uke sollevato sulle spalle di Tori",
         "Uno strangolamento eseguito da dietro"
       ],
       "c": 2,
@@ -27055,7 +27055,7 @@
       "opts": [
         "Uma rasteira no pé da perna que avança",
         "Uma projeção de sacrifício em que o Tori cai para trás",
-        "Uma projeção com o Uke levantado sobre os ombros do Tori (carregamento de bombeiro)",
+        "Uma projeção com o Uke levantado sobre os ombros do Tori",
         "Um estrangulamento aplicado por trás"
       ],
       "c": 2,
@@ -27066,7 +27066,7 @@
       "opts": [
         "Подсечка по ноге, выходящей вперёд",
         "Бросок с падением, при котором Тори падает назад",
-        "Бросок, при котором Укэ поднят на плечи Тори (переноска пожарным)",
+        "Бросок, при котором Укэ поднят на плечи Тори",
         "Удушение сзади"
       ],
       "c": 2,
@@ -28890,7 +28890,7 @@
         "'Počni borbu odmah'",
         "'Zaustavi borbu odmah'",
         "'Odlično urađeno, bravo'",
-        "'Predajem se' (predaja rečima)"
+        "'Predajem se'"
       ],
       "c": 3,
       "exp": "'Maitta' je verbalni način predaje kada je primenjeno zadržavanje, gušenje ili poluga, pored tapkanja."
@@ -28901,7 +28901,7 @@
         "'Start the match now'",
         "'Stop the match now'",
         "'Well done, good job'",
-        "'I give up' (a spoken tap)"
+        "'I give up'"
       ],
       "c": 3,
       "exp": "'Maitta' is a verbal way of surrendering when a hold, choke or lock is applied, in addition to tapping."
@@ -28912,7 +28912,7 @@
         "'Den Kampf jetzt beginnen'",
         "'Den Kampf jetzt stoppen'",
         "'Gut gemacht, gute Arbeit'",
-        "'Ich gebe auf' (ein gesprochenes Abklopfen)"
+        "'Ich gebe auf'"
       ],
       "c": 3,
       "exp": "'Maitta' ist die mündliche Art aufzugeben, wenn ein Haltegriff, Würgegriff oder Hebel angesetzt wird, zusätzlich zum Abklopfen."
@@ -28923,7 +28923,7 @@
         "'Commencer le combat maintenant'",
         "'Arrêter le combat maintenant'",
         "'Bien joué, bravo'",
-        "'J'abandonne' (un abandon prononcé à voix haute)"
+        "'J'abandonne'"
       ],
       "c": 3,
       "exp": "'Maitta' est une façon de s'avouer vaincu à voix haute quand une immobilisation, un étranglement ou une clé est appliqué, en plus de taper."
@@ -28934,7 +28934,7 @@
         "'Empezar el combate ya'",
         "'Parar el combate ya'",
         "'Bien hecho, buen trabajo'",
-        "'Me rindo' (un toque hablado)"
+        "'Me rindo'"
       ],
       "c": 3,
       "exp": "'Maitta' es una forma verbal de rendirse cuando se aplica una inmovilización, una estrangulación o una luxación, además de dar palmadas."
@@ -28945,7 +28945,7 @@
         "'Inizia l'incontro adesso'",
         "'Ferma l'incontro adesso'",
         "'Ben fatto, bel lavoro'",
-        "'Mi arrendo' (un 'tap' pronunciato a voce)"
+        "'Mi arrendo'"
       ],
       "c": 3,
       "exp": "'Maitta' è un modo per arrendersi a voce quando viene applicata un'immobilizzazione, uno strangolamento o una leva, oltre a battere la mano."
@@ -28956,7 +28956,7 @@
         "'Começar o combate agora'",
         "'Parar o combate agora'",
         "'Muito bem, bom trabalho'",
-        "'Eu desisto' (uma desistência falada)"
+        "'Eu desisto'"
       ],
       "c": 3,
       "exp": "'Maitta' é uma forma falada de desistir quando uma imobilização, estrangulamento ou chave é aplicada, além de bater."
@@ -28967,7 +28967,7 @@
         "«Начать схватку прямо сейчас»",
         "«Остановить схватку прямо сейчас»",
         "«Молодец, хорошая работа»",
-        "«Сдаюсь» (сказанное вслух)"
+        "«Сдаюсь»"
       ],
       "c": 3,
       "exp": "«Маитта» – это словесная сдача, когда на тебя проводят удержание, удушение или болевой. Её говорят вместо хлопка или вместе с ним."
@@ -29360,7 +29360,7 @@
     "type": "pravila",
     "videoId": null,
     "sr": {
-      "q": "Koliko mora da traje zadržavanje da bi bilo ocenjeno kao Yuko po IJF pravilima 2026–28?",
+      "q": "Koliko mora da traje zadržavanje da bi bilo bodovano kao Yuko po IJF pravilima 2026–28?",
       "opts": [
         "1–4 sekunde",
         "5–9 sekundi",
@@ -32213,7 +32213,7 @@
       "q": "Šta je Hane-goshi?",
       "opts": [
         "Bacanje kukom uz hvat za pojas",
-        "Bacanje kukom uz odskok noge (hane = opruga)",
+        "Bacanje kukom uz odskok noge",
         "Pometanje pete",
         "Bacanje preko ramena jednom rukom"
       ],
@@ -32497,7 +32497,7 @@
     "sr": {
       "q": "Šta je Uki-waza?",
       "opts": [
-        "Bočno žrtveno bacanje ('plutajuća tehnika')",
+        "Bočno žrtveno bacanje",
         "Stojeće bacanje kukom preko leđa",
         "Zadržavanje na tlu sa strane",
         "Gušenje rukavom"
@@ -32508,7 +32508,7 @@
     "en": {
       "q": "What is Uki-waza?",
       "opts": [
-        "A side sacrifice throw ('floating technique')",
+        "A side sacrifice throw",
         "A standing hip throw over the back",
         "A hold on the ground from the side",
         "A choke applied with the sleeve"
@@ -32519,7 +32519,7 @@
     "de": {
       "q": "Was ist Uki-waza?",
       "opts": [
-        "Ein seitlicher Opferwurf ('schwebende Technik')",
+        "Ein seitlicher Opferwurf",
         "Ein stehender Hüftwurf über den Rücken",
         "Ein Haltegriff am Boden von der Seite",
         "Ein Würgegriff mit dem Ärmel"
@@ -32530,7 +32530,7 @@
     "fr": {
       "q": "Qu'est-ce que l'Uki-waza ?",
       "opts": [
-        "Une projection en sacrifice sur le côté ('technique flottante')",
+        "Une projection en sacrifice sur le côté",
         "Une projection de hanche debout par-dessus le dos",
         "Une immobilisation au sol par le côté",
         "Un étranglement réalisé avec la manche"
@@ -32541,7 +32541,7 @@
     "es": {
       "q": "¿Qué es Uki-waza?",
       "opts": [
-        "Una proyección de sacrificio lateral ('técnica flotante')",
+        "Una proyección de sacrificio lateral",
         "Una proyección de cadera de pie sobre la espalda",
         "Una inmovilización en el suelo desde el costado",
         "Una estrangulación aplicada con la manga"
@@ -32552,7 +32552,7 @@
     "it": {
       "q": "Cos'è l'Uki-waza?",
       "opts": [
-        "Una proiezione di sacrificio laterale ('tecnica fluttuante')",
+        "Una proiezione di sacrificio laterale",
         "Una proiezione d'anca in piedi sopra la schiena",
         "Un'immobilizzazione a terra di lato",
         "Uno strangolamento eseguito con la manica"
@@ -32563,7 +32563,7 @@
     "pt": {
       "q": "O que é Uki-waza?",
       "opts": [
-        "Uma projeção de sacrifício lateral ('técnica flutuante')",
+        "Uma projeção de sacrifício lateral",
         "Uma projeção de quadril em pé sobre as costas",
         "Uma imobilização no solo pelo lado",
         "Um estrangulamento aplicado com a manga"
@@ -32574,7 +32574,7 @@
     "ru": {
       "q": "Что такое Уки-вадза?",
       "opts": [
-        "Бросок с падением на бок («плавающая техника»)",
+        "Бросок с падением на бок",
         "Бросок через бедро в стойке",
         "Удержание на земле сбоку",
         "Удушение рукавом"
@@ -36582,13 +36582,13 @@
     "sr": {
       "q": "Šta znači 'Ippon' u nazivu 'Ippon-seoi-nage'?",
       "opts": [
-        "Najviša ocena u borbi",
+        "Najviši bod u borbi",
         "Jedna (ruka)",
         "Pun poen",
         "Prvi (po redu)"
       ],
       "c": 1,
-      "exp": "U Ippon-seoi-nage 'ippon' znači 'jedan': bacanje preko ramena jednom rukom. To nema veze sa ocenom Ippon u borbi."
+      "exp": "U Ippon-seoi-nage 'ippon' znači 'jedan': bacanje preko ramena jednom rukom. To nema veze sa bodom Ippon u borbi."
     },
     "en": {
       "q": "What does 'Ippon' mean in 'Ippon-seoi-nage'?",
@@ -36615,13 +36615,13 @@
     "fr": {
       "q": "Que signifie « ippon » dans « ippon-seoi-nage » ?",
       "opts": [
-        "La meilleure note d'un combat",
+        "Le meilleur score d'un combat",
         "Un (bras)",
         "Un point complet",
         "Premier (dans l'ordre)"
       ],
       "c": 1,
-      "exp": "Dans ippon-seoi-nage, « ippon » signifie « un » : une projection par-dessus l'épaule avec un seul bras. Cela n'a rien à voir avec la note ippon d'un combat."
+      "exp": "Dans ippon-seoi-nage, « ippon » signifie « un » : une projection par-dessus l'épaule avec un seul bras. Cela n'a rien à voir avec le score ippon d'un combat."
     },
     "es": {
       "q": "¿Qué significa «ippon» en «ippon-seoi-nage»?",
@@ -41525,7 +41525,7 @@
         "Potiljak",
         "Grudni koš",
         "Dušnik direktno prstima",
-        "Krvne sudove sa strane vrata (karotide)"
+        "Krvne sudove sa strane vrata"
       ],
       "c": 3,
       "exp": "Cilj gušenja je da se pritiskom na krvne sudove vrata privremeno prekine dotok krvi do mozga. Zato je pravovremeno tapkanje obavezno."
@@ -41536,7 +41536,7 @@
         "The back of the head",
         "The chest",
         "The windpipe directly with the fingers",
-        "The blood vessels on the sides of the neck (carotid arteries)"
+        "The blood vessels on the sides of the neck"
       ],
       "c": 3,
       "exp": "The goal of a choke is to temporarily cut off the blood flow to the brain by pressing on the blood vessels of the neck. That is why tapping out in time is a must."
@@ -41547,7 +41547,7 @@
         "Auf den Nacken",
         "Auf den Brustkorb",
         "Direkt mit den Fingern auf die Luftröhre",
-        "Auf die Blutgefäße seitlich am Hals (Karotiden)"
+        "Auf die Blutgefäße seitlich am Hals"
       ],
       "c": 3,
       "exp": "Ziel des Würgegriffs ist es, durch Druck auf die Halsgefäße den Blutfluss zum Gehirn kurzzeitig zu unterbrechen. Deshalb ist rechtzeitiges Abklopfen Pflicht."
@@ -41558,7 +41558,7 @@
         "La nuque",
         "La cage thoracique",
         "La trachée directement avec les doigts",
-        "Les vaisseaux sanguins sur les côtés du cou (les carotides)"
+        "Les vaisseaux sanguins sur les côtés du cou"
       ],
       "c": 3,
       "exp": "Le but de l’étranglement est d’interrompre temporairement l’arrivée du sang au cerveau en appuyant sur les vaisseaux du cou. C’est pourquoi il est obligatoire de taper à temps."
@@ -41569,7 +41569,7 @@
         "La nuca",
         "El tórax",
         "La tráquea directamente con los dedos",
-        "Los vasos sanguíneos de los lados del cuello (carótidas)"
+        "Los vasos sanguíneos de los lados del cuello"
       ],
       "c": 3,
       "exp": "El objetivo de la estrangulación es cortar temporalmente el flujo de sangre al cerebro presionando los vasos del cuello. Por eso es obligatorio golpear a tiempo para rendirse."
@@ -41580,7 +41580,7 @@
         "La nuca",
         "La cassa toracica",
         "La trachea direttamente con le dita",
-        "I vasi sanguigni ai lati del collo (carotidi)"
+        "I vasi sanguigni ai lati del collo"
       ],
       "c": 3,
       "exp": "Lo scopo dello strangolamento è interrompere temporaneamente, premendo sui vasi del collo, l'afflusso di sangue al cervello. Per questo è obbligatorio battere in tempo."
@@ -41591,7 +41591,7 @@
         "A nuca",
         "O tórax",
         "A traqueia, diretamente com os dedos",
-        "Os vasos sanguíneos nas laterais do pescoço (carótidas)"
+        "Os vasos sanguíneos nas laterais do pescoço"
       ],
       "c": 3,
       "exp": "O objetivo do estrangulamento é interromper temporariamente, pela pressão nos vasos do pescoço, o fluxo de sangue para o cérebro. Por isso, bater a tempo é obrigatório."
@@ -41602,7 +41602,7 @@
         "На затылок",
         "На грудную клетку",
         "Прямо на трахею пальцами",
-        "На кровеносные сосуды по бокам шеи (сонные артерии)"
+        "На кровеносные сосуды по бокам шеи"
       ],
       "c": 3,
       "exp": "Цель удушения — давлением на сосуды шеи ненадолго прервать приток крови к мозгу. Поэтому необходимо вовремя сделать тап (сдаться)."
@@ -41904,7 +41904,7 @@
       "opts": [
         "20",
         "12",
-        "21 (14 omote i 7 ura)",
+        "21",
         "15"
       ],
       "c": 2,
@@ -41915,7 +41915,7 @@
       "opts": [
         "20",
         "12",
-        "21 (14 omote and 7 ura)",
+        "21",
         "15"
       ],
       "c": 2,
@@ -41926,7 +41926,7 @@
       "opts": [
         "20",
         "12",
-        "21 (14 Omote und 7 Ura)",
+        "21",
         "15"
       ],
       "c": 2,
@@ -41937,7 +41937,7 @@
       "opts": [
         "20",
         "12",
-        "21 (14 omote et 7 ura)",
+        "21",
         "15"
       ],
       "c": 2,
@@ -41948,7 +41948,7 @@
       "opts": [
         "20",
         "12",
-        "21 (14 omote y 7 ura)",
+        "21",
         "15"
       ],
       "c": 2,
@@ -41959,7 +41959,7 @@
       "opts": [
         "20",
         "12",
-        "21 (14 omote e 7 ura)",
+        "21",
         "15"
       ],
       "c": 2,
@@ -41970,7 +41970,7 @@
       "opts": [
         "20",
         "12",
-        "21 (14 omote e 7 ura)",
+        "21",
         "15"
       ],
       "c": 2,
@@ -41981,7 +41981,7 @@
       "opts": [
         "20",
         "12",
-        "21 (14 омотэ и 7 ура)",
+        "21",
         "15"
       ],
       "c": 2,
@@ -42094,7 +42094,7 @@
       "opts": [
         "Mae-ukemi",
         "Ushiro-ukemi",
-        "Zenpo-kaiten-ukemi (Mae-mawari-ukemi)",
+        "Zenpo-kaiten-ukemi",
         "Yoko-ukemi"
       ],
       "c": 2,
@@ -42105,7 +42105,7 @@
       "opts": [
         "Mae-ukemi",
         "Ushiro-ukemi",
-        "Zenpo-kaiten-ukemi (Mae-mawari-ukemi)",
+        "Zenpo-kaiten-ukemi",
         "Yoko-ukemi"
       ],
       "c": 2,
@@ -42116,7 +42116,7 @@
       "opts": [
         "Mae-ukemi",
         "Ushiro-ukemi",
-        "Zenpo-kaiten-ukemi (Mae-mawari-ukemi)",
+        "Zenpo-kaiten-ukemi",
         "Yoko-ukemi"
       ],
       "c": 2,
@@ -42127,7 +42127,7 @@
       "opts": [
         "Mae-ukemi",
         "Ushiro-ukemi",
-        "Zenpo-kaiten-ukemi (Mae-mawari-ukemi)",
+        "Zenpo-kaiten-ukemi",
         "Yoko-ukemi"
       ],
       "c": 2,
@@ -42138,7 +42138,7 @@
       "opts": [
         "Mae-ukemi",
         "Ushiro-ukemi",
-        "Zenpo-kaiten-ukemi (Mae-mawari-ukemi)",
+        "Zenpo-kaiten-ukemi",
         "Yoko-ukemi"
       ],
       "c": 2,
@@ -42149,7 +42149,7 @@
       "opts": [
         "Mae-ukemi",
         "Ushiro-ukemi",
-        "Zenpo-kaiten-ukemi (Mae-mawari-ukemi)",
+        "Zenpo-kaiten-ukemi",
         "Yoko-ukemi"
       ],
       "c": 2,
@@ -42160,7 +42160,7 @@
       "opts": [
         "Mae-ukemi",
         "Ushiro-ukemi",
-        "Zenpo-kaiten-ukemi (Mae-mawari-ukemi)",
+        "Zenpo-kaiten-ukemi",
         "Yoko-ukemi"
       ],
       "c": 2,
@@ -42171,7 +42171,7 @@
       "opts": [
         "Маэ-укэми",
         "Усиро-укэми",
-        "Дзэмпо-кайтэн-укэми (Маэ-мавари-укэми)",
+        "Дзэмпо-кайтэн-укэми",
         "Ёко-укэми"
       ],
       "c": 2,
@@ -42283,7 +42283,7 @@
       "q": "Šta znači 'Eri' u nazivu Okuri-eri-jime?",
       "opts": [
         "Pojas",
-        "Rever (okovratnik)",
+        "Rever",
         "Rukav",
         "Rame"
       ],
@@ -42294,7 +42294,7 @@
       "q": "What does 'Eri' mean in the name Okuri-eri-jime?",
       "opts": [
         "Belt",
-        "Lapel (collar)",
+        "Lapel",
         "Sleeve",
         "Shoulder"
       ],
@@ -42305,7 +42305,7 @@
       "q": "Was bedeutet „Eri“ im Namen Okuri-eri-jime?",
       "opts": [
         "Gürtel",
-        "Revers (Kragen)",
+        "Revers",
         "Ärmel",
         "Schulter"
       ],
@@ -42316,7 +42316,7 @@
       "q": "Que signifie « Eri » dans le nom Okuri-eri-jime ?",
       "opts": [
         "Ceinture",
-        "Revers (col)",
+        "Revers",
         "Manche",
         "Épaule"
       ],
@@ -42327,7 +42327,7 @@
       "q": "¿Qué significa 'Eri' en el nombre Okuri-eri-jime?",
       "opts": [
         "Cinturón",
-        "Solapa (cuello)",
+        "Solapa",
         "Manga",
         "Hombro"
       ],
@@ -42338,7 +42338,7 @@
       "q": "Cosa significa 'Eri' nel nome Okuri-eri-jime?",
       "opts": [
         "Cintura",
-        "Bavero (colletto)",
+        "Bavero",
         "Manica",
         "Spalla"
       ],
@@ -42360,7 +42360,7 @@
       "q": "Что означает «Эри» (Eri) в названии Окури-эри-дзимэ?",
       "opts": [
         "Пояс",
-        "Отворот (воротник)",
+        "Отворот",
         "Рукав",
         "Плечо"
       ],
@@ -42757,7 +42757,7 @@
     "sr": {
       "q": "Šta znači 'Gaeshi' u nazivima kao što su Ko-soto-gaeshi i O-soto-gaeshi?",
       "opts": [
-        "Preokret (kontra)",
+        "Preokret",
         "Pad",
         "Zadržavanje",
         "Gušenje"
@@ -42768,7 +42768,7 @@
     "en": {
       "q": "What does 'Gaeshi' mean in names such as Ko-soto-gaeshi and O-soto-gaeshi?",
       "opts": [
-        "Reversal (counter)",
+        "Reversal",
         "Drop",
         "Hold-down",
         "Choke"
@@ -42779,7 +42779,7 @@
     "de": {
       "q": "Was bedeutet „Gaeshi“ in Namen wie Ko-soto-gaeshi und O-soto-gaeshi?",
       "opts": [
-        "Umkehrung (Konter)",
+        "Umkehrung",
         "Fall",
         "Haltegriff",
         "Würgegriff"
@@ -42790,7 +42790,7 @@
     "fr": {
       "q": "Que signifie « Gaeshi » dans des noms comme Ko-soto-gaeshi et O-soto-gaeshi ?",
       "opts": [
-        "Retournement (contre)",
+        "Retournement",
         "Chute",
         "Immobilisation",
         "Étranglement"
@@ -42801,7 +42801,7 @@
     "es": {
       "q": "¿Qué significa 'Gaeshi' en nombres como Ko-soto-gaeshi y O-soto-gaeshi?",
       "opts": [
-        "Inversión (contra)",
+        "Inversión",
         "Caída",
         "Inmovilización",
         "Estrangulación"
@@ -42812,7 +42812,7 @@
     "it": {
       "q": "Cosa significa 'Gaeshi' in nomi come Ko-soto-gaeshi e O-soto-gaeshi?",
       "opts": [
-        "Ribaltamento (contro)",
+        "Ribaltamento",
         "Caduta",
         "Immobilizzazione",
         "Strangolamento"
@@ -42823,7 +42823,7 @@
     "pt": {
       "q": "O que significa 'Gaeshi' em nomes como Ko-soto-gaeshi e O-soto-gaeshi?",
       "opts": [
-        "Reversão (contra-ataque)",
+        "Reversão",
         "Queda",
         "Imobilização",
         "Estrangulamento"
@@ -42834,7 +42834,7 @@
     "ru": {
       "q": "Что означает «Гаэси» (Gaeshi) в названиях вроде Ко-сото-гаэси и О-сото-гаэси?",
       "opts": [
-        "Переворот (контрприём)",
+        "Переворот",
         "Падение",
         "Удержание",
         "Удушение"
@@ -42853,7 +42853,7 @@
       "q": "Šta znači 'Ura' u nazivu Ura-nage?",
       "opts": [
         "Unutra",
-        "Pozadi (naličje)",
+        "Pozadi",
         "Gore",
         "Spolja"
       ],
@@ -42864,7 +42864,7 @@
       "q": "What does 'Ura' mean in the name Ura-nage?",
       "opts": [
         "Inside",
-        "Rear (reverse side)",
+        "Rear",
         "Up",
         "Outside"
       ],
@@ -42875,7 +42875,7 @@
       "q": "Was bedeutet „Ura“ im Namen Ura-nage?",
       "opts": [
         "Innen",
-        "Hinten (Rückseite)",
+        "Hinten",
         "Oben",
         "Außen"
       ],
@@ -42886,7 +42886,7 @@
       "q": "Que signifie « Ura » dans le nom Ura-nage ?",
       "opts": [
         "Intérieur",
-        "Derrière (envers)",
+        "Derrière",
         "Dessus",
         "Extérieur"
       ],
@@ -42897,7 +42897,7 @@
       "q": "¿Qué significa 'Ura' en el nombre Ura-nage?",
       "opts": [
         "Dentro",
-        "Atrás (reverso)",
+        "Atrás",
         "Arriba",
         "Fuera"
       ],
@@ -42908,7 +42908,7 @@
       "q": "Cosa significa 'Ura' nel nome Ura-nage?",
       "opts": [
         "Dentro",
-        "Dietro (rovescio)",
+        "Dietro",
         "Sopra",
         "Fuori"
       ],
@@ -42919,7 +42919,7 @@
       "q": "O que significa 'Ura' no nome Ura-nage?",
       "opts": [
         "Por dentro",
-        "Atrás (avesso)",
+        "Atrás",
         "Em cima",
         "Por fora"
       ],
@@ -42930,7 +42930,7 @@
       "q": "Что означает «Ура» (Ura) в названии Ура-нагэ?",
       "opts": [
         "Внутри",
-        "Сзади (изнанка)",
+        "Сзади",
         "Вверху",
         "Снаружи"
       ],
@@ -42947,7 +42947,7 @@
     "sr": {
       "q": "Šta znači 'Shiho' u nazivima Kami-shiho-gatame i Yoko-shiho-gatame?",
       "opts": [
-        "Četiri strane (četiri ugla)",
+        "Četiri strane",
         "Gornji deo",
         "Zaključavanje",
         "Bočni položaj"
@@ -42958,7 +42958,7 @@
     "en": {
       "q": "What does 'Shiho' mean in the names Kami-shiho-gatame and Yoko-shiho-gatame?",
       "opts": [
-        "Four sides (four corners)",
+        "Four sides",
         "Upper part",
         "Locking",
         "Side position"
@@ -42969,7 +42969,7 @@
     "de": {
       "q": "Was bedeutet „Shiho“ in den Namen Kami-shiho-gatame und Yoko-shiho-gatame?",
       "opts": [
-        "Vier Seiten (vier Ecken)",
+        "Vier Seiten",
         "Oberer Teil",
         "Verriegelung",
         "Seitliche Position"
@@ -42980,7 +42980,7 @@
     "fr": {
       "q": "Que signifie « Shiho » dans les noms Kami-shiho-gatame et Yoko-shiho-gatame ?",
       "opts": [
-        "Quatre côtés (quatre coins)",
+        "Quatre côtés",
         "Partie supérieure",
         "Verrouillage",
         "Position latérale"
@@ -42991,7 +42991,7 @@
     "es": {
       "q": "¿Qué significa 'Shiho' en los nombres Kami-shiho-gatame y Yoko-shiho-gatame?",
       "opts": [
-        "Cuatro lados (cuatro esquinas)",
+        "Cuatro lados",
         "Parte superior",
         "Bloqueo",
         "Posición lateral"
@@ -43002,7 +43002,7 @@
     "it": {
       "q": "Cosa significa 'Shiho' nei nomi Kami-shiho-gatame e Yoko-shiho-gatame?",
       "opts": [
-        "Quattro lati (quattro angoli)",
+        "Quattro lati",
         "Parte alta",
         "Bloccaggio",
         "Posizione laterale"
@@ -43013,7 +43013,7 @@
     "pt": {
       "q": "O que significa 'Shiho' nos nomes Kami-shiho-gatame e Yoko-shiho-gatame?",
       "opts": [
-        "Quatro lados (quatro cantos)",
+        "Quatro lados",
         "Parte de cima",
         "Travamento",
         "Posição lateral"
@@ -43024,7 +43024,7 @@
     "ru": {
       "q": "Что означает «Сихо» (Shiho) в названиях Ками-сихо-гатамэ и Ёко-сихо-гатамэ?",
       "opts": [
-        "Четыре стороны (четыре угла)",
+        "Четыре стороны",
         "Верхняя часть",
         "Фиксация",
         "Боковое положение"
@@ -43044,7 +43044,7 @@
       "opts": [
         "Bočni",
         "Donji",
-        "Gornji (iznad glave)",
+        "Gornji",
         "Srednji"
       ],
       "c": 2,
@@ -43055,7 +43055,7 @@
       "opts": [
         "Side",
         "Lower",
-        "Upper (above the head)",
+        "Upper",
         "Middle"
       ],
       "c": 2,
@@ -43066,7 +43066,7 @@
       "opts": [
         "Seitliche",
         "Untere",
-        "Obere (oberhalb des Kopfes)",
+        "Obere",
         "Mittlere"
       ],
       "c": 2,
@@ -43077,7 +43077,7 @@
       "opts": [
         "Latéral",
         "Inférieur",
-        "Supérieur (au-dessus de la tête)",
+        "Supérieur",
         "Du milieu"
       ],
       "c": 2,
@@ -43088,7 +43088,7 @@
       "opts": [
         "Lateral",
         "Inferior",
-        "Superior (por encima de la cabeza)",
+        "Superior",
         "Central"
       ],
       "c": 2,
@@ -43099,7 +43099,7 @@
       "opts": [
         "Laterale",
         "Inferiore",
-        "Superiore (sopra la testa)",
+        "Superiore",
         "Centrale"
       ],
       "c": 2,
@@ -43110,7 +43110,7 @@
       "opts": [
         "Lateral",
         "Inferior",
-        "Superior (acima da cabeça)",
+        "Superior",
         "Central"
       ],
       "c": 2,
@@ -43121,7 +43121,7 @@
       "opts": [
         "Боковой",
         "Нижний",
-        "Верхний (над головой)",
+        "Верхний",
         "Средний"
       ],
       "c": 2,
@@ -43233,7 +43233,7 @@
       "q": "Šta znači 'Tsuri' u nazivima Tsuri-goshi i Tsurikomi-goshi?",
       "opts": [
         "Preokrenuti",
-        "Podizati (kao pecanjem)",
+        "Podizati",
         "Zadržati",
         "Sedeti"
       ],
@@ -43244,7 +43244,7 @@
       "q": "What does 'Tsuri' mean in the names Tsuri-goshi and Tsurikomi-goshi?",
       "opts": [
         "To reverse",
-        "To lift (as in fishing)",
+        "To lift",
         "To hold",
         "To sit"
       ],
@@ -43255,7 +43255,7 @@
       "q": "Was bedeutet „Tsuri“ in den Namen Tsuri-goshi und Tsurikomi-goshi?",
       "opts": [
         "Umkehren",
-        "Heben (wie beim Angeln)",
+        "Heben",
         "Halten",
         "Sitzen"
       ],
@@ -43266,7 +43266,7 @@
       "q": "Que signifie « Tsuri » dans les noms Tsuri-goshi et Tsurikomi-goshi ?",
       "opts": [
         "Retourner",
-        "Soulever (comme en pêchant)",
+        "Soulever",
         "Immobiliser",
         "S’asseoir"
       ],
@@ -43277,7 +43277,7 @@
       "q": "¿Qué significa 'Tsuri' en los nombres Tsuri-goshi y Tsurikomi-goshi?",
       "opts": [
         "Dar la vuelta",
-        "Levantar (como al pescar)",
+        "Levantar",
         "Inmovilizar",
         "Sentarse"
       ],
@@ -43288,7 +43288,7 @@
       "q": "Cosa significa 'Tsuri' nei nomi Tsuri-goshi e Tsurikomi-goshi?",
       "opts": [
         "Ribaltare",
-        "Sollevare (come pescando)",
+        "Sollevare",
         "Trattenere",
         "Sedersi"
       ],
@@ -43299,7 +43299,7 @@
       "q": "O que significa 'Tsuri' nos nomes Tsuri-goshi e Tsurikomi-goshi?",
       "opts": [
         "Reverter",
-        "Levantar (como na pesca)",
+        "Levantar",
         "Imobilizar",
         "Sentar"
       ],
@@ -43310,7 +43310,7 @@
       "q": "Что означает «Цури» (Tsuri) в названиях Цури-госи и Цурикоми-госи?",
       "opts": [
         "Переворачивать",
-        "Поднимать (как при ужении рыбы)",
+        "Поднимать",
         "Удерживать",
         "Сидеть"
       ],
@@ -43423,7 +43423,7 @@
       "q": "Šta znači 'Gyaku' u nazivu Gyaku-juji-jime?",
       "opts": [
         "Jednostruko",
-        "Obrnuto (suprotno)",
+        "Obrnuto",
         "Dvostruko",
         "Poluga"
       ],
@@ -43434,7 +43434,7 @@
       "q": "What does 'Gyaku' mean in the name Gyaku-juji-jime?",
       "opts": [
         "Single",
-        "Reverse (opposite)",
+        "Reverse",
         "Double",
         "Armlock"
       ],
@@ -43445,7 +43445,7 @@
       "q": "Was bedeutet „Gyaku“ im Namen Gyaku-juji-jime?",
       "opts": [
         "Einfach",
-        "Umgekehrt (entgegengesetzt)",
+        "Umgekehrt",
         "Doppelt",
         "Hebel"
       ],
@@ -43456,7 +43456,7 @@
       "q": "Que signifie « Gyaku » dans le nom Gyaku-juji-jime ?",
       "opts": [
         "Simple",
-        "Inversé (opposé)",
+        "Inversé",
         "Double",
         "Clé"
       ],
@@ -43467,7 +43467,7 @@
       "q": "¿Qué significa 'Gyaku' en el nombre Gyaku-juji-jime?",
       "opts": [
         "Simple",
-        "Invertido (contrario)",
+        "Invertido",
         "Doble",
         "Luxación"
       ],
@@ -43478,7 +43478,7 @@
       "q": "Cosa significa 'Gyaku' nel nome Gyaku-juji-jime?",
       "opts": [
         "Singolo",
-        "Inverso (contrario)",
+        "Inverso",
         "Doppio",
         "Leva"
       ],
@@ -43489,7 +43489,7 @@
       "q": "O que significa 'Gyaku' no nome Gyaku-juji-jime?",
       "opts": [
         "Simples",
-        "Invertido (oposto)",
+        "Invertido",
         "Duplo",
         "Chave de braço"
       ],
@@ -43500,7 +43500,7 @@
       "q": "Что означает «Гяку» (Gyaku) в названии Гяку-дзюдзи-дзимэ?",
       "opts": [
         "Одинарный",
-        "Обратный (противоположный)",
+        "Обратный",
         "Двойной",
         "Рычаг на руку"
       ],
@@ -43517,7 +43517,7 @@
     "sr": {
       "q": "Šta znači 'Nami' u nazivu Nami-juji-jime?",
       "opts": [
-        "Običan (normalan)",
+        "Običan",
         "Dugački",
         "Obrnut",
         "Dvostruki"
@@ -43528,7 +43528,7 @@
     "en": {
       "q": "What does 'Nami' mean in the name Nami-juji-jime?",
       "opts": [
-        "Ordinary (normal)",
+        "Ordinary",
         "Long",
         "Reverse",
         "Double"
@@ -43539,7 +43539,7 @@
     "de": {
       "q": "Was bedeutet „Nami“ im Namen Nami-juji-jime?",
       "opts": [
-        "Gewöhnlich (normal)",
+        "Gewöhnlich",
         "Lang",
         "Umgekehrt",
         "Doppelt"
@@ -43550,7 +43550,7 @@
     "fr": {
       "q": "Que signifie « Nami » dans le nom Nami-juji-jime ?",
       "opts": [
-        "Ordinaire (normal)",
+        "Ordinaire",
         "Long",
         "Inversé",
         "Double"
@@ -43561,7 +43561,7 @@
     "es": {
       "q": "¿Qué significa 'Nami' en el nombre Nami-juji-jime?",
       "opts": [
-        "Normal (corriente)",
+        "Normal",
         "Largo",
         "Invertido",
         "Doble"
@@ -43572,7 +43572,7 @@
     "it": {
       "q": "Cosa significa 'Nami' nel nome Nami-juji-jime?",
       "opts": [
-        "Normale (comune)",
+        "Normale",
         "Lungo",
         "Inverso",
         "Doppio"
@@ -43583,7 +43583,7 @@
     "pt": {
       "q": "O que significa 'Nami' no nome Nami-juji-jime?",
       "opts": [
-        "Comum (normal)",
+        "Comum",
         "Longo",
         "Invertido",
         "Duplo"
@@ -43594,7 +43594,7 @@
     "ru": {
       "q": "Что означает «Нами» (Nami) в названии Нами-дзюдзи-дзимэ?",
       "opts": [
-        "Обычный (нормальный)",
+        "Обычный",
         "Длинный",
         "Обратный",
         "Двойной"
@@ -43613,12 +43613,12 @@
       "q": "Šta bukvalno znači izraz 'Yuko'?",
       "opts": [
         "Jedan",
-        "Delotvorno (efikasno)",
+        "Delotvorno",
         "Savršeno",
         "Pola"
       ],
       "c": 1,
-      "exp": "'Yuko' je 'delotvorno'. To je ocena ispod Waza-ari."
+      "exp": "'Yuko' je 'delotvorno'. To je bod ispod Waza-ari."
     },
     "en": {
       "q": "What does the term 'Yuko' literally mean?",
@@ -43635,7 +43635,7 @@
       "q": "Was bedeutet der Ausdruck „Yuko“ wörtlich?",
       "opts": [
         "Eins",
-        "Wirksam (effektiv)",
+        "Wirksam",
         "Perfekt",
         "Halb"
       ],
@@ -43657,7 +43657,7 @@
       "q": "¿Qué significa literalmente el término 'Yuko'?",
       "opts": [
         "Uno",
-        "Eficaz (efectivo)",
+        "Eficaz",
         "Perfecto",
         "Mitad"
       ],
@@ -43679,7 +43679,7 @@
       "q": "O que significa literalmente o termo 'Yuko'?",
       "opts": [
         "Um",
-        "Eficaz (efetivo)",
+        "Eficaz",
         "Perfeito",
         "Metade"
       ],
@@ -43690,7 +43690,7 @@
       "q": "Что буквально означает термин «Юко» (Yuko)?",
       "opts": [
         "Один",
-        "Действенный (эффективный)",
+        "Действенный",
         "Совершенный",
         "Половина"
       ],
@@ -43803,7 +43803,7 @@
       "q": "Šta je 'Shomen' u dojou?",
       "opts": [
         "Centar tatamija",
-        "Prednja (počasna) strana dvorane",
+        "Prednja strana dvorane",
         "Zid sa ogledalima",
         "Mesto za zapisničare i sudije"
       ],
@@ -43814,7 +43814,7 @@
       "q": "What is the 'Shomen' in a dojo?",
       "opts": [
         "The center of the tatami",
-        "The front (honored) side of the hall",
+        "The front side of the hall",
         "Mirror wall",
         "Place for scorers and referees"
       ],
@@ -43825,7 +43825,7 @@
       "q": "Was ist „Shomen“ im Dojo?",
       "opts": [
         "Die Mitte der Tatami",
-        "Die Vorderseite (Ehrenseite) der Halle",
+        "Die Vorderseite der Halle",
         "Spiegelwand",
         "Platz für Protokollführer und Kampfrichter"
       ],
@@ -43836,7 +43836,7 @@
       "q": "Qu’est-ce que le « Shomen » dans le dojo ?",
       "opts": [
         "Le centre du tatami",
-        "Le côté avant (d’honneur) de la salle",
+        "Le côté avant de la salle",
         "Le mur de miroirs",
         "La place des marqueurs et des arbitres"
       ],
@@ -43847,7 +43847,7 @@
       "q": "¿Qué es el 'Shomen' en el dojo?",
       "opts": [
         "El centro del tatami",
-        "El frente (lado de honor) de la sala",
+        "El frente de la sala",
         "Pared de espejos",
         "Lugar de anotadores y árbitros"
       ],
@@ -43858,7 +43858,7 @@
       "q": "Che cos'è lo 'Shomen' nel dojo?",
       "opts": [
         "Il centro del tatami",
-        "Il lato frontale (d'onore) della sala",
+        "Il lato frontale della sala",
         "Parete con gli specchi",
         "Posto per segnapunti e arbitri"
       ],
@@ -43869,7 +43869,7 @@
       "q": "O que é o 'Shomen' no dojô?",
       "opts": [
         "O centro do tatame",
-        "A parte da frente (de honra) do salão",
+        "A parte da frente do salão",
         "Parede de espelhos",
         "Lugar de anotadores e árbitros"
       ],
@@ -43880,7 +43880,7 @@
       "q": "Что такое «Сёмэн» (Shomen) в додзё?",
       "opts": [
         "Центр татами",
-        "Передняя (почётная) сторона зала",
+        "Передняя сторона зала",
         "Зеркальная стена",
         "Место для секретарей и судей"
       ],
@@ -44564,7 +44564,7 @@
       "opts": [
         "Obrnuti",
         "Dvostruki",
-        "Pravi (osnovni)",
+        "Pravi",
         "Pola"
       ],
       "c": 2,
@@ -44575,7 +44575,7 @@
       "opts": [
         "Reverse",
         "Double",
-        "True (basic)",
+        "True",
         "Half"
       ],
       "c": 2,
@@ -44586,7 +44586,7 @@
       "opts": [
         "Umgekehrt",
         "Doppelt",
-        "Echt (grundlegend)",
+        "Echt",
         "Halb"
       ],
       "c": 2,
@@ -44597,7 +44597,7 @@
       "opts": [
         "Inversé",
         "Double",
-        "Vrai (de base)",
+        "Vrai",
         "Moitié"
       ],
       "c": 2,
@@ -44608,7 +44608,7 @@
       "opts": [
         "Invertido",
         "Doble",
-        "Verdadero (básico)",
+        "Verdadero",
         "Mitad"
       ],
       "c": 2,
@@ -44619,7 +44619,7 @@
       "opts": [
         "Inverso",
         "Doppio",
-        "Vero (di base)",
+        "Vero",
         "Metà"
       ],
       "c": 2,
@@ -44630,7 +44630,7 @@
       "opts": [
         "Invertido",
         "Duplo",
-        "Verdadeiro (básico)",
+        "Verdadeiro",
         "Meio"
       ],
       "c": 2,
@@ -44641,7 +44641,7 @@
       "opts": [
         "Обратный",
         "Двойной",
-        "Настоящий (основной)",
+        "Настоящий",
         "Половина"
       ],
       "c": 2,
@@ -46749,7 +46749,7 @@
       "opts": [
         "Osaka",
         "Tokio",
-        "Mikage (današnji Kobe), Japan",
+        "Mikage, Japan",
         "Kjoto"
       ],
       "c": 2,
@@ -46760,7 +46760,7 @@
       "opts": [
         "Osaka",
         "Tokyo",
-        "Mikage (today's Kobe), Japan",
+        "Mikage, Japan",
         "Kyoto"
       ],
       "c": 2,
@@ -46771,7 +46771,7 @@
       "opts": [
         "Osaka",
         "Tokio",
-        "Mikage (heute Kobe), Japan",
+        "Mikage, Japan",
         "Kyoto"
       ],
       "c": 2,
@@ -46782,7 +46782,7 @@
       "opts": [
         "Osaka",
         "Tokyo",
-        "Mikage (aujourd’hui Kobe), Japon",
+        "Mikage, Japon",
         "Kyoto"
       ],
       "c": 2,
@@ -46793,7 +46793,7 @@
       "opts": [
         "Osaka",
         "Tokio",
-        "Mikage (hoy Kobe), Japón",
+        "Mikage, Japón",
         "Kioto"
       ],
       "c": 2,
@@ -46804,7 +46804,7 @@
       "opts": [
         "Osaka",
         "Tokyo",
-        "Mikage (oggi Kobe), Giappone",
+        "Mikage, Giappone",
         "Kyoto"
       ],
       "c": 2,
@@ -46815,7 +46815,7 @@
       "opts": [
         "Osaka",
         "Tóquio",
-        "Mikage (atual Kobe), Japão",
+        "Mikage, Japão",
         "Quioto"
       ],
       "c": 2,
@@ -46826,7 +46826,7 @@
       "opts": [
         "Осака",
         "Токио",
-        "Микагэ (нынешний Кобе), Япония",
+        "Микагэ, Япония",
         "Киото"
       ],
       "c": 2,
@@ -47887,7 +47887,7 @@
     "sr": {
       "q": "Šta znači 'Nintai' u japanskoj borilačkoj tradiciji?",
       "opts": [
-        "Strpljenje (izdržljivost)",
+        "Strpljenje",
         "Čast",
         "Hrabrost",
         "Brzina"
@@ -47898,7 +47898,7 @@
     "en": {
       "q": "What does 'Nintai' mean in the Japanese martial tradition?",
       "opts": [
-        "Patience (endurance)",
+        "Patience",
         "Honor",
         "Courage",
         "Speed"
@@ -47909,7 +47909,7 @@
     "de": {
       "q": "Was bedeutet „Nintai“ in der japanischen Kampfkunsttradition?",
       "opts": [
-        "Geduld (Ausdauer)",
+        "Geduld",
         "Ehre",
         "Mut",
         "Schnelligkeit"
@@ -47920,7 +47920,7 @@
     "fr": {
       "q": "Que signifie « Nintai » dans la tradition martiale japonaise ?",
       "opts": [
-        "Patience (endurance)",
+        "Patience",
         "Honneur",
         "Courage",
         "Vitesse"
@@ -47931,7 +47931,7 @@
     "es": {
       "q": "¿Qué significa 'Nintai' en la tradición marcial japonesa?",
       "opts": [
-        "Paciencia (perseverancia)",
+        "Paciencia",
         "Honor",
         "Valentía",
         "Velocidad"
@@ -47942,7 +47942,7 @@
     "it": {
       "q": "Cosa significa 'Nintai' nella tradizione marziale giapponese?",
       "opts": [
-        "Pazienza (perseveranza)",
+        "Pazienza",
         "Onore",
         "Coraggio",
         "Velocità"
@@ -47953,7 +47953,7 @@
     "pt": {
       "q": "O que significa 'Nintai' na tradição marcial japonesa?",
       "opts": [
-        "Paciência (perseverança)",
+        "Paciência",
         "Honra",
         "Coragem",
         "Velocidade"
@@ -47964,7 +47964,7 @@
     "ru": {
       "q": "Что означает «Нинтай» (Nintai) в японской боевой традиции?",
       "opts": [
-        "Терпение (выносливость)",
+        "Терпение",
         "Честь",
         "Смелость",
         "Скорость"
@@ -48174,7 +48174,7 @@
       "opts": [
         "Mir",
         "Snaga",
-        "Iskrenost (istina)",
+        "Iskrenost",
         "Hrabrost"
       ],
       "c": 2,
@@ -48185,7 +48185,7 @@
       "opts": [
         "Peace",
         "Strength",
-        "Sincerity (truth)",
+        "Sincerity",
         "Courage"
       ],
       "c": 2,
@@ -48196,7 +48196,7 @@
       "opts": [
         "Frieden",
         "Kraft",
-        "Aufrichtigkeit (Wahrheit)",
+        "Aufrichtigkeit",
         "Mut"
       ],
       "c": 2,
@@ -48207,7 +48207,7 @@
       "opts": [
         "Paix",
         "Force",
-        "Sincérité (vérité)",
+        "Sincérité",
         "Courage"
       ],
       "c": 2,
@@ -48218,7 +48218,7 @@
       "opts": [
         "Paz",
         "Fuerza",
-        "Sinceridad (verdad)",
+        "Sinceridad",
         "Valentía"
       ],
       "c": 2,
@@ -48229,7 +48229,7 @@
       "opts": [
         "Pace",
         "Forza",
-        "Sincerità (verità)",
+        "Sincerità",
         "Coraggio"
       ],
       "c": 2,
@@ -48240,7 +48240,7 @@
       "opts": [
         "Paz",
         "Força",
-        "Sinceridade (verdade)",
+        "Sinceridade",
         "Coragem"
       ],
       "c": 2,
@@ -48251,7 +48251,7 @@
       "opts": [
         "Мир",
         "Сила",
-        "Искренность (истина)",
+        "Искренность",
         "Смелость"
       ],
       "c": 2,
@@ -48364,7 +48364,7 @@
       "opts": [
         "Dojo i sensei",
         "Telo i um",
-        "Ja i drugi (sopstvena osoba i druga osoba)",
+        "Ja i drugi",
         "Pobeda i poraz"
       ],
       "c": 2,
@@ -48375,7 +48375,7 @@
       "opts": [
         "Dojo and sensei",
         "Body and mind",
-        "Self and others (oneself and the other)",
+        "Self and others",
         "Victory and defeat"
       ],
       "c": 2,
@@ -48386,7 +48386,7 @@
       "opts": [
         "Dojo und Sensei",
         "Körper und Geist",
-        "Ich und andere (selbst und andere)",
+        "Ich und andere",
         "Sieg und Niederlage"
       ],
       "c": 2,
@@ -48397,7 +48397,7 @@
       "opts": [
         "Le dojo et le sensei",
         "Le corps et l’esprit",
-        "Moi et les autres (soi et autrui)",
+        "Moi et les autres",
         "La victoire et la défaite"
       ],
       "c": 2,
@@ -48408,7 +48408,7 @@
       "opts": [
         "Dojo y sensei",
         "Cuerpo y mente",
-        "Yo y los demás (uno mismo y los otros)",
+        "Yo y los demás",
         "Victoria y derrota"
       ],
       "c": 2,
@@ -48419,7 +48419,7 @@
       "opts": [
         "Dojo e sensei",
         "Corpo e mente",
-        "Io e gli altri (me stesso e gli altri)",
+        "Io e gli altri",
         "Vittoria e sconfitta"
       ],
       "c": 2,
@@ -48430,7 +48430,7 @@
       "opts": [
         "Dojô e sensei",
         "Corpo e mente",
-        "Eu e os outros (si mesmo e os outros)",
+        "Eu e os outros",
         "Vitória e derrota"
       ],
       "c": 2,
@@ -48441,7 +48441,7 @@
       "opts": [
         "Додзё и сэнсэй",
         "Тело и разум",
-        "Я и другие (сам и другие)",
+        "Я и другие",
         "Победа и поражение"
       ],
       "c": 2,
@@ -48458,7 +48458,7 @@
       "q": "Šta znači 'Doryoku'?",
       "opts": [
         "Mir",
-        "Trud (napor)",
+        "Trud",
         "Poštovanje",
         "Pobeda"
       ],
@@ -48469,7 +48469,7 @@
       "q": "What does 'Doryoku' mean?",
       "opts": [
         "Peace",
-        "Effort (hard work)",
+        "Effort",
         "Respect",
         "Victory"
       ],
@@ -48480,7 +48480,7 @@
       "q": "Was bedeutet „Doryoku“?",
       "opts": [
         "Frieden",
-        "Mühe (Anstrengung)",
+        "Mühe",
         "Respekt",
         "Sieg"
       ],
@@ -48491,7 +48491,7 @@
       "q": "Que signifie « Doryoku » ?",
       "opts": [
         "Paix",
-        "Effort (travail)",
+        "Effort",
         "Respect",
         "Victoire"
       ],
@@ -48502,7 +48502,7 @@
       "q": "¿Qué significa 'Doryoku'?",
       "opts": [
         "Paz",
-        "Esfuerzo (empeño)",
+        "Esfuerzo",
         "Respeto",
         "Victoria"
       ],
@@ -48513,7 +48513,7 @@
       "q": "Cosa significa 'Doryoku'?",
       "opts": [
         "Pace",
-        "Impegno (sforzo)",
+        "Impegno",
         "Rispetto",
         "Vittoria"
       ],
@@ -48524,7 +48524,7 @@
       "q": "O que significa 'Doryoku'?",
       "opts": [
         "Paz",
-        "Esforço (empenho)",
+        "Esforço",
         "Respeito",
         "Vitória"
       ],
@@ -48535,7 +48535,7 @@
       "q": "Что означает «Дорёку» (Doryoku)?",
       "opts": [
         "Мир",
-        "Труд (усилие)",
+        "Труд",
         "Уважение",
         "Победа"
       ],
@@ -48649,7 +48649,7 @@
       "opts": [
         "Sudija",
         "Mesto na tatamiju",
-        "Partner (druga osoba, protivnik)",
+        "Partner",
         "Učitelj"
       ],
       "c": 2,
@@ -48660,7 +48660,7 @@
       "opts": [
         "Referee",
         "A place on the mat",
-        "Partner (the other person, the opponent)",
+        "Partner",
         "Teacher"
       ],
       "c": 2,
@@ -48671,7 +48671,7 @@
       "opts": [
         "Kampfrichter",
         "Ein Platz auf der Matte",
-        "Partner (die andere Person, Gegner)",
+        "Partner",
         "Lehrer"
       ],
       "c": 2,
@@ -48682,7 +48682,7 @@
       "opts": [
         "Arbitre",
         "Une place sur le tatami",
-        "Partenaire (l’autre personne, l’adversaire)",
+        "Partenaire",
         "Professeur"
       ],
       "c": 2,
@@ -48693,7 +48693,7 @@
       "opts": [
         "Árbitro",
         "Un lugar en el tatami",
-        "Compañero (otra persona, oponente)",
+        "Compañero",
         "Maestro"
       ],
       "c": 2,
@@ -48704,7 +48704,7 @@
       "opts": [
         "Arbitro",
         "Un posto sul tatami",
-        "Partner (l'altra persona, l'avversario)",
+        "Partner",
         "Maestro"
       ],
       "c": 2,
@@ -48715,7 +48715,7 @@
       "opts": [
         "Árbitro",
         "Um lugar no tatame",
-        "Parceiro (a outra pessoa, o adversário)",
+        "Parceiro",
         "Professor"
       ],
       "c": 2,
@@ -48726,7 +48726,7 @@
       "opts": [
         "Судья",
         "Место на татами",
-        "Партнёр (другой человек, соперник)",
+        "Партнёр",
         "Учитель"
       ],
       "c": 2,
@@ -49215,15 +49215,15 @@
     "type": "situacija",
     "videoId": null,
     "sr": {
-      "q": "Držiš protivnika u Kesa-gatame i on se oslobodi posle 7 sekundi. Koja je ocena?",
+      "q": "Držiš protivnika u Kesa-gatame i on se oslobodi posle 7 sekundi. Koji je rezultat?",
       "opts": [
         "Waza-ari",
         "Yuko",
         "Ippon",
-        "Nema ocene"
+        "Nema rezultata"
       ],
       "c": 1,
-      "exp": "Zadržavanje od 5 do 9 sekundi se ocenjuje kao Yuko."
+      "exp": "Zadržavanje od 5 do 9 sekundi donosi Yuko."
     },
     "en": {
       "q": "You hold your opponent in Kesa-gatame and they escape after 7 seconds. What is the score?",
@@ -49248,15 +49248,15 @@
       "exp": "Ein Haltegriff von 5 bis 9 Sekunden wird als Yuko gewertet."
     },
     "fr": {
-      "q": "Tu tiens ton adversaire en Kesa-gatame et il se libère au bout de 7 secondes. Quelle est la note ?",
+      "q": "Tu tiens ton adversaire en Kesa-gatame et il se libère au bout de 7 secondes. Quel est le score ?",
       "opts": [
         "Waza-ari",
         "Yuko",
         "Ippon",
-        "Aucune note"
+        "Aucun score"
       ],
       "c": 1,
-      "exp": "Une immobilisation de 5 à 9 secondes est notée Yuko."
+      "exp": "Une immobilisation de 5 à 9 secondes vaut Yuko."
     },
     "es": {
       "q": "Mantienes a tu oponente en Kesa-gatame y se libera a los 7 segundos. ¿Qué puntuación se da?",
@@ -49292,15 +49292,15 @@
       "exp": "Uma imobilização de 5 a 9 segundos vale Yuko."
     },
     "ru": {
-      "q": "Ты удерживаешь соперника в Кэса-гатамэ, и он освобождается через 7 секунд. Какая оценка?",
+      "q": "Ты удерживаешь соперника в Кэса-гатамэ, и он освобождается через 7 секунд. Какой результат?",
       "opts": [
         "Вадза-ари",
         "Юко",
         "Иппон",
-        "Оценки нет"
+        "Результата нет"
       ],
       "c": 1,
-      "exp": "Удержание от 5 до 9 секунд оценивается как Юко."
+      "exp": "Удержание от 5 до 9 секунд засчитывается как Юко."
     },
     "c": 1
   },
@@ -49310,12 +49310,12 @@
     "type": "situacija",
     "videoId": null,
     "sr": {
-      "q": "Držiš protivnika u Kesa-gatame i on se oslobodi posle 12 sekundi. Koja je ocena?",
+      "q": "Držiš protivnika u Kesa-gatame i on se oslobodi posle 12 sekundi. Koji je rezultat?",
       "opts": [
         "Yuko",
         "Ippon",
         "Waza-ari",
-        "Nema ocene"
+        "Nema rezultata"
       ],
       "c": 2,
       "exp": "Zadržavanje od 10 do 19 sekundi je Waza-ari, a 20 sekundi je Ippon."
@@ -49343,12 +49343,12 @@
       "exp": "Ein Haltegriff von 10 bis 19 Sekunden ist Waza-ari, und 20 Sekunden sind Ippon."
     },
     "fr": {
-      "q": "Tu tiens ton adversaire en Kesa-gatame et il se libère au bout de 12 secondes. Quelle est la note ?",
+      "q": "Tu tiens ton adversaire en Kesa-gatame et il se libère au bout de 12 secondes. Quel est le score ?",
       "opts": [
         "Yuko",
         "Ippon",
         "Waza-ari",
-        "Aucune note"
+        "Aucun score"
       ],
       "c": 2,
       "exp": "Une immobilisation de 10 à 19 secondes vaut Waza-ari, et 20 secondes valent Ippon."
@@ -49387,12 +49387,12 @@
       "exp": "Uma imobilização de 10 a 19 segundos vale Waza-ari, e de 20 segundos, Ippon."
     },
     "ru": {
-      "q": "Ты удерживаешь соперника в Кэса-гатамэ, и он освобождается через 12 секунд. Какая оценка?",
+      "q": "Ты удерживаешь соперника в Кэса-гатамэ, и он освобождается через 12 секунд. Какой результат?",
       "opts": [
         "Юко",
         "Иппон",
         "Вадза-ари",
-        "Оценки нет"
+        "Результата нет"
       ],
       "c": 2,
       "exp": "Удержание от 10 до 19 секунд — это Вадза-ари, а 20 секунд — Иппон."
@@ -49405,15 +49405,15 @@
     "type": "situacija",
     "videoId": null,
     "sr": {
-      "q": "Držiš protivnika u zadržavanju samo 4 sekunde, a onda se oslobodi. Koja je ocena?",
+      "q": "Držiš protivnika u zadržavanju samo 4 sekunde, a onda se oslobodi. Koji je rezultat?",
       "opts": [
-        "Nema ocene",
+        "Nema rezultata",
         "Waza-ari",
         "Shido protivniku",
         "Yuko"
       ],
       "c": 0,
-      "exp": "Za ocenu je potrebno bar 5 sekundi zadržavanja."
+      "exp": "Za rezultat je potrebno bar 5 sekundi zadržavanja."
     },
     "en": {
       "q": "You hold your opponent in a hold-down for only 4 seconds, and then they escape. What is the score?",
@@ -49438,15 +49438,15 @@
       "exp": "Für eine Wertung braucht man mindestens 5 Sekunden Haltegriff."
     },
     "fr": {
-      "q": "Tu tiens ton adversaire en immobilisation seulement 4 secondes, puis il se libère. Quelle est la note ?",
+      "q": "Tu tiens ton adversaire en immobilisation seulement 4 secondes, puis il se libère. Quel est le score ?",
       "opts": [
-        "Aucune note",
+        "Aucun score",
         "Waza-ari",
         "Shido à l’adversaire",
         "Yuko"
       ],
       "c": 0,
-      "exp": "Pour avoir une note, il faut au moins 5 secondes d’immobilisation."
+      "exp": "Pour marquer un score, il faut au moins 5 secondes d’immobilisation."
     },
     "es": {
       "q": "Mantienes a tu oponente inmovilizado solo 4 segundos y después se libera. ¿Qué puntuación se da?",
@@ -49482,15 +49482,15 @@
       "exp": "Para pontuar, é preciso imobilizar por pelo menos 5 segundos."
     },
     "ru": {
-      "q": "Ты удерживаешь соперника в удержании всего 4 секунды, а потом он освобождается. Какая оценка?",
+      "q": "Ты удерживаешь соперника в удержании всего 4 секунды, а потом он освобождается. Какой результат?",
       "opts": [
-        "Оценки нет",
+        "Результата нет",
         "Вадза-ари",
         "Шидо сопернику",
         "Юко"
       ],
       "c": 0,
-      "exp": "Для оценки нужно удержание минимум 5 секунд."
+      "exp": "Для результата нужно удержание минимум 5 секунд."
     },
     "c": 0
   },
