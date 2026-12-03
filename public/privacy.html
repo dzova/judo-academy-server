@@ -31,7 +31,7 @@
 
 <h1>JUDOACADEMY</h1>
 <h2 style="margin-top:0;">Privacy Policy</h2>
-<p class="meta">Version 1.6 · November 2026 · Judo Academy</p>
+<p class="meta">Version 1.7 · December 2026 · Judo Academy</p>
 
 <p>This Privacy Policy explains what data Judo Academy collects, how it is used and how it is protected. Judo Academy is designed to be used by learners of all ages, including children, and this policy has been written to comply with the Google Play Families Policy, COPPA (US) and the GDPR, including its provisions on children's data (GDPR-K). Our principle is simple: we collect only what is necessary for the application to function.</p>
 
@@ -40,6 +40,8 @@
 <ul>
   <li>XP, level, badges and training statistics *</li>
   <li>Judo Journal entries and notes *</li>
+  <li>Scouting history (opponent analyses you save) *</li>
+  <li>Monthly activity summary and Monthly Progress Report history (see Section 3.1) *</li>
   <li>AI Sensei conversation history (up to 100 messages) *</li>
   <li>Application settings (language, theme, sound, haptics)</li>
   <li>Streak and daily progress</li>
@@ -57,10 +59,11 @@
   <li>Belt and grading date (used to sync your progress across devices)</li>
   <li>Birth year (used to personalise AI recommendations and to determine whether age-appropriate safeguards, such as a parental confirmation step, apply to your account — see Section 5)</li>
   <li>Total XP (for leaderboard display)</li>
-  <li>Judo Journal entries, notes and AI Sensei conversation history (used to keep this data available across devices)</li>
+  <li>Judo Journal entries, notes, Scouting history and AI Sensei conversation history (used to keep this data available across devices)</li>
+  <li>A monthly activity summary (numbers only, such as active days, quizzes played, XP, quiz accuracy by topic, number of Journal entries with average ratings, approximate training minutes, and the names of techniques you chose in the Journal and in Scouting) and the Monthly Progress Reports generated for you (used to show your progress month by month and to keep it available across devices)</li>
   <li>Purchase and subscription status (Premium), managed through Google Play Billing</li>
   <li>Ratings (thumbs up / thumbs down) you give to AI responses, together with the text of the rated response. If you give a thumbs-down to an AI Sensei answer, the question it responded to (up to 1,000 characters) is stored with the rating, so we can understand what went wrong and improve the answers</li>
-  <li>A screenshot you choose to attach to a bug report, if you submit one</li>
+  <li>A screenshot or an image from your gallery that you choose to attach to a bug report, if you submit one. The report may also include the name of the screen you were on before opening it and, where relevant, the name of the technique you were viewing</li>
 </ul>
 <p>Without Google sign-in, no data is transmitted to the server. The application is fully functional without signing in.</p>
 
@@ -77,20 +80,22 @@
 <p>Requests are processed within 30 days. Data stored only locally on your device (see Section 1) is not affected by a server-side deletion request and is removed by uninstalling the application or clearing its data.</p>
 
 <h2>3. AI Features</h2>
-<p>The application uses a cloud AI service for: AI Sensei (personalised judo advisor), Scouting (opponent analysis) and Judo Journal (training analysis). The AI provider is <strong>Anthropic</strong> (Claude models).</p>
+<p>The application uses a cloud AI service for: AI Sensei (personalised judo advisor), Scouting (opponent analysis), Judo Journal (training analysis) and the Monthly Progress Report (a Premium feature that writes a short monthly analysis of your progress, only when you ask for it). The AI provider is <strong>Anthropic</strong> (Claude models).</p>
 
 <h3>3.1 What Is Sent to the AI Service</h3>
 <ul>
   <li>The text of your message or entry</li>
   <li>Belt and level context (if you have set up a profile)</li>
   <li>Previous messages within the same session</li>
+  <li>Your age group (child, teenager or adult, derived from the birth year you entered; if you have not entered it, the teenager setting is used) so that the answer is written appropriately</li>
 </ul>
+<p>For the Monthly Progress Report, which you request yourself, the following is also sent: the numbers from your monthly activity summary (not your individual Journal entries or notes), the names of techniques you chose in the Journal and in Scouting, your average Journal ratings and approximate training minutes, the names and completion status of the items on your belt-exam checklist, and the plan section of your previous report, so the analysis can follow up on it. You can request at most two reports for the same month.</p>
 
 <h3>3.2 What Is NOT Sent</h3>
 <ul>
   <li>Your name, email or identifying information</li>
-  <li>History from previous sessions</li>
-  <li>Any local data other than what you explicitly enter</li>
+  <li>History from previous sessions (except the plan section of your previous Monthly Progress Report, as described above)</li>
+  <li>Any local data other than what you explicitly enter and, for the Monthly Progress Report, the summary described in Section 3.1</li>
 </ul>
 <p>Anthropic processes this data as our data processor, in accordance with its own privacy policy, solely to generate a response to your request. Data sent to the AI service is not permanently stored on our servers beyond what is described in Section 1. If our AI provider changes, this policy and the in-app settings will be updated accordingly.</p>
 
@@ -99,7 +104,7 @@
 <ul>
   <li><strong>Google (Sign-In / OAuth):</strong> used to authenticate your account. Google receives the basic profile information involved in sign-in (email, name, profile photo).</li>
   <li><strong>Google Play Billing:</strong> processes Premium purchases and subscriptions. We do not receive or store your payment card details — only the resulting purchase/subscription status.</li>
-  <li><strong>Cloudinary:</strong> stores screenshots that you voluntarily attach to a bug report, so we can review and fix the issue. Used only if you choose to attach a screenshot.</li>
+  <li><strong>Cloudinary:</strong> stores screenshots and images that you voluntarily attach to a bug report, so we can review and fix the issue. Used only if you choose to attach one.</li>
 </ul>
 <p>We do not use any advertising SDKs, and we do not share data with data brokers or use it for behavioural advertising.</p>
 
@@ -110,7 +115,7 @@
 <p>Judo Academy is designed to be usable by young learners, including children under 13, alongside teenagers and adults. Registration requires a minimum age of 8. We are committed to following the <a href="https://support.google.com/googleplay/android-developer/answer/9893335" target="_blank" rel="noopener">Google Play Families Policy</a>, COPPA and GDPR-K.</p>
 <p>Because of this, the application applies the following safeguards for accounts identified as belonging to a child, based on the birth year provided at sign-up:</p>
 <ul>
-  <li><strong>Parental confirmation before any AI feature:</strong> the first time a child account uses AI Sensei, Scouting or Judo Journal analysis, a simple confirmation step is shown asking a parent or guardian to acknowledge the feature before it becomes available. This confirmation is shared across all three AI features and is remembered for that account going forward.</li>
+  <li><strong>Parental confirmation before any AI feature:</strong> the first time a child account uses AI Sensei, Scouting, Judo Journal analysis or the Monthly Progress Report, a simple confirmation step is shown asking a parent or guardian to acknowledge the feature before it becomes available. This confirmation is shared across all AI features and is remembered for that account going forward.</li>
   <li><strong>Parental confirmation before every purchase:</strong> a child account is shown a confirmation step before any Premium purchase is completed, to prevent accidental or unsupervised spending. This step is shown every time, and is not remembered.</li>
   <li><strong>No behavioural advertising, no ads:</strong> the application contains no advertising SDKs of any kind.</li>
   <li><strong>No third-party analytics targeting children:</strong> as described in Section 4, all analytics stay on our own servers and are used only to operate and improve the application.</li>
@@ -141,12 +146,12 @@
   <li><strong>Email:</strong> <a href="mailto:judo.academy.world@gmail.com">judo.academy.world@gmail.com</a></li>
   <li><strong>Response time:</strong> Within 30 days of receiving your request</li>
   <li><strong>Application:</strong> Judo Academy (com.judoacademy.app)</li>
-  <li><strong>Date:</strong> November 2026</li>
+  <li><strong>Date:</strong> December 2026</li>
 </ul>
 <p>If you believe your data has not been handled correctly, you have the right to lodge a complaint with the data protection authority in your country.</p>
 
 <footer>
-  Judo Academy · Privacy Policy v1.6 · <a href="mailto:judo.academy.world@gmail.com">judo.academy.world@gmail.com</a> · © 2026 Judo Academy
+  Judo Academy · Privacy Policy v1.7 · <a href="mailto:judo.academy.world@gmail.com">judo.academy.world@gmail.com</a> · © 2026 Judo Academy
 </footer>
 
 </body>
