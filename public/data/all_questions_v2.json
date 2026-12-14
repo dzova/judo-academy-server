@@ -293,9 +293,9 @@
       "q": "Šta znači 'Ippon' u borbi?",
       "opts": [
         "Savršena pobeda koja donosi trenutnu i konačnu pobedu",
-        "Waza-ari (rezultat niži od Ippona)",
-        "Shido (kazna)",
-        "Hansoku-make (diskvalifikacija)"
+        "Waza-ari",
+        "Shido",
+        "Hansoku-make"
       ],
       "c": 0,
       "exp": "Ippon je maksimalni rezultat i donosi trenutnu pobedu. Može se postići kvalitetnim bacanjem na leđa, zadržavanjem od 20 sekundi ili predajom protivnika."
@@ -304,9 +304,9 @@
       "q": "What does 'Ippon' mean in a contest?",
       "opts": [
         "Perfect victory – immediate win",
-        "Waza-ari (score below Ippon)",
-        "Shido (penalty)",
-        "Hansoku-make (disqualification)"
+        "Waza-ari",
+        "Shido",
+        "Hansoku-make"
       ],
       "c": 0,
       "exp": "Ippon is the maximum score and ends the contest immediately. It can be awarded for a high-quality throw onto the back, a 20-second hold or submission."
@@ -315,9 +315,9 @@
       "q": "Was bedeutet 'Ippon' in einem Wettkampf?",
       "opts": [
         "Vollständiger Sieg – sofortiger Gewinn",
-        "Waza-ari (Wertung unterhalb von Ippon)",
-        "Shido (Strafe)",
-        "Hansoku-make (Disqualifikation)"
+        "Waza-ari",
+        "Shido",
+        "Hansoku-make"
       ],
       "c": 0,
       "exp": "Ippon ist die höchste Wertung und beendet den Kampf sofort. Er kann für einen hochwertigen Wurf auf den Rücken, einen 20-sekündigen Haltegriff oder eine Aufgabe vergeben werden."
@@ -326,9 +326,9 @@
       "q": "Que signifie Ippon dans un combat ?",
       "opts": [
         "Victoire parfaite – gain immédiat",
-        "Waza-ari (score inférieur à Ippon)",
-        "Shido (pénalité)",
-        "Hansoku-make (disqualification)"
+        "Waza-ari",
+        "Shido",
+        "Hansoku-make"
       ],
       "c": 0,
       "exp": "Ippon est le score maximum et met fin au combat immédiatement. Il peut être accordé pour une projection de qualité sur le dos, une immobilisation de 20 secondes ou une soumission."
@@ -337,9 +337,9 @@
       "q": "¿Qué significa 'Ippon' en un combate?",
       "opts": [
         "Victoria perfecta – ganancia inmediata",
-        "Waza-ari (puntuación por debajo de Ippon)",
-        "Shido (penalización)",
-        "Hansoku-make (descalificación)"
+        "Waza-ari",
+        "Shido",
+        "Hansoku-make"
       ],
       "c": 0,
       "exp": "Ippon es la puntuación máxima y pone fin al combate de inmediato. Se puede otorgar por una proyección de gran calidad sobre la espalda, una inmovilización de 20 segundos o una rendición."
@@ -348,9 +348,9 @@
       "q": "Cosa significa Ippon in un combattimento?",
       "opts": [
         "Vittoria perfetta – vittoria immediata",
-        "Waza-ari (punteggio inferiore a Ippon)",
-        "Shido (penalità)",
-        "Hansoku-make (squalifica)"
+        "Waza-ari",
+        "Shido",
+        "Hansoku-make"
       ],
       "c": 0,
       "exp": "Ippon è il punteggio massimo e termina subito il combattimento. Può essere assegnato per una proiezione di alta qualità sulla schiena, un'immobilizzazione di 20 secondi o una resa."
@@ -359,9 +359,9 @@
       "q": "O que significa 'Ippon' em um combate?",
       "opts": [
         "Vitória perfeita – vitória imediata",
-        "Waza-ari (pontuação abaixo de Ippon)",
-        "Shido (penalidade)",
-        "Hansoku-make (desqualificação)"
+        "Waza-ari",
+        "Shido",
+        "Hansoku-make"
       ],
       "c": 0,
       "exp": "Ippon é a pontuação máxima e termina o combate de imediato. Pode ser atribuído por uma projeção de qualidade sobre as costas, uma imobilização de 20 segundos ou uma desistência."
@@ -370,9 +370,9 @@
       "q": "Что означает «Иппон» в схватке?",
       "opts": [
         "Чистая победа — немедленный выигрыш",
-        "Вадза-ари (оценка ниже Иппона)",
-        "Шидо (штраф)",
-        "Хансоку-макэ (дисквалификация)"
+        "Вадза-ари",
+        "Шидо",
+        "Хансоку-макэ"
       ],
       "c": 0,
       "exp": "Иппон — максимальная оценка, которая сразу заканчивает схватку. Её присуждают за качественный бросок на спину, удержание в течение 20 секунд или сдачу соперника."
@@ -1053,9 +1053,9 @@
       "q": "Šta znači komanda 'Matte'?",
       "opts": [
         "Stani/Pauza",
-        "Hajime (počni)",
-        "Sono-mama (zamrzni)",
-        "Osaekomi (zadržavanje počinje)"
+        "Hajime",
+        "Sono-mama",
+        "Osaekomi"
       ],
       "c": 0,
       "exp": "Matte znači 'Stani!' – sudija to koristi kada želi da zaustavi borbu, najčešće zbog izlaska van granica tatamija."
@@ -2763,7 +2763,7 @@
       "q": "Ko je 'Sensei' u džudou?",
       "opts": [
         "Učitelj/trener",
-        "Stariji učenik (Sempai)",
+        "Stariji učenik",
         "Takmičar",
         "Predsednik kluba"
       ],
@@ -2774,7 +2774,7 @@
       "q": "Who is 'Sensei' in judo?",
       "opts": [
         "Teacher / coach",
-        "Senior student (Sempai)",
+        "Senior student",
         "Competitor",
         "Club president"
       ],
@@ -2785,7 +2785,7 @@
       "q": "Wer ist 'Sensei' im Judo?",
       "opts": [
         "Lehrer / Trainer",
-        "Älterer Schüler (Sempai)",
+        "Älterer Schüler",
         "Wettkämpfer",
         "Vereinspräsident"
       ],
@@ -2796,7 +2796,7 @@
       "q": "Qui est le 'Sensei' en judo ?",
       "opts": [
         "Professeur / entraîneur",
-        "Élève plus ancien (Sempai)",
+        "Élève plus ancien",
         "Compétiteur",
         "Président du club"
       ],
@@ -2807,7 +2807,7 @@
       "q": "¿Quién es el 'Sensei' en judo?",
       "opts": [
         "Profesor / entrenador",
-        "Alumno mayor (Sempai)",
+        "Alumno mayor",
         "Competidor",
         "Presidente del club"
       ],
@@ -2818,7 +2818,7 @@
       "q": "Chi è il 'Sensei' nel judo?",
       "opts": [
         "Insegnante / coach",
-        "Allievo anziano (Sempai)",
+        "Allievo anziano",
         "Atleta in gara",
         "Presidente del club"
       ],
@@ -2829,7 +2829,7 @@
       "q": "Quem é o 'Sensei' no judô?",
       "opts": [
         "Professor / treinador",
-        "Aluno mais velho (Sempai)",
+        "Aluno mais velho",
         "Competidor",
         "Presidente do clube"
       ],
@@ -2840,7 +2840,7 @@
       "q": "Кто такой «Сэнсэй» в дзюдо?",
       "opts": [
         "Учитель / тренер",
-        "Старший ученик (сэмпай)",
+        "Старший ученик",
         "Спортсмен",
         "Президент клуба"
       ],
@@ -4949,7 +4949,7 @@
       "opts": [
         "Da protivniku dosudi Shido zbog negativnog hvata",
         "Da protivniku dosudi Hansoku-make",
-        "Da prekine borbu (Matte) i nastavi bez kazne",
+        "Da prekine borbu i nastavi bez kazne",
         "Ništa, jer je taj hvat potpuno dozvoljen"
       ],
       "c": 0,
@@ -6373,7 +6373,7 @@
       "q": "Ko je Yamashita Yasuhiro i zašto je legenda?",
       "opts": [
         "Nepobeđen 203 meča, 4× svetski prvak, OI 1984. zlatna medalja",
-        "Prvi Japanac koji je osvojio svetsko zlato u džudou (1956)",
+        "Prvi Japanac koji je osvojio svetsko zlato u džudou",
         "Dvostruki olimpijski šampion 1984. i 1988.",
         "Višestruki svetski prvak, ali bez olimpijske medalje"
       ],
@@ -6384,7 +6384,7 @@
       "q": "Who is Yamashita Yasuhiro and why is he a legend?",
       "opts": [
         "Unbeaten in 203 contests over 9 years, 4× World Champion, 1984 Olympic gold",
-        "The first Japanese judoka to win a world title (1956)",
+        "The first Japanese judoka to win a world title",
         "Two-time Olympic champion in 1984 and 1988",
         "A multiple world champion without any Olympic medal"
       ],
@@ -6395,7 +6395,7 @@
       "q": "Wer ist Yamashita Yasuhiro und warum ist er eine Legende?",
       "opts": [
         "203 Kämpfe ungeschlagen über 9 Jahre, 4× Weltmeister, Olympiagold 1984",
-        "Der erste Japaner mit einem WM-Titel im Judo (1956)",
+        "Der erste Japaner mit einem WM-Titel im Judo",
         "Zweifacher Olympiasieger 1984 und 1988",
         "Mehrfacher Weltmeister ohne olympische Medaille"
       ],
@@ -6406,7 +6406,7 @@
       "q": "Qui est Yamashita Yasuhiro et pourquoi est-il une légende ?",
       "opts": [
         "Invaincu sur 203 combats en 9 ans, 4× Champion du Monde, or olympique en 1984",
-        "Le premier Japonais champion du monde de judo (1956)",
+        "Le premier Japonais champion du monde de judo",
         "Double champion olympique en 1984 et 1988",
         "Multiple champion du monde sans médaille olympique"
       ],
@@ -6417,7 +6417,7 @@
       "q": "¿Quién es Yamashita Yasuhiro y por qué es una leyenda?",
       "opts": [
         "Invicto en 203 combates durante 9 años, 4× Campeón del Mundo, oro olímpico en 1984",
-        "El primer japonés campeón del mundo de judo (1956)",
+        "El primer japonés campeón del mundo de judo",
         "Doble campeón olímpico en 1984 y 1988",
         "Varias veces campeón del mundo, pero sin medalla olímpica"
       ],
@@ -6428,7 +6428,7 @@
       "q": "Chi è Yamashita Yasuhiro e perché è una leggenda?",
       "opts": [
         "Imbattuto in 203 incontri per 9 anni, 4 volte Campione del Mondo, oro olimpico nel 1984",
-        "Il primo giapponese campione del mondo di judo (1956)",
+        "Il primo giapponese campione del mondo di judo",
         "Doppio campione olimpico nel 1984 e nel 1988",
         "Più volte campione del mondo ma senza medaglie olimpiche"
       ],
@@ -6439,7 +6439,7 @@
       "q": "Quem é Yamashita Yasuhiro e por que é uma lenda?",
       "opts": [
         "Invicto em 203 combates ao longo de 9 anos, 4× Campeão do Mundo, ouro olímpico em 1984",
-        "O primeiro japonês campeão mundial de judô (1956)",
+        "O primeiro japonês campeão mundial de judô",
         "Bicampeão olímpico em 1984 e 1988",
         "Várias vezes campeão mundial, mas sem medalha olímpica"
       ],
@@ -6450,7 +6450,7 @@
       "q": "Кто такой Ямасита Ясухиро и почему он легенда?",
       "opts": [
         "Не проигрывал 203 схватки подряд в течение 9 лет, 4-кратный чемпион мира, золото Олимпиады 1984 года",
-        "Первый японец — чемпион мира по дзюдо (1956)",
+        "Первый японец — чемпион мира по дзюдо",
         "Двукратный олимпийский чемпион 1984 и 1988 годов",
         "Многократный чемпион мира без олимпийских медалей"
       ],
@@ -9982,8 +9982,8 @@
     "sr": {
       "q": "Šta je 'Kodokan Goshin Jutsu' kata?",
       "opts": [
-        "Kata samoodbrane (moderna, 1956)",
-        "Kata bacanja (klasična)",
+        "Kata samoodbrane",
+        "Kata bacanja",
         "Kata prizemnih tehnika",
         "Kata za takmičarske nastupe"
       ],
@@ -12062,7 +12062,7 @@
       "c": 2,
       "exp": "«Тати» означает «стоя». Тати-вадза — техники в стойке (броски), а нэ-вадза — техники в партере."
     },
-    "c": 0
+    "c": 2
   },
   {
     "level": 3,
@@ -12382,7 +12382,7 @@
         "Die ziehende Hand, meist am Ärmel, die den Wurf führt",
         "Die Hand, die den Revers greift und hebt",
         "Das Bein, das Ukes Standfuß fegt",
-        "Eine Technik, bei der Uke in den Bodenkampf (Ne-waza) gezogen wird"
+        "Eine Technik, bei der Uke in den Bodenkampf gezogen wird"
       ],
       "c": 0,
       "exp": "Hikite = die ziehende Hand (meist am Ärmel); Tsurite = die hebende Hand (meist am Revers). Gemeinsam brechen sie Ukes Gleichgewicht (Kuzushi) und steuern den Wurf. Ohne gutes Hikite hat ein Wurf kaum Kraft."
@@ -15874,8 +15874,8 @@
       "opts": [
         "Rezultat se poništava i borba se ponavlja",
         "Takmičar dobija Shido",
-        "Protivnik pobeđuje — Kiken-gachi (pobeda zbog odustajanja)",
-        "Dosuđuje se Hikiwake (nerešeno)"
+        "Protivnik pobeđuje — Kiken-gachi",
+        "Dosuđuje se Hikiwake"
       ],
       "c": 2,
       "exp": "Takmičar koji odustane ili ne može da nastavi (na primer zbog povrede) gubi, pa protivnik pobeđuje Kiken-gachi (pobeda zbog odustajanja protivnika)."
@@ -15885,8 +15885,8 @@
       "opts": [
         "The result is annulled and the contest is repeated",
         "The competitor receives a Shido",
-        "The opponent wins — Kiken-gachi (win by withdrawal)",
-        "A Hikiwake (draw) is declared"
+        "The opponent wins — Kiken-gachi",
+        "A Hikiwake is declared"
       ],
       "c": 2,
       "exp": "A competitor who withdraws or cannot continue (for example because of injury) loses, so the opponent wins by Kiken-gachi (victory by the opponent's withdrawal)."
@@ -15896,8 +15896,8 @@
       "opts": [
         "Das Ergebnis wird annulliert und der Kampf wiederholt",
         "Der Wettkämpfer bekommt ein Shido",
-        "Der Gegner gewinnt – Kiken-gachi (Sieg durch Aufgabe)",
-        "Es wird Hikiwake (Unentschieden) erklärt"
+        "Der Gegner gewinnt – Kiken-gachi",
+        "Es wird Hikiwake erklärt"
       ],
       "c": 2,
       "exp": "Ein Wettkämpfer, der aufgibt oder nicht weitermachen kann (zum Beispiel wegen einer Verletzung), verliert – der Gegner gewinnt durch Kiken-gachi (Sieg durch Aufgabe des Gegners)."
@@ -15907,8 +15907,8 @@
       "opts": [
         "Le résultat est annulé et le combat est rejoué",
         "Le compétiteur reçoit un Shido",
-        "L'adversaire gagne — Kiken-gachi (victoire par abandon)",
-        "Un hikiwake (nul) est prononcé"
+        "L'adversaire gagne — Kiken-gachi",
+        "Un hikiwake est prononcé"
       ],
       "c": 2,
       "exp": "Un compétiteur qui abandonne ou ne peut pas continuer (par exemple à cause d'une blessure) perd : son adversaire gagne par Kiken-gachi (victoire par abandon de l'adversaire)."
@@ -15918,8 +15918,8 @@
       "opts": [
         "Se anula el resultado y se repite el combate",
         "El competidor recibe un Shido",
-        "El adversario gana: Kiken-gachi (victoria por abandono)",
-        "Se declara Hikiwake (empate)"
+        "El adversario gana: Kiken-gachi",
+        "Se declara Hikiwake"
       ],
       "c": 2,
       "exp": "Un competidor que se retira o no puede continuar (por ejemplo, por una lesión) pierde, por lo que su adversario gana por Kiken-gachi (victoria por abandono del rival)."
@@ -15929,8 +15929,8 @@
       "opts": [
         "Il risultato è annullato e l'incontro si ripete",
         "L'atleta riceve uno Shido",
-        "L'avversario vince — Kiken-gachi (vittoria per abbandono)",
-        "Viene dichiarato Hikiwake (pareggio)"
+        "L'avversario vince — Kiken-gachi",
+        "Viene dichiarato Hikiwake"
       ],
       "c": 2,
       "exp": "Un atleta che si ritira o non può continuare (ad esempio per infortunio) perde, quindi l'avversario vince per Kiken-gachi (vittoria per abbandono dell'avversario)."
@@ -15940,8 +15940,8 @@
       "opts": [
         "O resultado é anulado e o combate se repete",
         "O competidor recebe um Shido",
-        "O adversário ganha — Kiken-gachi (vitória por desistência)",
-        "É declarado Hikiwake (empate)"
+        "O adversário ganha — Kiken-gachi",
+        "É declarado Hikiwake"
       ],
       "c": 2,
       "exp": "Um competidor que desiste ou não pode continuar (por exemplo, por lesão) perde, por isso o adversário ganha por Kiken-gachi (vitória por desistência do adversário)."
@@ -15951,8 +15951,8 @@
       "opts": [
         "Результат аннулируется и схватка переигрывается",
         "Спортсмен получает Шидо",
-        "Побеждает соперник — Кикэн-гати (победа ввиду отказа)",
-        "Объявляется Хикивакэ (ничья)"
+        "Побеждает соперник — Кикэн-гати",
+        "Объявляется Хикивакэ"
       ],
       "c": 2,
       "exp": "Спортсмен, который снялся со схватки или не может её продолжать (например, из-за травмы), проигрывает, поэтому его соперник побеждает Кикэн-гати (победа ввиду отказа соперника)."
@@ -16812,7 +16812,7 @@
       "c": 2,
       "exp": "«До» означает путь — путь обучения и личного развития на всю жизнь, а не только боевое умение. То же «до» есть в каратэ-до, айкидо и кэндо."
     },
-    "c": 1
+    "c": 2
   },
   {
     "level": 2,
@@ -17565,7 +17565,7 @@
       "q": "Что означает «Додзё»?",
       "opts": [
         "Место для тренировок, зал",
-        "Название тренировочной формы (кимоно)",
+        "Название тренировочной формы",
         "Церемония вручения пояса",
         "Японское слово, означающее соревнование"
       ],
@@ -17680,7 +17680,7 @@
         "Bacanja iz stoja",
         "Prizemne tehnike — držanja, gušenja, poluge",
         "Tehnike kretanja i stava",
-        "Forme sa partnerom (kata)"
+        "Forme sa partnerom"
       ],
       "c": 1,
       "exp": "Katame-waza (固技) su parterne tehnike: osaekomi-waza (držanja), shime-waza (gušenja) i kansetsu-waza (poluge na zglobove)."
@@ -17691,7 +17691,7 @@
         "Standing throws",
         "Ground techniques — pins, chokes and joint locks",
         "Movement and stance techniques",
-        "Prearranged forms with a partner (kata)"
+        "Prearranged forms with a partner"
       ],
       "c": 1,
       "exp": "Katame-waza (固技) are ground techniques: osaekomi-waza (pins), shime-waza (chokes) and kansetsu-waza (joint locks)."
@@ -17702,7 +17702,7 @@
         "Standwürfe",
         "Bodentechniken – Halte-, Würge- und Hebeltechniken",
         "Bewegungs- und Standtechniken",
-        "Vorgegebene Formen mit Partner (Kata)"
+        "Vorgegebene Formen mit Partner"
       ],
       "c": 1,
       "exp": "Katame-waza (固技) sind Bodentechniken: Osaekomi-waza (Haltetechniken), Shime-waza (Würgetechniken) und Kansetsu-waza (Gelenkhebeltechniken)."
@@ -17713,7 +17713,7 @@
         "Projections debout",
         "Les techniques au sol — immobilisations, étranglements et clés",
         "Techniques de déplacement et de posture",
-        "Formes préétablies avec partenaire (kata)"
+        "Formes préétablies avec partenaire"
       ],
       "c": 1,
       "exp": "Katame-waza (固技) désigne les techniques au sol : Osaekomi-waza (immobilisations), Shime-waza (étranglements) et Kansetsu-waza (clés articulaires)."
@@ -17724,7 +17724,7 @@
         "Proyecciones de pie",
         "Técnicas de suelo — inmovilizaciones, estrangulaciones y llaves articulares",
         "Técnicas de desplazamiento y postura",
-        "Formas preestablecidas con compañero (kata)"
+        "Formas preestablecidas con compañero"
       ],
       "c": 1,
       "exp": "Katame-waza (固技) son las técnicas de suelo: Osaekomi-waza (inmovilizaciones), Shime-waza (estrangulaciones) y Kansetsu-waza (llaves articulares)."
@@ -17735,7 +17735,7 @@
         "Proiezioni in piedi",
         "Tecniche a terra — immobilizzazioni, strangolamenti e leve articolari",
         "Tecniche di spostamento e postura",
-        "Forme prestabilite con partner (kata)"
+        "Forme prestabilite con partner"
       ],
       "c": 1,
       "exp": "Katame-waza (固技) sono le tecniche a terra: Osaekomi-waza (immobilizzazioni), Shime-waza (strangolamenti) e Kansetsu-waza (leve articolari)."
@@ -17746,7 +17746,7 @@
         "Projeções em pé",
         "Técnicas de solo — imobilizações, estrangulamentos e chaves articulares",
         "Técnicas de deslocamento e postura",
-        "Formas pré-estabelecidas com parceiro (kata)"
+        "Formas pré-estabelecidas com parceiro"
       ],
       "c": 1,
       "exp": "Katame-waza (固技) são as técnicas de solo: Osaekomi-waza (imobilizações), Shime-waza (estrangulamentos) e Kansetsu-waza (chaves articulares)."
@@ -17757,7 +17757,7 @@
         "Броски в стойке",
         "Техники партера — удержания, удушения и болевые приёмы",
         "Техники перемещения и стойки",
-        "Заданные формы с партнёром (ката)"
+        "Заданные формы с партнёром"
       ],
       "c": 1,
       "exp": "Катамэ-вадза (固技) — техники партера: осаэкоми-вадза (удержания), симэ-вадза (удушения) и кансэцу-вадза (болевые приёмы)."
@@ -17869,8 +17869,8 @@
       "opts": [
         "Slobodna borba",
         "Ponavljano vežbanje ulaza u tehniku bez bacanja",
-        "Bacanje sa punim izvođenjem (Nage-komi)",
-        "Vežba padova (Ukemi)"
+        "Bacanje sa punim izvođenjem",
+        "Vežba padova"
       ],
       "c": 1,
       "exp": "Uchi-komi (打ち込み) je metoda treninga gde se ulaz u tehniku ponavlja bez završetka bacanja. Gradi memoriju mišića i automatizam ulaza."
@@ -17880,8 +17880,8 @@
       "opts": [
         "Free fighting",
         "Repeated practice of the entry into a technique without throwing",
-        "Throwing through to the end (Nage-komi)",
-        "Falling practice (Ukemi)"
+        "Throwing through to the end",
+        "Falling practice"
       ],
       "c": 1,
       "exp": "Uchi-komi (打ち込み) is a training method where the entry into a technique is repeated without completing the throw. It builds muscle memory and automatic entry."
@@ -17891,8 +17891,8 @@
       "opts": [
         "Freies Kämpfen",
         "Wiederholtes Üben des Eindrehens in eine Technik ohne Wurf",
-        "Würfe mit voller Ausführung (Nage-komi)",
-        "Fallübung (Ukemi)"
+        "Würfe mit voller Ausführung",
+        "Fallübung"
       ],
       "c": 1,
       "exp": "Uchi-komi (打ち込み) ist eine Trainingsmethode, bei der das Eindrehen in eine Technik wiederholt wird, ohne den Wurf zu vollenden. Es baut Muskelgedächtnis und automatisches Eindrehen auf."
@@ -17902,8 +17902,8 @@
       "opts": [
         "Le combat libre",
         "La répétition de l'entrée dans une technique sans effectuer la projection",
-        "Projection menée jusqu'au bout (nage-komi)",
-        "Entraînement aux chutes (ukemi)"
+        "Projection menée jusqu'au bout",
+        "Entraînement aux chutes"
       ],
       "c": 1,
       "exp": "Uchi-komi (打ち込み) est une méthode d'entraînement où l'on répète l'entrée dans une technique sans aller jusqu'à la projection. Cela construit la mémoire musculaire et automatise l'entrée."
@@ -17913,8 +17913,8 @@
       "opts": [
         "Combate libre",
         "Práctica repetida de la entrada en una técnica sin llegar a proyectar",
-        "Proyección completa (nage-komi)",
-        "Práctica de caídas (ukemi)"
+        "Proyección completa",
+        "Práctica de caídas"
       ],
       "c": 1,
       "exp": "Uchi-komi (打ち込み) es un método de entrenamiento en el que se repite la entrada en una técnica sin completar la proyección. Desarrolla la memoria muscular y una entrada automática."
@@ -17924,8 +17924,8 @@
       "opts": [
         "Combattimento libero",
         "Ripetizione dell'entrata in una tecnica senza proiettare",
-        "Proiezione completa (nage-komi)",
-        "Esercizio di cadute (ukemi)"
+        "Proiezione completa",
+        "Esercizio di cadute"
       ],
       "c": 1,
       "exp": "Uchi-komi (打ち込み) è un metodo di allenamento in cui si ripete l'entrata in una tecnica senza completare la proiezione. Costruisce la memoria muscolare e l'entrata automatica."
@@ -17935,8 +17935,8 @@
       "opts": [
         "Combate livre",
         "Prática repetida da entrada em uma técnica sem executar a projeção",
-        "Projeção completa (nage-komi)",
-        "Treino de quedas (ukemi)"
+        "Projeção completa",
+        "Treino de quedas"
       ],
       "c": 1,
       "exp": "Uchi-komi (打ち込み) é um método de treino em que se repete a entrada em uma técnica sem completar a projeção. Desenvolve a memória muscular e a entrada automática."
@@ -17946,8 +17946,8 @@
       "opts": [
         "Свободная схватка",
         "Многократное повторение входа в приём без броска",
-        "Бросок с полным выполнением (нагэ-коми)",
-        "Отработка падений (укэми)"
+        "Бросок с полным выполнением",
+        "Отработка падений"
       ],
       "c": 1,
       "exp": "Ути-коми (打ち込み) — метод тренировки, при котором вход в приём повторяется многократно без завершения броска. Он формирует мышечную память и автоматический вход."
@@ -17962,7 +17962,7 @@
     "sr": {
       "q": "Šta znači 'Sutemi-waza'?",
       "opts": [
-        "Tehnike bacanja kukom (Koshi-waza)",
+        "Tehnike bacanja kukom",
         "Žrtveno bacanje gde Tori pada na tatami",
         "Sve tehnike iz niske pozicije",
         "Kontra tehnike"
@@ -17973,7 +17973,7 @@
     "en": {
       "q": "What does 'Sutemi-waza' mean?",
       "opts": [
-        "Hip throws (Koshi-waza)",
+        "Hip throws",
         "Sacrifice throw where Tori falls to the tatami",
         "All techniques from low position",
         "Counter techniques"
@@ -17984,7 +17984,7 @@
     "de": {
       "q": "Was bedeutet 'Sutemi-waza'?",
       "opts": [
-        "Hüftwürfe (Koshi-waza)",
+        "Hüftwürfe",
         "Opferwurf, bei dem Tori auf die Tatami fällt",
         "Alle Techniken aus tiefer Position",
         "Gegentechniken"
@@ -17995,7 +17995,7 @@
     "fr": {
       "q": "Que signifie 'Sutemi-waza' ?",
       "opts": [
-        "Techniques de hanche (koshi-waza)",
+        "Techniques de hanche",
         "Projection sacrifice où Tori tombe sur le Tatami",
         "Toutes les techniques depuis une position basse",
         "Techniques de contre"
@@ -18006,7 +18006,7 @@
     "es": {
       "q": "¿Qué significa 'Sutemi-waza'?",
       "opts": [
-        "Técnicas de cadera (koshi-waza)",
+        "Técnicas de cadera",
         "Proyección de sacrificio en la que Tori cae al Tatami",
         "Todas las técnicas desde una posición baja",
         "Técnicas de contraataque"
@@ -18017,7 +18017,7 @@
     "it": {
       "q": "Cosa significa 'Sutemi-waza'?",
       "opts": [
-        "Tecniche d'anca (koshi-waza)",
+        "Tecniche d'anca",
         "Proiezione di sacrificio in cui Tori cade sul tatami",
         "Tutte le tecniche da posizione bassa",
         "Tecniche di contrattacco"
@@ -18028,7 +18028,7 @@
     "pt": {
       "q": "O que significa 'Sutemi-waza'?",
       "opts": [
-        "Técnicas de quadril (koshi-waza)",
+        "Técnicas de quadril",
         "Projeção de sacrifício em que o Tori cai no tatame",
         "Todas as técnicas a partir de uma posição baixa",
         "Técnicas de contra-ataque"
@@ -18039,7 +18039,7 @@
     "ru": {
       "q": "Что означает «Сутэми-вадза»?",
       "opts": [
-        "Броски бедром (коси-вадза)",
+        "Броски бедром",
         "Бросок-самопожертвование, при котором Тори падает на татами",
         "Все техники из низкого положения",
         "Контратакующие техники"
@@ -18059,7 +18059,7 @@
       "opts": [
         "Slobodna borba",
         "Način hvatanja — tehnika i taktika uzimanja hvata",
-        "Kretanje po tatamiju (Ayumi-ashi)",
+        "Kretanje po tatamiju",
         "Pozdrav na početku borbe"
       ],
       "c": 1,
@@ -18070,7 +18070,7 @@
       "opts": [
         "Free fighting",
         "Gripping — technique and tactics of taking the grip",
-        "Movement across the mat (Ayumi-ashi)",
+        "Movement across the mat",
         "The greeting at the start of a contest"
       ],
       "c": 1,
@@ -18081,7 +18081,7 @@
       "opts": [
         "Freikampf",
         "Greifen – Technik und Taktik des Fassens",
-        "Bewegung über die Matte (Ayumi-ashi)",
+        "Bewegung über die Matte",
         "Der Gruß zu Beginn des Kampfes"
       ],
       "c": 1,
@@ -18092,7 +18092,7 @@
       "opts": [
         "Combat libre",
         "La saisie — technique et tactique pour prendre la garde",
-        "Déplacement sur le tatami (ayumi-ashi)",
+        "Déplacement sur le tatami",
         "Le salut au début du combat"
       ],
       "c": 1,
@@ -18103,7 +18103,7 @@
       "opts": [
         "Combate libre",
         "El agarre — técnica y táctica para tomar el agarre",
-        "Desplazamiento por el tatami (ayumi-ashi)",
+        "Desplazamiento por el tatami",
         "El saludo al inicio del combate"
       ],
       "c": 1,
@@ -18114,7 +18114,7 @@
       "opts": [
         "Combattimento libero",
         "La presa — tecnica e tattica per afferrare",
-        "Spostamento sul tatami (ayumi-ashi)",
+        "Spostamento sul tatami",
         "Il saluto all'inizio dell'incontro"
       ],
       "c": 1,
@@ -18125,7 +18125,7 @@
       "opts": [
         "Combate livre",
         "A pegada — técnica e tática de estabelecer a pegada",
-        "Deslocamento no tatame (ayumi-ashi)",
+        "Deslocamento no tatame",
         "A saudação no início do combate"
       ],
       "c": 1,
@@ -18136,7 +18136,7 @@
       "opts": [
         "Вольная схватка",
         "Захват — техника и тактика взятия захвата",
-        "Перемещение по татами (аюми-аси)",
+        "Перемещение по татами",
         "Приветствие в начале схватки"
       ],
       "c": 1,
@@ -18437,7 +18437,7 @@
     "sr": {
       "q": "Šta znači 'Shizentai'?",
       "opts": [
-        "Klečeći stav pre naklona (Seiza)",
+        "Klečeći stav pre naklona",
         "Prirodna stajalna pozicija u džudou",
         "Pozicija odbrane od napada",
         "Ceremonijalni položaj"
@@ -18448,7 +18448,7 @@
     "en": {
       "q": "What does 'Shizentai' mean?",
       "opts": [
-        "Kneeling posture before the bow (Seiza)",
+        "Kneeling posture before the bow",
         "Natural standing position — the basic stance in judo",
         "A defensive position",
         "The ceremonial position during bowing"
@@ -18459,7 +18459,7 @@
     "de": {
       "q": "Was bedeutet 'Shizentai'?",
       "opts": [
-        "Kniende Haltung vor der Verbeugung (Seiza)",
+        "Kniende Haltung vor der Verbeugung",
         "Natürliche Standposition – die Grundhaltung im Judo",
         "Eine Verteidigungsposition",
         "Die zeremonielle Position beim Verbeugen"
@@ -18470,7 +18470,7 @@
     "fr": {
       "q": "Que signifie 'Shizentai' ?",
       "opts": [
-        "Position à genoux avant le salut (seiza)",
+        "Position à genoux avant le salut",
         "La position naturelle debout — la garde de base en judo",
         "Une position défensive",
         "La position cérémonielle lors du salut"
@@ -18481,7 +18481,7 @@
     "es": {
       "q": "¿Qué significa 'Shizentai'?",
       "opts": [
-        "Postura de rodillas antes del saludo (seiza)",
+        "Postura de rodillas antes del saludo",
         "Posición de pie natural — la postura básica en judo",
         "Una posición defensiva",
         "La posición ceremonial durante la reverencia"
@@ -18492,7 +18492,7 @@
     "it": {
       "q": "Cosa significa 'Shizentai'?",
       "opts": [
-        "Posizione in ginocchio prima del saluto (seiza)",
+        "Posizione in ginocchio prima del saluto",
         "Posizione naturale in piedi — la postura di base nel judo",
         "Una posizione difensiva",
         "La posizione cerimoniale durante il Rei"
@@ -18503,7 +18503,7 @@
     "pt": {
       "q": "O que significa 'Shizentai'?",
       "opts": [
-        "Postura ajoelhada antes da saudação (seiza)",
+        "Postura ajoelhada antes da saudação",
         "Posição em pé natural — a posição base no judô",
         "Uma posição defensiva",
         "A posição cerimonial durante a saudação"
@@ -18514,7 +18514,7 @@
     "ru": {
       "q": "Что означает «Сидзэнтай»?",
       "opts": [
-        "Положение на коленях перед поклоном (сэйдза)",
+        "Положение на коленях перед поклоном",
         "Естественная стойка — базовое положение в дзюдо",
         "Защитная позиция",
         "Церемониальное положение во время поклона"
@@ -18630,7 +18630,7 @@
         "Slobodna borba",
         "Unapred određene forme tehnika sa partnerom",
         "Ceremonija dodele pojasa",
-        "Serija uzastopnih napada (Renzoku-waza)"
+        "Serija uzastopnih napada"
       ],
       "c": 1,
       "exp": "Kata (形) su unapred određene forme koje Tori i Uke izvode u preciznom redosledu. Kata uči principe i biomehanski ispravno izvođenje. Nage-no-kata i katame-no-kata su najpoznatije."
@@ -18641,7 +18641,7 @@
         "Free fighting",
         "Pre-arranged technique forms practised with a partner",
         "Belt awarding ceremony",
-        "A series of consecutive attacks (Renzoku-waza)"
+        "A series of consecutive attacks"
       ],
       "c": 1,
       "exp": "Kata (形) are pre-defined forms that Tori and Uke perform together in a precise sequence. Kata teaches principles and correct execution. Nage-no-kata and katame-no-kata are most well-known."
@@ -18652,7 +18652,7 @@
         "Freier Kampf",
         "Festgelegte Technikformen, die mit einem Partner geübt werden",
         "Zeremonie zur Gürtelverleihung",
-        "Eine Serie aufeinanderfolgender Angriffe (Renzoku-waza)"
+        "Eine Serie aufeinanderfolgender Angriffe"
       ],
       "c": 1,
       "exp": "Kata (形) sind vorher festgelegte Formen, die Tori und Uke gemeinsam in einer genauen Abfolge ausführen. Kata lehrt Prinzipien und korrekte Ausführung. Nage-no-kata und Katame-no-kata sind am bekanntesten."
@@ -18663,7 +18663,7 @@
         "Le combat libre",
         "Des formes de techniques codifiées pratiquées avec un partenaire",
         "La cérémonie de remise de la ceinture",
-        "Une série d'attaques enchaînées (renzoku-waza)"
+        "Une série d'attaques enchaînées"
       ],
       "c": 1,
       "exp": "Les Kata (形) sont des formes prédéfinies que Tori et Uke exécutent ensemble dans une séquence précise. Le Kata enseigne les principes et une exécution correcte. Le Nage-no-kata et le Katame-no-kata sont les plus connus."
@@ -18674,7 +18674,7 @@
         "Combate libre",
         "Formas de técnicas predefinidas practicadas con un compañero",
         "Ceremonia de entrega de cinturones",
-        "Una serie de ataques consecutivos (renzoku-waza)"
+        "Una serie de ataques consecutivos"
       ],
       "c": 1,
       "exp": "Kata (形) son formas predefinidas que Tori y Uke realizan juntos en una secuencia precisa. El Kata enseña principios y ejecución correcta. Nage-no-kata y katame-no-kata son los más conocidos."
@@ -18685,7 +18685,7 @@
         "Combattimento libero",
         "Forme di tecniche prestabilite praticate con un partner",
         "Cerimonia di assegnazione della cintura",
-        "Una serie di attacchi consecutivi (renzoku-waza)"
+        "Una serie di attacchi consecutivi"
       ],
       "c": 1,
       "exp": "Kata (形) sono forme predefinite che Tori e Uke eseguono insieme in una sequenza precisa. Il Kata insegna i principi e l'esecuzione corretta. Nage-no-kata e katame-no-kata sono le più conosciute."
@@ -18696,7 +18696,7 @@
         "Combate livre",
         "Formas predefinidas de técnica praticadas com um parceiro",
         "Cerimônia de entrega de faixa",
-        "Uma série de ataques consecutivos (renzoku-waza)"
+        "Uma série de ataques consecutivos"
       ],
       "c": 1,
       "exp": "Kata (形) são formas predefinidas que o Tori e o Uke executam juntos em uma sequência precisa. O Kata ensina princípios e execução correta. Os mais conhecidos são o Nage-no-kata e o Katame-no-kata."
@@ -18707,7 +18707,7 @@
         "Свободный поединок",
         "Заранее установленные формы техники, которые отрабатываются с партнёром",
         "Церемония вручения пояса",
-        "Серия последовательных атак (рэндзоку-вадза)"
+        "Серия последовательных атак"
       ],
       "c": 1,
       "exp": "Ката (形) — это заранее определённые формы, которые Тори и Укэ выполняют вместе в строгой последовательности. Ката учит принципам и правильному исполнению. Наиболее известны Нагэ-но-ката и Катамэ-но-ката."
@@ -18722,10 +18722,10 @@
     "sr": {
       "q": "Šta znači 'Sempai'?",
       "opts": [
-        "Mlađi, manje iskusan učenik (Kohai)",
+        "Mlađi, manje iskusan učenik",
         "Stariji ili iskusniji sučlan — mentor mlađima",
         "Šef kluba",
-        "Učitelj koji vodi trening (Sensei)"
+        "Učitelj koji vodi trening"
       ],
       "c": 1,
       "exp": "Sempai (先輩) znači 'stariji saučenik' — osoba koja duže trenira i pomaže mlađima (kohai). Sempai-kohai odnos je temelj japanske kulture učenja."
@@ -18733,10 +18733,10 @@
     "en": {
       "q": "What does 'Sempai' mean?",
       "opts": [
-        "A younger, less experienced student (Kohai)",
+        "A younger, less experienced student",
         "Senior or more experienced member — mentor to younger judoka",
         "Head of the club",
-        "The teacher who leads the class (Sensei)"
+        "The teacher who leads the class"
       ],
       "c": 1,
       "exp": "Sempai (先輩) means 'senior fellow student' — someone in judo longer who helps and guides younger members (kohai). The sempai-kohai relationship is the foundation of Japanese learning culture."
@@ -18744,10 +18744,10 @@
     "de": {
       "q": "Was bedeutet 'Sempai'?",
       "opts": [
-        "Ein jüngerer, weniger erfahrener Schüler (Kohai)",
+        "Ein jüngerer, weniger erfahrener Schüler",
         "Älteres oder erfahreneres Mitglied – Mentor für jüngere Judoka",
         "Leiter des Vereins",
-        "Der Lehrer, der das Training leitet (Sensei)"
+        "Der Lehrer, der das Training leitet"
       ],
       "c": 1,
       "exp": "Sempai (先輩) bedeutet 'älterer Mitschüler' – jemand, der schon länger im Judo ist und jüngere Mitglieder (Kohai) unterstützt und anleitet. Die Sempai-Kohai-Beziehung ist das Fundament der japanischen Lernkultur."
@@ -18755,10 +18755,10 @@
     "fr": {
       "q": "Que signifie 'Sempai' ?",
       "opts": [
-        "Un élève plus jeune, moins expérimenté (kohai)",
+        "Un élève plus jeune, moins expérimenté",
         "Un membre senior ou plus expérimenté — mentor des jeunes judokas",
         "Le responsable du club",
-        "Le professeur qui dirige l'entraînement (sensei)"
+        "Le professeur qui dirige l'entraînement"
       ],
       "c": 1,
       "exp": "Sempai (先輩) signifie 'camarade plus ancien' — quelqu'un qui pratique le judo depuis plus longtemps et qui aide et guide les membres plus jeunes (kohai). La relation Sempai-kohai est le fondement de la culture d'apprentissage japonaise."
@@ -18766,10 +18766,10 @@
     "es": {
       "q": "¿Qué significa 'Sempai'?",
       "opts": [
-        "Un alumno más joven y con menos experiencia (kohai)",
+        "Un alumno más joven y con menos experiencia",
         "Miembro más veterano o con más experiencia — mentor de los judokas más jóvenes",
         "El responsable del club",
-        "El maestro que dirige el entrenamiento (sensei)"
+        "El maestro que dirige el entrenamiento"
       ],
       "c": 1,
       "exp": "Sempai (先輩) significa 'compañero más veterano' — alguien que lleva más tiempo en judo y ayuda y guía a los miembros más jóvenes (kohai). La relación Sempai-kohai es la base de la cultura de aprendizaje japonesa."
@@ -18777,10 +18777,10 @@
     "it": {
       "q": "Cosa significa 'Sempai'?",
       "opts": [
-        "Un allievo più giovane e meno esperto (kohai)",
+        "Un allievo più giovane e meno esperto",
         "Il membro più anziano o esperto — mentore per i judoka più giovani",
         "Il responsabile del club",
-        "L'insegnante che guida l'allenamento (sensei)"
+        "L'insegnante che guida l'allenamento"
       ],
       "c": 1,
       "exp": "Sempai (先輩) significa 'studente più anziano' — chi pratica judo da più tempo e aiuta e guida i membri più giovani (kohai). Il rapporto Sempai-kohai è il fondamento della cultura dell'apprendimento giapponese."
@@ -18788,10 +18788,10 @@
     "pt": {
       "q": "O que significa 'Sempai'?",
       "opts": [
-        "Um aluno mais novo e menos experiente (kohai)",
+        "Um aluno mais novo e menos experiente",
         "Membro sênior ou mais experiente — mentor dos judocas mais novos",
         "Responsável pelo clube",
-        "O professor que dirige o treino (sensei)"
+        "O professor que dirige o treino"
       ],
       "c": 1,
       "exp": "Sempai (先輩) significa 'colega mais antigo' — alguém que pratica judô há mais tempo e que ajuda e orienta os membros mais novos (kohai). A relação Sempai-kohai é a base da cultura de aprendizado japonesa."
@@ -18799,10 +18799,10 @@
     "ru": {
       "q": "Что означает «Сэмпай»?",
       "opts": [
-        "Младший, менее опытный ученик (кохай)",
+        "Младший, менее опытный ученик",
         "Старший или более опытный участник — наставник для младших дзюдоистов",
         "Руководитель клуба",
-        "Учитель, ведущий тренировку (сэнсэй)"
+        "Учитель, ведущий тренировку"
       ],
       "c": 1,
       "exp": "Сэмпай (先輩) означает «старший товарищ по учёбе» — тот, кто занимается дзюдо дольше и помогает младшим членам (кохай). Отношения сэмпай–кохай — это основа японской культуры обучения."
@@ -19389,7 +19389,7 @@
       "opts": [
         "Makikomi bacanja koriste dve noge umesto jedne",
         "U makikomi bacanjima, Tori obmotava ruku Ukea i pada ZAJEDNO sa Ukeom umesto da ga baca nezavisno",
-        "Makikomi je japanski naziv za sve sutemi (žrtvene) tehnike",
+        "Makikomi je japanski naziv za sve sutemi tehnike",
         "Makikomi je naziv za sva bacanja sa hvatom za pojas"
       ],
       "c": 1,
@@ -22430,7 +22430,7 @@
         "Hodanje u kome se noge naizmenično ukrštaju",
         "Kretanje u kome prednja noga vodi, a zadnja je prati bez prestizanja",
         "Skok u stranu radi izbegavanja napada",
-        "Kretanje u kome zadnja noga prestiže prednju (Ayumi-ashi)"
+        "Kretanje u kome zadnja noga prestiže prednju"
       ],
       "c": 1,
       "exp": "Tsugi-ashi ('prateći korak'): prednja noga kreće, a zadnja je prati i nikad je ne prestiže. Noge se ne ukrštaju, pa je ravnoteža stabilna, a Uke teško nalazi trenutak za napad."
@@ -22441,7 +22441,7 @@
         "Walking with the feet crossing alternately",
         "Footwork where the lead foot moves and the rear foot follows without passing it",
         "A side jump to avoid an attack",
-        "Movement in which the back foot passes the front foot (Ayumi-ashi)"
+        "Movement in which the back foot passes the front foot"
       ],
       "c": 1,
       "exp": "Tsugi-ashi ('following step'): the lead foot moves and the rear foot follows without ever passing it. The feet never cross, so balance stays stable and Uke struggles to find a moment to attack."
@@ -22452,7 +22452,7 @@
         "Gehen, bei dem sich die Füße abwechselnd kreuzen",
         "Fußarbeit, bei der der vordere Fuß führt und der hintere folgt, ohne ihn zu überholen",
         "Ein Seitensprung, um einem Angriff auszuweichen",
-        "Bewegung, bei der der hintere Fuß den vorderen überholt (Ayumi-ashi)"
+        "Bewegung, bei der der hintere Fuß den vorderen überholt"
       ],
       "c": 1,
       "exp": "Tsugi-ashi ('Nachstellschritt'): Der vordere Fuß bewegt sich, der hintere folgt, ohne ihn je zu überholen. Die Füße kreuzen sich nie – so bleibt das Gleichgewicht stabil und Uke findet schwer einen Angriffsmoment."
@@ -22463,7 +22463,7 @@
         "Une marche où les pieds se croisent alternativement",
         "Un déplacement où le pied avant mène et le pied arrière suit sans le dépasser",
         "Un saut latéral pour esquiver une attaque",
-        "Déplacement où le pied arrière dépasse l'avant (ayumi-ashi)"
+        "Déplacement où le pied arrière dépasse l'avant"
       ],
       "c": 1,
       "exp": "Tsugi-ashi ('pas chassé') : le pied avant se déplace et le pied arrière le suit sans jamais le dépasser. Les pieds ne se croisent pas, l'équilibre reste stable et Uke a du mal à trouver un moment pour attaquer."
@@ -22474,7 +22474,7 @@
         "Caminar cruzando los pies alternativamente",
         "Desplazamiento en el que el pie adelantado avanza y el atrasado le sigue sin sobrepasarlo",
         "Un salto lateral para esquivar un ataque",
-        "Desplazamiento en el que el pie trasero adelanta al delantero (ayumi-ashi)"
+        "Desplazamiento en el que el pie trasero adelanta al delantero"
       ],
       "c": 1,
       "exp": "Tsugi-ashi ('paso de seguimiento'): el pie adelantado se mueve y el atrasado le sigue sin sobrepasarlo nunca. Los pies no se cruzan, el equilibrio se mantiene estable y a Uke le cuesta encontrar el momento de atacar."
@@ -22485,7 +22485,7 @@
         "Una camminata in cui i piedi si incrociano alternativamente",
         "Uno spostamento in cui il piede avanti guida e quello dietro segue senza superarlo",
         "Un salto laterale per evitare un attacco",
-        "Spostamento in cui il piede posteriore supera l'anteriore (ayumi-ashi)"
+        "Spostamento in cui il piede posteriore supera l'anteriore"
       ],
       "c": 1,
       "exp": "Tsugi-ashi ('passo accostato'): il piede avanti si muove e quello dietro lo segue senza mai superarlo. I piedi non si incrociano, l'equilibrio resta stabile e Uke fatica a trovare il momento per attaccare."
@@ -22496,7 +22496,7 @@
         "Andar com os pés se cruzando alternadamente",
         "Deslocamento em que o pé da frente avança e o de trás o segue sem ultrapassá-lo",
         "Um salto lateral para evitar um ataque",
-        "Deslocamento em que o pé de trás passa o da frente (ayumi-ashi)"
+        "Deslocamento em que o pé de trás passa o da frente"
       ],
       "c": 1,
       "exp": "Tsugi-ashi ('passo de seguimento'): o pé da frente se desloca e o de trás o segue sem nunca ultrapassá-lo. Os pés não se cruzam, o equilíbrio se mantém estável e o Uke tem dificuldade em encontrar o momento de atacar."
@@ -22507,7 +22507,7 @@
         "Ходьба с поочерёдным скрещиванием ног",
         "Передвижение, при котором ведёт передняя нога, а задняя подтягивается, не обгоняя её",
         "Прыжок в сторону для ухода от атаки",
-        "Перемещение, при котором задняя нога обгоняет переднюю (аюми-аси)"
+        "Перемещение, при котором задняя нога обгоняет переднюю"
       ],
       "c": 1,
       "exp": "Цуги-аси («приставной шаг»): передняя нога движется, а задняя подтягивается к ней, никогда не обгоняя. Ноги не скрещиваются, равновесие остаётся устойчивым, и Укэ трудно найти момент для атаки."
@@ -23760,7 +23760,7 @@
         "Pobeda nakon tri Shida protivnika",
         "Pobeda u Golden Scoreu",
         "Pobeda zato što se protivnik nije pojavio na borbi",
-        "Pobeda zbog povrede protivnika (Kiken-gachi)"
+        "Pobeda zbog povrede protivnika"
       ],
       "c": 2,
       "exp": "Fusen-gachi je pobeda bez borbe: dosuđuje se kada se protivnik ne pojavi na tatamiju kada je prozvan. Ne treba je mešati sa Kiken-gachi, pobedom kada protivnik odustane tokom borbe."
@@ -23771,7 +23771,7 @@
         "A win after the opponent's three Shidos",
         "A win in Golden Score",
         "A win because the opponent did not show up for the contest",
-        "A win because the opponent is injured (Kiken-gachi)"
+        "A win because the opponent is injured"
       ],
       "c": 2,
       "exp": "Fusen-gachi is a win without a contest: it is awarded when the opponent does not appear on the Tatami when called. Not to be confused with Kiken-gachi, a win when the opponent withdraws during the contest."
@@ -23782,7 +23782,7 @@
         "Ein Sieg nach drei Shido des Gegners",
         "Ein Sieg im Golden Score",
         "Ein Sieg, weil der Gegner nicht zum Kampf erschienen ist",
-        "Sieg wegen Verletzung des Gegners (Kiken-gachi)"
+        "Sieg wegen Verletzung des Gegners"
       ],
       "c": 2,
       "exp": "Fusen-gachi ist ein Sieg ohne Kampf: Er wird vergeben, wenn der Gegner nach dem Aufruf nicht auf der Tatami erscheint. Nicht zu verwechseln mit Kiken-gachi, dem Sieg, wenn der Gegner während des Kampfes aufgibt."
@@ -23793,7 +23793,7 @@
         "Une victoire après trois Shido de l'adversaire",
         "Une victoire au Golden Score",
         "Une victoire parce que l'adversaire ne s'est pas présenté au combat",
-        "Une victoire parce que l'adversaire est blessé (kiken-gachi)"
+        "Une victoire parce que l'adversaire est blessé"
       ],
       "c": 2,
       "exp": "Fusen-gachi est une victoire sans combat : elle est accordée quand l'adversaire ne se présente pas sur le Tatami à l'appel. À ne pas confondre avec Kiken-gachi, la victoire quand l'adversaire abandonne pendant le combat."
@@ -23804,7 +23804,7 @@
         "Una victoria tras tres Shidos del adversario",
         "Una victoria en Golden Score",
         "Una victoria porque el adversario no se presentó al combate",
-        "Victoria porque el rival está lesionado (kiken-gachi)"
+        "Victoria porque el rival está lesionado"
       ],
       "c": 2,
       "exp": "Fusen-gachi es una victoria sin combate: se concede cuando el adversario no se presenta en el Tatami al ser llamado. No hay que confundirla con Kiken-gachi, la victoria cuando el adversario abandona durante el combate."
@@ -23815,7 +23815,7 @@
         "Una vittoria dopo tre Shido dell'avversario",
         "Una vittoria al Golden Score",
         "Una vittoria perché l'avversario non si è presentato all'incontro",
-        "Una vittoria perché l'avversario è infortunato (kiken-gachi)"
+        "Una vittoria perché l'avversario è infortunato"
       ],
       "c": 2,
       "exp": "Fusen-gachi è una vittoria senza combattere: viene assegnata quando l'avversario non si presenta sul Tatami alla chiamata. Da non confondere con Kiken-gachi, la vittoria quando l'avversario si ritira durante l'incontro."
@@ -23826,7 +23826,7 @@
         "Uma vitória após três Shidos do adversário",
         "Uma vitória no Golden Score",
         "Uma vitória porque o adversário não compareceu ao combate",
-        "Uma vitória porque o adversário está lesionado (Kiken-gachi)"
+        "Uma vitória porque o adversário está lesionado"
       ],
       "c": 2,
       "exp": "Fusen-gachi é uma vitória sem combate: é atribuída quando o adversário não se apresenta no Tatame ao ser chamado. Não confundir com Kiken-gachi, a vitória quando o adversário desiste durante o combate."
@@ -23837,7 +23837,7 @@
         "Победа после трёх Шидо соперника",
         "Победа в Голден Скор",
         "Победа из-за неявки соперника на схватку",
-        "Победа из-за травмы соперника (кикэн-гати)"
+        "Победа из-за травмы соперника"
       ],
       "c": 2,
       "exp": "Фусэн-гати – победа без борьбы: присуждается, когда соперник не выходит на татами по вызову. Не путать с Кикэн-гати – победой, когда соперник отказывается от продолжения во время схватки."
@@ -34970,7 +34970,7 @@
         "Napred",
         "Nazad",
         "Bočno",
-        "Gornji (iznad)"
+        "Gornji"
       ],
       "c": 2,
       "exp": "'Yoko' znači bočno. Yoko-ukemi je bočni pad."
@@ -34981,7 +34981,7 @@
         "Front",
         "Back",
         "Side",
-        "Upper (above)"
+        "Upper"
       ],
       "c": 2,
       "exp": "'Yoko' means side. Yoko-ukemi is the side breakfall."
@@ -34992,7 +34992,7 @@
         "Vorne",
         "Hinten",
         "Seite",
-        "Oberer (oberhalb)"
+        "Oberer"
       ],
       "c": 2,
       "exp": "'Yoko' bedeutet Seite. Yoko-ukemi ist die seitliche Fallschule."
@@ -35003,7 +35003,7 @@
         "Avant",
         "Arrière",
         "Côté",
-        "Supérieur (au-dessus)"
+        "Supérieur"
       ],
       "c": 2,
       "exp": "'Yoko' signifie côté. Le Yoko-ukemi est la chute sur le côté."
@@ -35014,7 +35014,7 @@
         "Delante",
         "Atrás",
         "Lado",
-        "Superior (encima)"
+        "Superior"
       ],
       "c": 2,
       "exp": "'Yoko' significa lado. Yoko-ukemi es la caída lateral."
@@ -35025,7 +35025,7 @@
         "Davanti",
         "Dietro",
         "Lato",
-        "Superiore (sopra)"
+        "Superiore"
       ],
       "c": 2,
       "exp": "'Yoko' significa lato. Yoko-ukemi è la caduta laterale."
@@ -35036,7 +35036,7 @@
         "Frente",
         "Costas",
         "Lado",
-        "Superior (acima)"
+        "Superior"
       ],
       "c": 2,
       "exp": "'Yoko' significa lado. O Yoko-ukemi é a queda lateral."
@@ -35047,7 +35047,7 @@
         "Перед",
         "Спина",
         "Бок",
-        "Верхний (над)"
+        "Верхний"
       ],
       "c": 2,
       "exp": "«Ёко» значит «бок». Ёко-укэми – страховка при падении на бок."
@@ -35347,7 +35347,7 @@
     "sr": {
       "q": "Šta bukvalno znači 'Hansoku-make'?",
       "opts": [
-        "Kazna za pasivnost (upozorenje)",
+        "Kazna za pasivnost",
         "Poraz zbog greške ili kršenja pravila",
         "Nerešeno posle Golden Score",
         "Prekid borbe zbog povrede"
@@ -35358,7 +35358,7 @@
     "en": {
       "q": "What does 'Hansoku-make' mean literally?",
       "opts": [
-        "Penalty for passivity (warning)",
+        "Penalty for passivity",
         "Loss by foul or rule violation",
         "A draw after Golden Score",
         "Stoppage of the contest for injury"
@@ -35369,7 +35369,7 @@
     "de": {
       "q": "Was bedeutet 'Hansoku-make' wörtlich?",
       "opts": [
-        "Strafe für Passivität (Verwarnung)",
+        "Strafe für Passivität",
         "Niederlage durch Foul oder Regelverstoß",
         "Unentschieden nach Golden Score",
         "Unterbrechung des Kampfes wegen Verletzung"
@@ -35380,7 +35380,7 @@
     "fr": {
       "q": "Que signifie littéralement 'Hansoku-make' ?",
       "opts": [
-        "Pénalité pour passivité (avertissement)",
+        "Pénalité pour passivité",
         "Défaite pour faute ou violation des règles",
         "Match nul après le Golden Score",
         "Arrêt du combat pour blessure"
@@ -35391,7 +35391,7 @@
     "es": {
       "q": "¿Qué significa literalmente 'Hansoku-make'?",
       "opts": [
-        "Sanción por pasividad (advertencia)",
+        "Sanción por pasividad",
         "Derrota por falta o infracción de las reglas",
         "Un empate tras el Golden Score",
         "Interrupción del combate por lesión"
@@ -35402,7 +35402,7 @@
     "it": {
       "q": "Cosa significa letteralmente 'Hansoku-make'?",
       "opts": [
-        "Penalità per passività (ammonizione)",
+        "Penalità per passività",
         "Sconfitta per fallo o violazione delle regole",
         "Un pareggio dopo il Golden Score",
         "Interruzione dell'incontro per infortunio"
@@ -35413,7 +35413,7 @@
     "pt": {
       "q": "O que significa 'Hansoku-make' literalmente?",
       "opts": [
-        "Penalidade por passividade (advertência)",
+        "Penalidade por passividade",
         "Derrota por falta ou violação das regras",
         "Empate após o Golden Score",
         "Interrupção do combate por lesão"
@@ -35424,7 +35424,7 @@
     "ru": {
       "q": "Что буквально означает «Хансоку-макэ»?",
       "opts": [
-        "Наказание за пассивность (предупреждение)",
+        "Наказание за пассивность",
         "Поражение за нарушение правил",
         "Ничья после Голден Скор",
         "Остановка схватки из-за травмы"
@@ -36583,9 +36583,9 @@
       "q": "Šta znači 'Ippon' u nazivu 'Ippon-seoi-nage'?",
       "opts": [
         "Najviši bod u borbi",
-        "Jedna (ruka)",
+        "Jedna",
         "Pun poen",
-        "Prvi (po redu)"
+        "Prvi"
       ],
       "c": 1,
       "exp": "U Ippon-seoi-nage 'ippon' znači 'jedan': bacanje preko ramena jednom rukom. To nema veze sa bodom Ippon u borbi."
@@ -36594,9 +36594,9 @@
       "q": "What does 'Ippon' mean in 'Ippon-seoi-nage'?",
       "opts": [
         "The highest score in a contest",
-        "One (arm)",
+        "One",
         "A full point",
-        "First (in order)"
+        "First"
       ],
       "c": 1,
       "exp": "In Ippon-seoi-nage 'ippon' means 'one': a shoulder throw with one arm. It has nothing to do with the Ippon score in a contest."
@@ -36605,9 +36605,9 @@
       "q": "Was bedeutet 'Ippon' in 'Ippon-seoi-nage'?",
       "opts": [
         "Die höchste Wertung im Kampf",
-        "Ein (Arm)",
+        "Ein",
         "Ein ganzer Punkt",
-        "Erster (der Reihe nach)"
+        "Erster"
       ],
       "c": 1,
       "exp": "In Ippon-seoi-nage bedeutet 'ippon' 'eins': ein Schulterwurf mit einem Arm. Das hat nichts mit der Wertung Ippon im Kampf zu tun."
@@ -36616,9 +36616,9 @@
       "q": "Que signifie « ippon » dans « ippon-seoi-nage » ?",
       "opts": [
         "Le meilleur score d'un combat",
-        "Un (bras)",
+        "Un",
         "Un point complet",
-        "Premier (dans l'ordre)"
+        "Premier"
       ],
       "c": 1,
       "exp": "Dans ippon-seoi-nage, « ippon » signifie « un » : une projection par-dessus l'épaule avec un seul bras. Cela n'a rien à voir avec le score ippon d'un combat."
@@ -36627,9 +36627,9 @@
       "q": "¿Qué significa «ippon» en «ippon-seoi-nage»?",
       "opts": [
         "La máxima puntuación del combate",
-        "Uno (brazo)",
+        "Uno",
         "Un punto completo",
-        "Primero (en orden)"
+        "Primero"
       ],
       "c": 1,
       "exp": "En ippon-seoi-nage, «ippon» significa «uno»: una proyección sobre el hombro con un solo brazo. No tiene que ver con la puntuación ippon del combate."
@@ -36638,9 +36638,9 @@
       "q": "Che cosa significa «ippon» in «ippon-seoi-nage»?",
       "opts": [
         "Il punteggio massimo dell'incontro",
-        "Uno (braccio)",
+        "Uno",
         "Un punto intero",
-        "Primo (in ordine)"
+        "Primo"
       ],
       "c": 1,
       "exp": "In ippon-seoi-nage «ippon» significa «uno»: una proiezione sulla spalla con un solo braccio. Non c'entra con il punteggio ippon dell'incontro."
@@ -36649,9 +36649,9 @@
       "q": "O que significa «ippon» em «ippon-seoi-nage»?",
       "opts": [
         "A pontuação máxima do combate",
-        "Um (braço)",
+        "Um",
         "Um ponto inteiro",
-        "Primeiro (na ordem)"
+        "Primeiro"
       ],
       "c": 1,
       "exp": "Em ippon-seoi-nage, «ippon» significa «um»: uma projeção sobre o ombro com um só braço. Não tem a ver com a pontuação ippon do combate."
@@ -36660,14 +36660,14 @@
       "q": "Что означает «иппон» в «иппон-сэои-нагэ»?",
       "opts": [
         "Высшая оценка в схватке",
-        "Один (рука)",
+        "Один",
         "Полное очко",
-        "Первый (по порядку)"
+        "Первый"
       ],
       "c": 1,
       "exp": "В иппон-сэои-нагэ «иппон» означает «один»: бросок через плечо одной рукой. Это не связано с оценкой иппон в схватке."
     },
-    "c": 2
+    "c": 1
   },
   {
     "level": 2,
@@ -37712,7 +37712,7 @@
       "c": 0,
       "exp": "Игры Токио-2020 прошли в 2021 году. Дзюдо проходило в Ниппон Будокане."
     },
-    "c": 2
+    "c": 0
   },
   {
     "level": 2,
@@ -43707,8 +43707,8 @@
     "sr": {
       "q": "Ko su 'Yudansha'?",
       "opts": [
-        "Nosioci kyu stepena (ispod crnog pojasa)",
-        "Nosioci dan stepena (crni pojas i više)",
+        "Nosioci kyu stepena",
+        "Nosioci dan stepena",
         "Sudije",
         "Treneri dece"
       ],
@@ -43718,8 +43718,8 @@
     "en": {
       "q": "Who are the 'Yudansha'?",
       "opts": [
-        "Holders of kyu grades (below black belt)",
-        "Holders of dan grades (black belt and above)",
+        "Holders of kyu grades",
+        "Holders of dan grades",
         "Referees",
         "Children's coaches"
       ],
@@ -43729,8 +43729,8 @@
     "de": {
       "q": "Wer sind die „Yudansha“?",
       "opts": [
-        "Träger von Kyu-Graden (unterhalb des Schwarzgurts)",
-        "Träger eines Dan-Grades (Schwarzgurt und höher)",
+        "Träger von Kyu-Graden",
+        "Träger eines Dan-Grades",
         "Kampfrichter",
         "Kindertrainer"
       ],
@@ -43740,8 +43740,8 @@
     "fr": {
       "q": "Qui sont les « Yudansha » ?",
       "opts": [
-        "Détenteurs de grades kyu (sous la ceinture noire)",
-        "Les détenteurs d’un grade dan (ceinture noire et plus)",
+        "Détenteurs de grades kyu",
+        "Les détenteurs d’un grade dan",
         "Les arbitres",
         "Les entraîneurs d’enfants"
       ],
@@ -43751,8 +43751,8 @@
     "es": {
       "q": "¿Quiénes son los 'Yudansha'?",
       "opts": [
-        "Poseedores de grados kyu (por debajo del cinturón negro)",
-        "Quienes tienen grado dan (cinturón negro o superior)",
+        "Poseedores de grados kyu",
+        "Quienes tienen grado dan",
         "Los árbitros",
         "Los entrenadores de niños"
       ],
@@ -43762,8 +43762,8 @@
     "it": {
       "q": "Chi sono gli 'Yudansha'?",
       "opts": [
-        "Detentori dei gradi kyu (sotto la cintura nera)",
-        "Coloro che possiedono un grado dan (cintura nera e oltre)",
+        "Detentori dei gradi kyu",
+        "Coloro che possiedono un grado dan",
         "Gli arbitri",
         "Gli allenatori dei bambini"
       ],
@@ -43773,8 +43773,8 @@
     "pt": {
       "q": "Quem são os 'Yudansha'?",
       "opts": [
-        "Detentores de graus kyu (abaixo da faixa preta)",
-        "Quem tem grau dan (faixa preta ou superior)",
+        "Detentores de graus kyu",
+        "Quem tem grau dan",
         "Árbitros",
         "Treinadores de crianças"
       ],
@@ -43784,8 +43784,8 @@
     "ru": {
       "q": "Кто такие «Юдансха» (Yudansha)?",
       "opts": [
-        "Обладатели степеней кю (ниже чёрного пояса)",
-        "Обладатели дан (чёрный пояс и выше)",
+        "Обладатели степеней кю",
+        "Обладатели дан",
         "Судьи",
         "Тренеры детей"
       ],
@@ -44182,8 +44182,8 @@
     "sr": {
       "q": "Šta znači 'Shodan'?",
       "opts": [
-        "Prvi kyu (pojas ispod crnog)",
-        "Prvi dan (prvi stepen crnog pojasa)",
+        "Prvi kyu",
+        "Prvi dan",
         "Drugi dan",
         "Počasni dan"
       ],
@@ -44193,8 +44193,8 @@
     "en": {
       "q": "What does 'Shodan' mean?",
       "opts": [
-        "First kyu (the grade below black belt)",
-        "First dan (first degree of black belt)",
+        "First kyu",
+        "First dan",
         "Second dan",
         "Honorary dan"
       ],
@@ -44204,8 +44204,8 @@
     "de": {
       "q": "Was bedeutet „Shodan“?",
       "opts": [
-        "Erster Kyu (Grad unterhalb des Schwarzgurts)",
-        "Erster Dan (erster Grad des Schwarzgurts)",
+        "Erster Kyu",
+        "Erster Dan",
         "Zweiter Dan",
         "Ehren-Dan"
       ],
@@ -44215,8 +44215,8 @@
     "fr": {
       "q": "Que signifie « Shodan » ?",
       "opts": [
-        "Premier kyu (grade sous la ceinture noire)",
-        "Premier dan (premier grade de ceinture noire)",
+        "Premier kyu",
+        "Premier dan",
         "Deuxième dan",
         "Dan honorifique"
       ],
@@ -44226,8 +44226,8 @@
     "es": {
       "q": "¿Qué significa 'Shodan'?",
       "opts": [
-        "Primer kyu (grado por debajo del cinturón negro)",
-        "Primer dan (primer grado de cinturón negro)",
+        "Primer kyu",
+        "Primer dan",
         "Segundo dan",
         "Dan honorífico"
       ],
@@ -44237,8 +44237,8 @@
     "it": {
       "q": "Cosa significa 'Shodan'?",
       "opts": [
-        "Primo kyu (grado sotto la cintura nera)",
-        "Primo dan (primo grado di cintura nera)",
+        "Primo kyu",
+        "Primo dan",
         "Secondo dan",
         "Dan onorario"
       ],
@@ -44248,8 +44248,8 @@
     "pt": {
       "q": "O que significa 'Shodan'?",
       "opts": [
-        "Primeiro kyu (grau abaixo da faixa preta)",
-        "Primeiro dan (primeiro grau da faixa preta)",
+        "Primeiro kyu",
+        "Primeiro dan",
         "Segundo dan",
         "Dan honorário"
       ],
@@ -44259,8 +44259,8 @@
     "ru": {
       "q": "Что означает «Сёдан» (Shodan)?",
       "opts": [
-        "Первый кю (ступень ниже чёрного пояса)",
-        "Первый дан (первая ступень чёрного пояса)",
+        "Первый кю",
+        "Первый дан",
         "Второй дан",
         "Почётный дан"
       ],
@@ -44375,7 +44375,7 @@
         "Prostor za zagrevanje",
         "Takmičarska površina",
         "Prostor za sudije i zapisničare",
-        "Prostor za zvanice (Joseki)"
+        "Prostor za zvanice"
       ],
       "c": 1,
       "exp": "'Shiai' je takmičenje, a 'jo' mesto. Shiai-jo je površina na kojoj se održavaju borbe."
@@ -44386,7 +44386,7 @@
         "Warm-up area",
         "Competition area",
         "Area for referees and scorers",
-        "Area for guests (Joseki)"
+        "Area for guests"
       ],
       "c": 1,
       "exp": "'Shiai' is competition and 'jo' is place. Shiai-jo is the area where the contests are held."
@@ -44397,7 +44397,7 @@
         "Aufwärmbereich",
         "Wettkampffläche",
         "Bereich für Kampfrichter und Protokollführer",
-        "Bereich für Ehrengäste (Joseki)"
+        "Bereich für Ehrengäste"
       ],
       "c": 1,
       "exp": "„Shiai“ ist Wettkampf und „jo“ Ort. Das Shiai-jo ist die Fläche, auf der die Kämpfe stattfinden."
@@ -44408,7 +44408,7 @@
         "L’espace d’échauffement",
         "L’aire de compétition",
         "La zone des arbitres et des marqueurs",
-        "La zone des invités (Joseki)"
+        "La zone des invités"
       ],
       "c": 1,
       "exp": "« Shiai » est la compétition et « jo » le lieu. Le Shiai-jo est la surface sur laquelle ont lieu les combats."
@@ -44419,7 +44419,7 @@
         "Zona de calentamiento",
         "Área de competición",
         "Zona de árbitros y anotadores",
-        "Zona de invitados (Joseki)"
+        "Zona de invitados"
       ],
       "c": 1,
       "exp": "'Shiai' es competición y 'jo' es lugar. Shiai-jo es la superficie en la que se celebran los combates."
@@ -44430,7 +44430,7 @@
         "Area di riscaldamento",
         "Area di gara",
         "Area per arbitri e segnapunti",
-        "Area per gli ospiti (Joseki)"
+        "Area per gli ospiti"
       ],
       "c": 1,
       "exp": "'Shiai' è la gara e 'jo' il luogo. Lo Shiai-jo è l'area in cui si svolgono gli incontri."
@@ -44441,7 +44441,7 @@
         "Área de aquecimento",
         "Área de competição",
         "Área de árbitros e anotadores",
-        "Área de convidados (Joseki)"
+        "Área de convidados"
       ],
       "c": 1,
       "exp": "'Shiai' é competição e 'jo' é lugar. Shiai-jo é a área em que as lutas acontecem."
@@ -44452,7 +44452,7 @@
         "Место для разминки",
         "Соревновательная площадка",
         "Зона для судей и секретарей",
-        "Зона для гостей (Дзёсэки)"
+        "Зона для гостей"
       ],
       "c": 1,
       "exp": "«Сиай» — соревнование, а «дзё» — место. Сиай-дзё — площадка, на которой проходят схватки."
@@ -48267,10 +48267,10 @@
     "sr": {
       "q": "Šta bukvalno znače delovi izraza 'Seiryoku' i 'Zen'yo' u 'Seiryoku-zen'yo'?",
       "opts": [
-        "Seiryoku = snaga (energija), zen'yo = najbolja upotreba",
+        "Seiryoku = snaga, zen'yo = najbolja upotreba",
         "Seiryoku = pobeda, zen'yo = čast",
         "Seiryoku = telo, zen'yo = duh",
-        "Seiryoku = vežba (trening), zen'yo = pravilna upotreba"
+        "Seiryoku = vežba, zen'yo = pravilna upotreba"
       ],
       "c": 0,
       "exp": "Seiryoku-zen'yo je 'najbolja upotreba snage', jedan od dva Kanova osnovna principa."
@@ -48278,10 +48278,10 @@
     "en": {
       "q": "What do the parts 'Seiryoku' and 'Zen'yo' literally mean in 'Seiryoku-zen'yo'?",
       "opts": [
-        "Seiryoku = energy (strength), zen'yo = best use",
+        "Seiryoku = energy, zen'yo = best use",
         "Seiryoku = victory, zen'yo = honor",
         "Seiryoku = body, zen'yo = spirit",
-        "Seiryoku = practice (training), zen'yo = proper use"
+        "Seiryoku = practice, zen'yo = proper use"
       ],
       "c": 0,
       "exp": "Seiryoku-zen'yo is the 'best use of energy', one of Kano's two basic principles."
@@ -48289,10 +48289,10 @@
     "de": {
       "q": "Was bedeuten die Teile des Ausdrucks „Seiryoku“ und „Zen'yo“ in „Seiryoku-zen'yo“ wörtlich?",
       "opts": [
-        "Seiryoku = Kraft (Energie), zen'yo = beste Nutzung",
+        "Seiryoku = Kraft, zen'yo = beste Nutzung",
         "Seiryoku = Sieg, zen'yo = Ehre",
         "Seiryoku = Körper, zen'yo = Geist",
-        "Seiryoku = Übung (Training), zen'yo = richtiger Gebrauch"
+        "Seiryoku = Übung, zen'yo = richtiger Gebrauch"
       ],
       "c": 0,
       "exp": "Seiryoku-zen'yo heißt „beste Nutzung der Kraft“ und ist eines der beiden Grundprinzipien Kanos."
@@ -48300,10 +48300,10 @@
     "fr": {
       "q": "Que signifient littéralement les parties « Seiryoku » et « Zen’yo » dans « Seiryoku-zen’yo » ?",
       "opts": [
-        "Seiryoku = force (énergie), zen’yo = meilleur usage",
+        "Seiryoku = force, zen’yo = meilleur usage",
         "Seiryoku = victoire, zen’yo = honneur",
         "Seiryoku = corps, zen’yo = esprit",
-        "Seiryoku = pratique (entraînement), zen'yo = bon usage"
+        "Seiryoku = pratique, zen'yo = bon usage"
       ],
       "c": 0,
       "exp": "Le Seiryoku-zen’yo est le « meilleur usage de la force », l’un des deux principes fondamentaux de Kano."
@@ -48311,10 +48311,10 @@
     "es": {
       "q": "¿Qué significan literalmente las partes 'Seiryoku' y 'Zen'yo' en 'Seiryoku-zen'yo'?",
       "opts": [
-        "Seiryoku = fuerza (energía), zen'yo = mejor uso",
+        "Seiryoku = fuerza, zen'yo = mejor uso",
         "Seiryoku = victoria, zen'yo = honor",
         "Seiryoku = cuerpo, zen'yo = espíritu",
-        "Seiryoku = práctica (entrenamiento), zen'yo = uso correcto"
+        "Seiryoku = práctica, zen'yo = uso correcto"
       ],
       "c": 0,
       "exp": "Seiryoku-zen'yo es el 'mejor uso de la energía', uno de los dos principios básicos de Kano."
@@ -48322,10 +48322,10 @@
     "it": {
       "q": "Cosa significano letteralmente le parti 'Seiryoku' e 'Zen'yo' nell'espressione 'Seiryoku-zen'yo'?",
       "opts": [
-        "Seiryoku = forza (energia), zen'yo = miglior uso",
+        "Seiryoku = forza, zen'yo = miglior uso",
         "Seiryoku = vittoria, zen'yo = onore",
         "Seiryoku = corpo, zen'yo = spirito",
-        "Seiryoku = pratica (allenamento), zen'yo = uso corretto"
+        "Seiryoku = pratica, zen'yo = uso corretto"
       ],
       "c": 0,
       "exp": "Seiryoku-zen'yo è il 'miglior uso dell'energia', uno dei due principi fondamentali di Kano."
@@ -48333,10 +48333,10 @@
     "pt": {
       "q": "O que significam literalmente as partes 'Seiryoku' e 'Zen'yo' em 'Seiryoku-zen'yo'?",
       "opts": [
-        "Seiryoku = força (energia), zen'yo = melhor uso",
+        "Seiryoku = força, zen'yo = melhor uso",
         "Seiryoku = vitória, zen'yo = honra",
         "Seiryoku = corpo, zen'yo = espírito",
-        "Seiryoku = prática (treino), zen'yo = uso correto"
+        "Seiryoku = prática, zen'yo = uso correto"
       ],
       "c": 0,
       "exp": "Seiryoku-zen'yo é o 'melhor uso da energia', um dos dois princípios básicos de Kano."
@@ -48344,10 +48344,10 @@
     "ru": {
       "q": "Что буквально означают части выражения «Сэйрёку» (Seiryoku) и «Дзэнъё» (Zen'yo) в «Сэйрёку-дзэнъё»?",
       "opts": [
-        "Сэйрёку = сила (энергия), дзэнъё = наилучшее использование",
+        "Сэйрёку = сила, дзэнъё = наилучшее использование",
         "Сэйрёку = победа, дзэнъё = честь",
         "Сэйрёку = тело, дзэнъё = дух",
-        "Сэйрёку = практика (тренировка), дзэнъё = правильное использование"
+        "Сэйрёку = практика, дзэнъё = правильное использование"
       ],
       "c": 0,
       "exp": "Сэйрёку-дзэнъё — «наилучшее использование силы», один из двух основных принципов Кано."
@@ -48742,7 +48742,7 @@
     "sr": {
       "q": "Šta je 'Shihan'?",
       "opts": [
-        "Mlađi učenik (Kohai)",
+        "Mlađi učenik",
         "Majstor-učitelj koji je uzor drugim instruktorima",
         "Sudija",
         "Predsednik kluba"
@@ -48753,7 +48753,7 @@
     "en": {
       "q": "What is a 'Shihan'?",
       "opts": [
-        "Junior student (Kohai)",
+        "Junior student",
         "A master teacher who is a role model for other instructors",
         "A referee",
         "Club president"
@@ -48764,7 +48764,7 @@
     "de": {
       "q": "Was ist ein „Shihan“?",
       "opts": [
-        "Jüngerer Schüler (Kohai)",
+        "Jüngerer Schüler",
         "Ein Meisterlehrer, der anderen Instruktoren ein Vorbild ist",
         "Ein Kampfrichter",
         "Vereinspräsident"
@@ -48775,7 +48775,7 @@
     "fr": {
       "q": "Qu’est-ce qu’un « Shihan » ?",
       "opts": [
-        "Élève plus jeune (Kohai)",
+        "Élève plus jeune",
         "Un maître-enseignant qui sert de modèle aux autres instructeurs",
         "Un arbitre",
         "Président du club"
@@ -48786,7 +48786,7 @@
     "es": {
       "q": "¿Qué es un 'Shihan'?",
       "opts": [
-        "Alumno más joven (Kohai)",
+        "Alumno más joven",
         "Un maestro que es modelo para otros instructores",
         "Un árbitro",
         "Presidente del club"
@@ -48797,7 +48797,7 @@
     "it": {
       "q": "Che cos'è uno 'Shihan'?",
       "opts": [
-        "Allievo più giovane (Kohai)",
+        "Allievo più giovane",
         "Un maestro-insegnante che è un modello per gli altri istruttori",
         "Un arbitro",
         "Presidente del club"
@@ -48808,7 +48808,7 @@
     "pt": {
       "q": "O que é um 'Shihan'?",
       "opts": [
-        "Aluno mais novo (Kohai)",
+        "Aluno mais novo",
         "Mestre-professor que é modelo para outros instrutores",
         "Árbitro",
         "Presidente do clube"
@@ -48819,7 +48819,7 @@
     "ru": {
       "q": "Кто такой «Сихан» (Shihan)?",
       "opts": [
-        "Младший ученик (кохай)",
+        "Младший ученик",
         "Мастер-учитель, пример для других инструкторов",
         "Судья",
         "Президент клуба"
@@ -48839,8 +48839,8 @@
       "opts": [
         "Gost dojoa",
         "Učitelj",
-        "Učenik (sledbenik)",
-        "Stariji učenik (Sempai)"
+        "Učenik",
+        "Stariji učenik"
       ],
       "c": 2,
       "exp": "'Deshi' je učenik, naspram učitelja (sensei)."
@@ -48850,8 +48850,8 @@
       "opts": [
         "Guest of the dojo",
         "Teacher",
-        "Student (follower)",
-        "Senior student (Sempai)"
+        "Student",
+        "Senior student"
       ],
       "c": 2,
       "exp": "'Deshi' is a student, as opposed to the teacher (sensei)."
@@ -48861,8 +48861,8 @@
       "opts": [
         "Gast des Dojo",
         "Lehrer",
-        "Schüler (Anhänger)",
-        "Älterer Schüler (Sempai)"
+        "Schüler",
+        "Älterer Schüler"
       ],
       "c": 2,
       "exp": "„Deshi“ ist der Schüler, im Gegensatz zum Lehrer (Sensei)."
@@ -48872,8 +48872,8 @@
       "opts": [
         "Invité du dojo",
         "Professeur",
-        "Élève (disciple)",
-        "Élève plus ancien (Sempai)"
+        "Élève",
+        "Élève plus ancien"
       ],
       "c": 2,
       "exp": "« Deshi » est l’élève, par opposition au maître (sensei)."
@@ -48883,8 +48883,8 @@
       "opts": [
         "Invitado del dojo",
         "Maestro",
-        "Alumno (discípulo)",
-        "Alumno mayor (Sempai)"
+        "Alumno",
+        "Alumno mayor"
       ],
       "c": 2,
       "exp": "'Deshi' es el alumno, frente al maestro (sensei)."
@@ -48894,8 +48894,8 @@
       "opts": [
         "Ospite del dojo",
         "Maestro",
-        "Allievo (discepolo)",
-        "Allievo anziano (Sempai)"
+        "Allievo",
+        "Allievo anziano"
       ],
       "c": 2,
       "exp": "'Deshi' è l'allievo, in contrapposizione al maestro (sensei)."
@@ -48905,8 +48905,8 @@
       "opts": [
         "Convidado do dojô",
         "Professor",
-        "Aluno (discípulo)",
-        "Aluno mais velho (Sempai)"
+        "Aluno",
+        "Aluno mais velho"
       ],
       "c": 2,
       "exp": "'Deshi' é o aluno, em oposição ao professor (sensei)."
@@ -48916,8 +48916,8 @@
       "opts": [
         "Гость додзё",
         "Учитель",
-        "Ученик (последователь)",
-        "Старший ученик (сэмпай)"
+        "Ученик",
+        "Старший ученик"
       ],
       "c": 2,
       "exp": "«Дэси» — ученик, в противоположность учителю (сэнсэй)."

@@ -2759,6 +2759,7 @@ app.get('/api/admin/dashboard', adminLimiter, async (req, res) => {
         SELECT (event_data->>'totalMinutes')::int AS minutes_reached, COUNT(*) AS n
         FROM analytics_events
         WHERE event_name = 'session_heartbeat' AND created_at BETWEEN $1 AND $2
+          AND (event_data->>'totalMinutes')::int <= 120
         GROUP BY 1 ORDER BY 1
       `),
 
@@ -3078,9 +3079,9 @@ app.get('/api/admin/dashboard', adminLimiter, async (req, res) => {
       users_by_club: q(`
         SELECT COALESCE((array_agg(TRIM(club) ORDER BY (TRIM(club) = INITCAP(TRIM(club))) DESC, TRIM(club)))[1], '(bez kluba)') AS club,
           COUNT(*) AS users,
-          COUNT(*) FILTER (WHERE subscription_tier = 'premium' OR promo_premium_until > NOW()) AS premium_users
+          COUNT(*) FILTER (WHERE ${_SQL_PREMIUM_ACTIVE}) AS premium_users
         FROM users
-        GROUP BY LOWER(NULLIF(TRIM(club), '')) ORDER BY users DESC LIMIT 30
+        GROUP BY LOWER(NULLIF(REGEXP_REPLACE(TRIM(club), '^(jk|džk|dzk)[[:space:]]+', '', 'i'), '')) ORDER BY users DESC LIMIT 30
       `),
       // 06.11.2026: korisnici bez zemlje u profilu dobijaju IZVEDENU zemlju iz regiona jezika uredjaja
       // (localeRegion, salje ga v1.17+ u svakom dogadjaju). Samo citanje, nista se ne upisuje u users.
@@ -3214,7 +3215,7 @@ app.get('/api/admin/dashboard', adminLimiter, async (req, res) => {
           ) THEN 'Plaćena kupovina' ELSE 'Dodeljeno (promo/klub/admin)' END AS channel,
           COUNT(*) AS premium_users
         FROM users u
-        WHERE (u.subscription_tier = 'premium' OR u.promo_premium_until > NOW())
+        WHERE ${_SQL_PREMIUM_ACTIVE}
         GROUP BY 1 ORDER BY premium_users DESC
       `),
       // Greske po verziji app-a (14 dana) - da se odmah uoci regresija posle release-a, ne samo
