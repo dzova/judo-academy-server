@@ -1574,7 +1574,8 @@ app.get('/api/admin/users/list', adminLimiter, async (req, res) => {
               ${_SQL_EFFECTIVE_SOURCE} AS subscription_source, updated_at,
               (SELECT f.first_seen_at FROM user_first_seen f WHERE f.user_id = users.id) AS registered_at,
               (SELECT e.event_data->>'appVersion' FROM analytics_events e WHERE e.user_id = users.id AND e.event_data->>'appVersion' IS NOT NULL ORDER BY e.created_at DESC LIMIT 1) AS app_version,
-              (SELECT e.event_data->>'appBuild' FROM analytics_events e WHERE e.user_id = users.id AND e.event_data->>'appVersion' IS NOT NULL ORDER BY e.created_at DESC LIMIT 1) AS app_build
+              (SELECT e.event_data->>'appBuild' FROM analytics_events e WHERE e.user_id = users.id AND e.event_data->>'appVersion' IS NOT NULL ORDER BY e.created_at DESC LIMIT 1) AS app_build,
+              (SELECT UPPER(e.event_data->>'localeRegion') FROM analytics_events e WHERE e.user_id = users.id AND e.event_name = 'app_session_start' AND e.event_data->>'localeRegion' ~ '^[A-Za-z]{2}$' ORDER BY e.created_at DESC LIMIT 1) AS country_inferred
        FROM users
        ${whereClause}
        ORDER BY updated_at DESC NULLS LAST
