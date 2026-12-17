@@ -1575,7 +1575,7 @@ app.get('/api/admin/users/list', adminLimiter, async (req, res) => {
               (SELECT f.first_seen_at FROM user_first_seen f WHERE f.user_id = users.id) AS registered_at,
               (SELECT e.event_data->>'appVersion' FROM analytics_events e WHERE e.user_id = users.id AND e.event_data->>'appVersion' IS NOT NULL ORDER BY e.created_at DESC LIMIT 1) AS app_version,
               (SELECT e.event_data->>'appBuild' FROM analytics_events e WHERE e.user_id = users.id AND e.event_data->>'appVersion' IS NOT NULL ORDER BY e.created_at DESC LIMIT 1) AS app_build,
-              (SELECT UPPER(e.event_data->>'localeRegion') FROM analytics_events e WHERE e.user_id = users.id AND e.event_name = 'app_session_start' AND e.event_data->>'localeRegion' ~ '^[A-Za-z]{2}$' ORDER BY e.created_at DESC LIMIT 1) AS country_inferred
+              (SELECT UPPER(e.event_data->>'localeRegion') FROM analytics_events e WHERE e.user_id = users.id AND e.event_data->>'localeRegion' ~ '^[A-Za-z]{2}$' ORDER BY e.created_at DESC LIMIT 1) AS country_inferred
        FROM users
        ${whereClause}
        ORDER BY updated_at DESC NULLS LAST
@@ -3091,7 +3091,7 @@ app.get('/api/admin/dashboard', adminLimiter, async (req, res) => {
         WITH inferred AS (
           SELECT DISTINCT ON (user_id) user_id, UPPER(event_data->>'localeRegion') AS region
           FROM analytics_events
-          WHERE event_name = 'app_session_start' AND user_id IS NOT NULL
+          WHERE user_id IS NOT NULL
             AND event_data->>'localeRegion' ~ '^[A-Za-z]{2}$'
             AND created_at > NOW() - INTERVAL '90 days'
           ORDER BY user_id, created_at DESC
