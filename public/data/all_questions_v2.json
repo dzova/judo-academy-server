@@ -8270,92 +8270,92 @@
     "type": "japanski",
     "videoId": null,
     "sr": {
-      "q": "Šta je 'Ippon' kao prefiks u tehnici (npr. Ippon seoi-nage)?",
+      "q": "Šta doslovno znači reč 'Ippon' (kao u 'Ippon seoi-nage', bacanje preko ramena jednom rukom)?",
       "opts": [
-        "Jednoručna tehnika",
-        "Savršena tehnika",
-        "Tehnika za Ippon",
-        "Yuko – rezultat niži od Waza-ari"
+        "Jedan",
+        "Savršen",
+        "Pobednički",
+        "Jak"
       ],
       "c": 0,
-      "exp": "U nazivu tehnike 'Ippon' znači 'jedan' — Ippon seoi-nage je rameno bacanje sa kontrolom samo jedne (rukavne) ruke. Ne treba mešati sa Ipponom kao poenom."
+      "exp": "'Ippon' doslovno znači 'jedan'. U nazivu tehnike Ippon seoi-nage upućuje na bacanje preko ramena jednom rukom. Kao ocena, Ippon je pun poen koji završava borbu — ne treba mešati ta dva značenja."
     },
     "en": {
-      "q": "What does 'Ippon' mean as a prefix in a technique (e.g. Ippon seoi-nage)?",
+      "q": "What does the word 'Ippon' literally mean (as in 'Ippon seoi-nage', the one-arm shoulder throw)?",
       "opts": [
-        "Single-arm technique",
-        "A perfect technique",
-        "A technique that scores Ippon",
-        "Yuko – a score lower than Waza-ari"
+        "One",
+        "Perfect",
+        "Winning",
+        "Strong"
       ],
       "c": 0,
-      "exp": "Inside a technique name 'Ippon' means 'one' — Ippon seoi-nage is a shoulder throw controlling only one (sleeve) arm. Not to be confused with Ippon the score."
+      "exp": "'Ippon' literally means 'one'. In the technique name Ippon seoi-nage it points to a shoulder throw with one arm. As a score, Ippon is the full point that ends the contest — don't confuse the two."
     },
     "de": {
-      "q": "Was bedeutet 'Ippon' als Vorsilbe in einer Technik (z. B. Ippon Seoi-nage)?",
+      "q": "Was bedeutet das Wort 'Ippon' wörtlich (wie in 'Ippon seoi-nage', dem Schulterwurf mit einem Arm)?",
       "opts": [
-        "Einarmige Technik",
-        "Eine perfekte Technik",
-        "Eine Technik, die Ippon erzielt",
-        "Yuko – eine Wertung unterhalb von Waza-ari"
+        "Eins",
+        "Perfekt",
+        "Siegreich",
+        "Stark"
       ],
       "c": 0,
-      "exp": "Im Namen einer Technik bedeutet 'Ippon' 'eins' – Ippon Seoi-nage ist ein Schulterwurf, bei dem nur ein (Ärmel-)Arm kontrolliert wird. Nicht mit der Wertung Ippon verwechseln."
+      "exp": "'Ippon' bedeutet wörtlich 'eins'. Im Techniknamen Ippon seoi-nage verweist es auf einen Schulterwurf mit einem Arm. Als Wertung ist Ippon der volle Punkt, der den Kampf beendet — beides sollte man nicht verwechseln."
     },
     "fr": {
-      "q": "Que signifie 'Ippon' comme préfixe dans un nom de technique (par exemple Ippon seoi-nage) ?",
+      "q": "Que signifie littéralement le mot « Ippon » (comme dans « Ippon seoi-nage », la projection d'épaule à un bras) ?",
       "opts": [
-        "Technique à un seul bras",
-        "Une technique parfaite",
-        "Une technique qui marque Ippon",
-        "Yuko – un score inférieur à Waza-ari"
+        "Un",
+        "Parfait",
+        "Gagnant",
+        "Fort"
       ],
       "c": 0,
-      "exp": "Dans le nom d'une technique, 'Ippon' signifie 'un' — Ippon seoi-nage est une projection par-dessus l'épaule en contrôlant un seul bras (la manche). À ne pas confondre avec Ippon le score."
+      "exp": "« Ippon » signifie littéralement « un ». Dans le nom de la technique Ippon seoi-nage, il indique une projection d'épaule avec un seul bras. Comme score, l'Ippon est le point complet qui met fin au combat — il ne faut pas confondre les deux."
     },
     "es": {
-      "q": "¿Qué significa 'Ippon' como prefijo en el nombre de una técnica (por ejemplo, Ippon seoi-nage)?",
+      "q": "¿Qué significa literalmente la palabra 'Ippon' (como en 'Ippon seoi-nage', la proyección de hombro con un brazo)?",
       "opts": [
-        "Técnica de un solo brazo",
-        "Una técnica perfecta",
-        "Una técnica que marca Ippon",
-        "Yuko – una puntuación inferior al Waza-ari"
+        "Uno",
+        "Perfecto",
+        "Ganador",
+        "Fuerte"
       ],
       "c": 0,
-      "exp": "Dentro del nombre de una técnica, 'Ippon' significa 'uno'. Ippon seoi-nage es una proyección por encima del hombro que controla solo un brazo (la manga). No hay que confundirlo con Ippon como puntuación."
+      "exp": "'Ippon' significa literalmente 'uno'. En el nombre de la técnica Ippon seoi-nage indica una proyección de hombro con un solo brazo. Como puntuación, el Ippon es el punto completo que termina el combate: no hay que confundir ambos significados."
     },
     "it": {
-      "q": "Cosa significa 'Ippon' come prefisso nel nome di una tecnica (es. Ippon seoi-nage)?",
+      "q": "Che cosa significa letteralmente la parola 'Ippon' (come in 'Ippon seoi-nage', la proiezione di spalla con un braccio)?",
       "opts": [
-        "Tecnica con un solo braccio",
-        "Una tecnica perfetta",
-        "Una tecnica che vale Ippon",
-        "Yuko – un punteggio inferiore al Waza-ari"
+        "Uno",
+        "Perfetto",
+        "Vincente",
+        "Forte"
       ],
       "c": 0,
-      "exp": "Nel nome di una tecnica, 'Ippon' significa 'uno' — Ippon seoi-nage è una proiezione sulla spalla che controlla un solo braccio (la manica). Non va confuso con Ippon come punteggio."
+      "exp": "'Ippon' significa letteralmente 'uno'. Nel nome della tecnica Ippon seoi-nage indica una proiezione di spalla con un solo braccio. Come punteggio, l'Ippon è il punto pieno che conclude l'incontro: i due significati non vanno confusi."
     },
     "pt": {
-      "q": "O que significa 'Ippon' como prefixo no nome de uma técnica (por exemplo, Ippon seoi-nage)?",
+      "q": "O que significa literalmente a palavra 'Ippon' (como em 'Ippon seoi-nage', a projeção de ombro com um braço)?",
       "opts": [
-        "Técnica de um só braço",
-        "Uma técnica perfeita",
-        "Uma técnica que marca Ippon",
-        "Yuko – uma pontuação inferior ao Waza-ari"
+        "Um",
+        "Perfeito",
+        "Vencedor",
+        "Forte"
       ],
       "c": 0,
-      "exp": "Dentro do nome de uma técnica, 'Ippon' significa 'um' — o Ippon seoi-nage é uma projeção de ombro que controla apenas um braço (a manga). Não confunda com o Ippon de pontuação."
+      "exp": "'Ippon' significa literalmente 'um'. No nome da técnica Ippon seoi-nage, indica uma projeção de ombro com um só braço. Como pontuação, o Ippon é o ponto completo que encerra o combate — não confunda os dois significados."
     },
     "ru": {
-      "q": "Что означает «Иппон» как приставка в названии приёма (например, Иппон-сэои-нагэ)?",
+      "q": "Что буквально означает слово «Иппон» (как в «Иппон сэои-наге» — броске через плечо одной рукой)?",
       "opts": [
-        "Техника одной рукой",
-        "Совершенная техника",
-        "Техника, которая приносит Иппон",
-        "Юко – оценка ниже Вадза-ари"
+        "Один",
+        "Идеальный",
+        "Победный",
+        "Сильный"
       ],
       "c": 0,
-      "exp": "В названии приёма «Иппон» означает «один» — Иппон-сэои-нагэ — это бросок через плечо с контролем только одной (рукавной) руки. Не путай с оценкой Иппон."
+      "exp": "«Иппон» буквально означает «один». В названии приёма Иппон сэои-наге оно указывает на бросок через плечо одной рукой. Как оценка, Иппон — полное очко, завершающее схватку; не путайте эти два значения."
     },
     "c": 0
   },
@@ -13970,92 +13970,92 @@
     "type": "situacija",
     "videoId": null,
     "sr": {
-      "q": "U Golden Scoreu si umoran i Uke aktivno napada. Šta NE smeš raditi?",
+      "q": "U Golden Scoreu si umoran, a Uke aktivno napada. Šta je NAJPAMETNIJI pristup?",
       "opts": [
-        "Napadati po svaku cenu čak i iz loše pozicije",
-        "Birati trenutak za napad pažljivo",
-        "Izaći na ivicu da kontrolišeš prostor",
-        "Koristiti energiju Ukeovog napada za kontra tehniku"
+        "Pažljivo birati trenutak i iskoristiti Ukeov napad za kontru",
+        "Napadati po svaku cenu, čak i iz loše pozicije",
+        "Izbegavati hvat i ostati pasivan do kraja",
+        "Namerno izaći sa tatamija da dobiješ na vremenu"
       ],
       "c": 0,
-      "exp": "Rizikovati loš ulaz u produžetku znači dati Ukeu priliku za kontrabacanje ili da poen osvoji na tvojoj grešci. Pažljivo biranje trenutka je važnije nego ikad — kvalitet, ne kvantitet napada."
+      "exp": "U produžetku loš ulaz daje Ukeu priliku za kontru ili da poen osvoji na tvojoj grešci. Pasivnost i namerno izlaženje sa tatamija kažnjavaju se Shido-om. Najbolji pristup je pažljivo birati trenutak i iskoristiti Ukeov napad — kvalitet, ne kvantitet napada."
     },
     "en": {
-      "q": "In Golden Score you are tired and Uke is actively attacking. What must you NOT do?",
+      "q": "In Golden Score you are tired and Uke is attacking actively. What is the SMARTEST approach?",
       "opts": [
-        "Attack at any cost even from a poor position",
-        "Choose the moment to attack carefully",
-        "Move to the edge to control space",
-        "Use the energy of Uke's attack for a counter technique"
+        "Choose the moment carefully and use Uke's attack for a counter",
+        "Attack at any cost, even from a poor position",
+        "Avoid grips and stay passive until the end",
+        "Step off the mat on purpose to gain time"
       ],
       "c": 0,
-      "exp": "In overtime, risking a poor entry means giving Uke a chance for a counter throw or scoring from your mistake. Careful timing is more important than ever — quality, not quantity of attacks."
+      "exp": "In overtime, a poor entry gives Uke a chance to counter or to score from your mistake. Passivity and stepping out on purpose are penalised with Shido. The best approach is to pick the moment carefully and use Uke's attack — quality, not quantity of attacks."
     },
     "de": {
-      "q": "Im Golden Score bist du müde und Uke greift aktiv an. Was darfst du NICHT tun?",
+      "q": "Im Golden Score bist du müde und Uke greift aktiv an. Was ist der KLÜGSTE Ansatz?",
       "opts": [
-        "Um jeden Preis angreifen, auch aus einer schlechten Position",
-        "Den richtigen Moment zum Angreifen sorgfältig wählen",
-        "Zur Seite gehen, um den Raum zu kontrollieren",
-        "Die Energie von Ukes Angriff für eine Kontertechnik nutzen"
+        "Den Moment sorgfältig wählen und Ukes Angriff für einen Konter nutzen",
+        "Um jeden Preis angreifen, auch aus schlechter Position",
+        "Griffe vermeiden und bis zum Ende passiv bleiben",
+        "Absichtlich die Matte verlassen, um Zeit zu gewinnen"
       ],
       "c": 0,
-      "exp": "In der Verlängerung riskiert ein schlechtes Eindrehen, dass Uke einen Konter landet oder von deinem Fehler profitiert. Sorgfältiges Timing ist jetzt wichtiger denn je – Qualität, nicht Quantität der Angriffe."
+      "exp": "In der Verlängerung gibt ein schlechter Angriff Uke die Chance zum Konter oder zu einer Wertung durch deinen Fehler. Passivität und absichtliches Verlassen der Matte werden mit Shido bestraft. Der beste Ansatz: den Moment sorgfältig wählen und Ukes Angriff nutzen — Qualität, nicht Quantität der Angriffe."
     },
     "fr": {
-      "q": "En Golden Score, tu es fatigué et Uke attaque activement. Que ne dois-tu surtout PAS faire ?",
+      "q": "En Golden Score, tu es fatigué et Uke attaque activement. Quelle est l'approche la plus INTELLIGENTE ?",
       "opts": [
+        "Choisir soigneusement le moment et utiliser l'attaque d'Uke pour un contre",
         "Attaquer à tout prix, même depuis une mauvaise position",
-        "Choisir soigneusement le bon moment pour attaquer",
-        "Te déplacer vers le bord pour contrôler l'espace",
-        "Utiliser l'énergie de l'attaque d'Uke pour une technique de contre"
+        "Éviter les prises et rester passif jusqu'à la fin",
+        "Sortir volontairement du tatami pour gagner du temps"
       ],
       "c": 0,
-      "exp": "En prolongation, risquer une mauvaise entrée, c'est donner à Uke une chance de contre ou de marquer sur ton erreur. Le bon timing est plus important que jamais — la qualité des attaques prime sur la quantité."
+      "exp": "En prolongation, une mauvaise entrée donne à Uke l'occasion de contrer ou de marquer sur ton erreur. La passivité et la sortie volontaire du tatami sont sanctionnées par un Shido. La meilleure approche est de choisir soigneusement le moment et d'utiliser l'attaque d'Uke — la qualité, pas la quantité d'attaques."
     },
     "es": {
-      "q": "En Golden Score estás cansado y Uke ataca con fuerza. ¿Qué NO debes hacer?",
+      "q": "En el Golden Score estás cansado y Uke ataca activamente. ¿Cuál es el enfoque MÁS INTELIGENTE?",
       "opts": [
-        "Atacar a toda costa aunque sea desde una mala posición",
-        "Elegir con cuidado el momento para atacar",
-        "Moverte hacia el borde para controlar el espacio",
-        "Usar la energía del ataque de Uke para una técnica de contraataque"
+        "Elegir con cuidado el momento y usar el ataque de Uke para un contraataque",
+        "Atacar a toda costa, incluso desde una mala posición",
+        "Evitar los agarres y permanecer pasivo hasta el final",
+        "Salir del tatami a propósito para ganar tiempo"
       ],
       "c": 0,
-      "exp": "En la prórroga, arriesgarse con una mala entrada es darle a Uke la oportunidad de un contraataque o de puntuar con tu error. El momento oportuno importa más que nunca: calidad, no cantidad de ataques."
+      "exp": "En la prórroga, una mala entrada le da a Uke la oportunidad de contraatacar o de puntuar por tu error. La pasividad y salir a propósito del tatami se penalizan con Shido. El mejor enfoque es elegir con cuidado el momento y aprovechar el ataque de Uke: calidad, no cantidad de ataques."
     },
     "it": {
-      "q": "Nel Golden Score sei stanco e Uke sta attaccando con forza. Cosa NON devi fare?",
+      "q": "Nel Golden Score sei stanco e Uke attacca attivamente. Qual è l'approccio più INTELLIGENTE?",
       "opts": [
-        "Attaccare a tutti i costi anche da una posizione sfavorevole",
-        "Scegliere con cura il momento per attaccare",
-        "Spostarti verso il bordo per controllare lo spazio",
-        "Usare l'energia dell'attacco di Uke per una tecnica di contro"
+        "Scegliere con cura il momento e usare l'attacco di Uke per un contrattacco",
+        "Attaccare a ogni costo, anche da una posizione sfavorevole",
+        "Evitare le prese e restare passivo fino alla fine",
+        "Uscire volontariamente dal tatami per guadagnare tempo"
       ],
       "c": 0,
-      "exp": "Nel tempo supplementare, rischiare un'entrata sbagliata significa dare a Uke la possibilità di fare un contro o di segnare grazie al tuo errore. Il tempismo è più importante che mai: conta la qualità degli attacchi, non la quantità."
+      "exp": "Nel tempo supplementare, un ingresso sbagliato dà a Uke la possibilità di contrattaccare o di segnare grazie al tuo errore. La passività e l'uscita volontaria dal tatami sono punite con Shido. L'approccio migliore è scegliere con cura il momento e sfruttare l'attacco di Uke: qualità, non quantità di attacchi."
     },
     "pt": {
-      "q": "No Golden Score, você está cansado e o Uke está atacando ativamente. O que você NÃO deve fazer?",
+      "q": "No Golden Score você está cansado e o Uke ataca ativamente. Qual é a abordagem MAIS INTELIGENTE?",
       "opts": [
-        "Atacar a qualquer custo mesmo a partir de uma posição fraca",
-        "Escolher bem o momento para atacar",
-        "Ir para a beira da área para controlar o espaço",
-        "Usar a energia do ataque do Uke para um contragolpe"
+        "Escolher o momento com cuidado e usar o ataque do Uke para um contra-ataque",
+        "Atacar a todo custo, mesmo de uma posição ruim",
+        "Evitar as pegadas e ficar passivo até o fim",
+        "Sair do tatame de propósito para ganhar tempo"
       ],
       "c": 0,
-      "exp": "Na prorrogação, arriscar uma entrada ruim significa dar ao Uke a chance de um contragolpe ou de pontuar com o seu erro. Escolher bem o momento é mais importante do que nunca — qualidade, não quantidade de ataques."
+      "exp": "Na prorrogação, uma entrada ruim dá ao Uke a chance de contra-atacar ou de pontuar com o seu erro. A passividade e sair do tatame de propósito são punidas com Shido. A melhor abordagem é escolher o momento com cuidado e aproveitar o ataque do Uke — qualidade, não quantidade de ataques."
     },
     "ru": {
-      "q": "В Голден Скор ты устал, а Укэ активно атакует. Чего делать НЕ нужно?",
+      "q": "В Голден Скор ты устал, а Укэ активно атакует. Какой подход САМЫЙ РАЗУМНЫЙ?",
       "opts": [
-        "Атаковать любой ценой даже из невыгодного положения",
-        "Тщательно выбирать момент для атаки",
-        "Смещаться к краю, чтобы контролировать пространство",
-        "Использовать энергию атаки Укэ для контрприёма"
+        "Тщательно выбирать момент и использовать атаку Укэ для контрприёма",
+        "Атаковать любой ценой, даже из плохой позиции",
+        "Избегать захватов и оставаться пассивным до конца",
+        "Нарочно выйти за пределы татами, чтобы выиграть время"
       ],
       "c": 0,
-      "exp": "В овертайме неудачный вход — это шанс для Укэ выполнить контрбросок или получить очко на твоей ошибке. Чувство момента важнее, чем когда-либо: важно качество атак, а не их количество."
+      "exp": "В дополнительное время плохой вход даёт Укэ шанс на контрприём или на оценку из-за твоей ошибки. Пассивность и умышленный выход с татами наказываются Шидо. Лучший подход — тщательно выбирать момент и использовать атаку Укэ: важно качество, а не количество атак."
     },
     "c": 0
   },
@@ -21285,94 +21285,94 @@
     "type": "situacija",
     "videoId": null,
     "sr": {
-      "q": "U Golden Scoreu uspešno kontriraš tehnikom O-soto-gaeshi. Šta mora biti zadovoljeno da bi bila bodovana?",
+      "q": "U Golden Scoreu kontriraš tehnikom O-soto-gaeshi, ali Uke samo posrne i ne pada jasno. Da li se kontra boduje?",
       "opts": [
-        "Mora biti potpuno bacanje sa Ukeom na leđima",
-        "Kontra mora biti kontrolisana, a pad jasan",
-        "Kontra se ne boduje ako Uke padne na bok",
-        "Dovoljno je da Uke dodirne tatami kolenom"
+        "Ne — kontra se boduje samo ako izazove jasan, kontrolisan pad",
+        "Da — svaka kontra odmah odlučuje Golden Score",
+        "Da — dovoljno je da Uke dodirne tatami kolenom",
+        "Da — sudija daje Waza-ari za pokušaj"
       ],
-      "c": 1,
-      "exp": "Isti kriterijumi kao u regularnom vremenu važe i u Golden Scoreu. Za Ippon: Uke pada uglavnom na leđa sa snagom, brzinom i kontrolom. Za Waza-ari: pada ka leđima, ali nedostaje jedan element Ippona. Za Yuko: pada na bok. Kontra koja samo pomera protivnika bez jasnog pada se ne boduje — a u Golden Scoreu prvi bod odmah donosi pobedu."
+      "c": 0,
+      "exp": "Isti kriterijumi kao u regularnom vremenu važe i u Golden Scoreu. Ippon: Uke pada uglavnom na leđa sa snagom, brzinom i kontrolom. Waza-ari: pada ka leđima, ali nedostaje jedan element Ippona. Kontra koja samo pomera protivnika bez jasnog pada se ne boduje — a u Golden Scoreu prvi poen odmah pobeđuje."
     },
     "en": {
-      "q": "In Golden Score you successfully counter with O-soto-gaeshi. What must be satisfied for it to be scored?",
+      "q": "In Golden Score you counter with O-soto-gaeshi, but Uke only stumbles and does not fall clearly. Is the counter scored?",
       "opts": [
-        "It must be a complete throw with Uke on their back",
-        "The counter must be controlled and the fall clear",
-        "A counter is not scored if Uke lands on his side",
-        "It is enough for Uke to touch the mat with a knee"
+        "No — a counter scores only if it produces a clear, controlled fall",
+        "Yes — any counter wins Golden Score at once",
+        "Yes — it is enough for Uke to touch the mat with a knee",
+        "Yes — the referee gives Waza-ari for the attempt"
       ],
-      "c": 1,
-      "exp": "The same criteria as in regular time apply in Golden Score. For Ippon: Uke lands largely on the back with force, speed and control. For Waza-ari: Uke lands toward the back but one element of Ippon is missing. For Yuko: on the side. A counter that merely moves the opponent without a clear fall is not scored — and in Golden Score the first score wins immediately."
+      "c": 0,
+      "exp": "The same criteria apply in Golden Score as in regular time. Ippon: Uke lands largely on the back with force, speed and control. Waza-ari: Uke lands toward the back but one element of Ippon is missing. A counter that only moves the opponent without a clear fall is not scored — and in Golden Score the first score wins immediately."
     },
     "de": {
-      "q": "Im Golden Score konterst du erfolgreich mit O-soto-gaeshi. Was muss erfüllt sein, damit er gewertet wird?",
+      "q": "Im Golden Score konterst du mit O-soto-gaeshi, aber Uke stolpert nur und fällt nicht klar. Wird der Konter gewertet?",
       "opts": [
-        "Es muss ein vollständiger Wurf sein, bei dem Uke auf dem Rücken landet",
-        "Der Konter muss kontrolliert und der Fall klar sein",
-        "Ein Konter zählt nicht, wenn Uke auf die Seite fällt",
-        "Es genügt, wenn Uke die Matte mit dem Knie berührt"
+        "Nein — ein Konter zählt nur, wenn er einen klaren, kontrollierten Fall bewirkt",
+        "Ja — jeder Konter entscheidet den Golden Score sofort",
+        "Ja — es genügt, wenn Uke die Matte mit einem Knie berührt",
+        "Ja — der Kampfrichter gibt Waza-ari für den Versuch"
       ],
-      "c": 1,
-      "exp": "Im Golden Score gelten dieselben Kriterien wie in der regulären Zeit. Für Ippon: Uke fällt mit Kraft, Schnelligkeit und Kontrolle weitgehend auf den Rücken. Für Waza-ari: Er fällt in Richtung Rücken, doch ein Ippon-Element fehlt. Für Yuko: auf die Seite. Ein Konter, der den Gegner nur bewegt, ohne einen klaren Fall zu erzeugen, wird nicht gewertet – und im Golden Score entscheidet die erste Wertung sofort."
+      "c": 0,
+      "exp": "Im Golden Score gelten dieselben Kriterien wie in der regulären Kampfzeit. Ippon: Uke landet überwiegend auf dem Rücken mit Kraft, Schnelligkeit und Kontrolle. Waza-ari: Uke landet in Richtung Rücken, aber ein Element des Ippon fehlt. Ein Konter, der den Gegner nur bewegt, ohne klaren Fall, wird nicht gewertet — und im Golden Score gewinnt die erste Wertung sofort."
     },
     "fr": {
-      "q": "En Golden Score, tu réussis un contre avec O-soto-gaeshi. Que faut-il pour qu'il soit marqué ?",
+      "q": "En Golden Score, tu contres avec O-soto-gaeshi, mais Uke trébuche seulement sans tomber clairement. Le contre est-il marqué ?",
       "opts": [
-        "Ce doit être une projection complète avec Uke sur le dos",
-        "Le contre doit être contrôlé et la chute nette",
-        "Un contre ne marque pas si Uke tombe sur le côté",
-        "Il suffit qu'Uke touche le tatami avec un genou"
+        "Non — un contre ne marque que s'il provoque une chute claire et contrôlée",
+        "Oui — tout contre gagne immédiatement le Golden Score",
+        "Oui — il suffit qu'Uke touche le tatami avec un genou",
+        "Oui — l'arbitre donne Waza-ari pour la tentative"
       ],
-      "c": 1,
-      "exp": "Les mêmes critères qu'en temps normal s'appliquent en Golden Score. Pour l'Ippon : Uke tombe en grande partie sur le dos avec force, vitesse et contrôle. Pour le Waza-ari : il tombe vers le dos, mais il manque un élément de l'Ippon. Pour le Yuko : il tombe sur le côté. Un contre qui ne fait que déplacer l'adversaire sans chute nette n'est pas marqué – et en Golden Score, le premier score l'emporte immédiatement."
+      "c": 0,
+      "exp": "Les mêmes critères s'appliquent en Golden Score qu'en temps normal. Ippon : Uke tombe en grande partie sur le dos avec force, vitesse et contrôle. Waza-ari : Uke tombe vers le dos, mais il manque un élément de l'Ippon. Un contre qui déplace seulement l'adversaire sans chute claire n'est pas marqué — et en Golden Score, le premier score gagne immédiatement."
     },
     "es": {
-      "q": "En Golden Score contraatacas con éxito con O-soto-gaeshi. ¿Qué condiciones deben cumplirse para que sea puntuado?",
+      "q": "En el Golden Score contraatacas con O-soto-gaeshi, pero Uke solo tropieza y no cae con claridad. ¿Puntúa el contraataque?",
       "opts": [
-        "Debe ser una proyección completa con Uke sobre su espalda",
-        "El contraataque debe ser controlado y la caída clara",
-        "Un contraataque no puntúa si Uke cae de lado",
-        "Basta con que Uke toque el tatami con la rodilla"
+        "No — un contraataque puntúa solo si produce una caída clara y controlada",
+        "Sí — cualquier contraataque gana el Golden Score al instante",
+        "Sí — basta con que Uke toque el tatami con una rodilla",
+        "Sí — el árbitro da Waza-ari por el intento"
       ],
-      "c": 1,
-      "exp": "Se aplican los mismos criterios que en el tiempo reglamentario. Para Ippon: Uke cae en gran parte sobre la espalda con fuerza, velocidad y control. Para Waza-ari: cae hacia la espalda, pero falta un elemento del Ippon. Para Yuko: cae de costado. Un contraataque que solo desplaza al adversario sin una caída clara no puntúa, y en el Golden Score la primera puntuación gana de inmediato."
+      "c": 0,
+      "exp": "En el Golden Score se aplican los mismos criterios que en el tiempo reglamentario. Ippon: Uke cae en gran parte de espaldas con fuerza, velocidad y control. Waza-ari: Uke cae hacia la espalda, pero falta un elemento del Ippon. Un contraataque que solo desplaza al oponente sin una caída clara no puntúa — y en el Golden Score la primera puntuación gana de inmediato."
     },
     "it": {
-      "q": "In Golden Score riesci a contrattaccare con O-soto-gaeshi. Cosa deve succedere perché venga assegnato un punteggio?",
+      "q": "Nel Golden Score contrattacchi con O-soto-gaeshi, ma Uke inciampa soltanto e non cade in modo chiaro. Il contrattacco viene valutato?",
       "opts": [
-        "Deve essere una proiezione completa con Uke sulla schiena",
-        "Il contrattacco deve essere controllato e la caduta netta",
-        "Un contrattacco non è valutato se Uke cade di lato",
-        "Basta che Uke tocchi il tatami con un ginocchio"
+        "No — un contrattacco vale solo se provoca una caduta chiara e controllata",
+        "Sì — qualsiasi contrattacco vince subito il Golden Score",
+        "Sì — basta che Uke tocchi il tatami con un ginocchio",
+        "Sì — l'arbitro assegna Waza-ari per il tentativo"
       ],
-      "c": 1,
-      "exp": "Valgono gli stessi criteri del tempo regolamentare. Per l'Ippon: Uke cade in gran parte sulla schiena con forza, velocità e controllo. Per il Waza-ari: cade verso la schiena, ma manca un elemento dell'Ippon. Per lo Yuko: cade di lato. Un contrattacco che si limita a spostare l'avversario senza una caduta chiara non viene valutato, e nel Golden Score il primo punteggio vince subito."
+      "c": 0,
+      "exp": "Nel Golden Score valgono gli stessi criteri del tempo regolamentare. Ippon: Uke cade in gran parte sulla schiena con forza, velocità e controllo. Waza-ari: Uke cade verso la schiena, ma manca un elemento dell'Ippon. Un contrattacco che sposta soltanto l'avversario senza una caduta chiara non viene valutato — e nel Golden Score il primo punto vince subito."
     },
     "pt": {
-      "q": "No Golden Score, você consegue fazer um contragolpe com O-soto-gaeshi. O que é necessário para ser pontuado?",
+      "q": "No Golden Score você contra-ataca com O-soto-gaeshi, mas o Uke apenas tropeça e não cai claramente. O contra-ataque pontua?",
       "opts": [
-        "Precisa ser uma projeção completa com o Uke caído de costas",
-        "O contragolpe deve ser controlado e a queda clara",
-        "Um contra-ataque não pontua se Uke cair de lado",
-        "Basta que Uke toque o tatame com o joelho"
+        "Não — um contra-ataque só pontua se provocar uma queda clara e controlada",
+        "Sim — qualquer contra-ataque vence o Golden Score na hora",
+        "Sim — basta o Uke tocar o tatame com um joelho",
+        "Sim — o árbitro dá Waza-ari pela tentativa"
       ],
-      "c": 1,
-      "exp": "Valem os mesmos critérios do tempo regulamentar. Para o Ippon: o Uke cai em grande parte sobre as costas com força, velocidade e controle. Para o Waza-ari: cai em direção às costas, mas falta um elemento do Ippon. Para o Yuko: cai de lado. Um contra-ataque que apenas desloca o adversário, sem uma queda clara, não pontua, e no Golden Score a primeira pontuação vence imediatamente."
+      "c": 0,
+      "exp": "No Golden Score valem os mesmos critérios do tempo regulamentar. Ippon: o Uke cai em grande parte de costas, com força, velocidade e controle. Waza-ari: o Uke cai em direção às costas, mas falta um elemento do Ippon. Um contra-ataque que apenas desloca o oponente, sem queda clara, não pontua — e no Golden Score a primeira pontuação vence imediatamente."
     },
     "ru": {
-      "q": "В Голден Скор ты успешно делаешь контрбросок О-сото-гаэси. Что должно быть выполнено, чтобы он был засчитан?",
+      "q": "В Голден Скор ты контратакуешь приёмом О-сото-гаэси, но Укэ лишь спотыкается и не падает чётко. Засчитывается ли контрприём?",
       "opts": [
-        "Это должен быть полноценный бросок, при котором Укэ падает на спину",
-        "Контрбросок должен быть контролируемым, а падение — чётким",
-        "Контрприём не оценивается, если Укэ упал на бок",
-        "Достаточно, чтобы Укэ коснулся татами коленом"
+        "Нет — контрприём засчитывается только при чётком, контролируемом падении",
+        "Да — любой контрприём сразу выигрывает Голден Скор",
+        "Да — достаточно, чтобы Укэ коснулся татами коленом",
+        "Да — судья даёт Вадза-ари за попытку"
       ],
-      "c": 1,
-      "exp": "В Голден Скор действуют те же критерии, что и в основное время. Иппон: Укэ падает в основном на спину с силой, скоростью и контролем. Вадза-ари: падает в сторону спины, но не хватает одного элемента иппона. Юко: падает на бок. Контрприём, который лишь сдвигает соперника без чёткого падения, не засчитывается, а в Голден Скор первая оценка сразу приносит победу."
+      "c": 0,
+      "exp": "В Голден Скор действуют те же критерии, что и в основное время. Иппон: Укэ падает преимущественно на спину с силой, скоростью и контролем. Вадза-ари: Укэ падает в сторону спины, но не хватает одного элемента Иппона. Контрприём, который лишь сдвигает соперника без чёткого падения, не засчитывается — а в Голден Скор первая оценка сразу приносит победу."
     },
-    "c": 1
+    "c": 0
   },
   {
     "level": 2,

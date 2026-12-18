@@ -1670,6 +1670,47 @@ function _loadStaticJsonCache(fileName, label) {
   }
 }
 const _quizDataCache = _loadStaticJsonCache('all_questions_v2.json', 'quiz pitanja');
+
+// DODATAK (18.12.2026): pomocna funkcija za admin analitiku kviza - broj odgovora i tacnih po (pitanje, jezik)
+// u poslednjih 30 dana. Mapira qtext (prvih 90 znakova prevedenog pitanja) na indeks pitanja iz kviz fajla.
+// Odgovori na stari/izmenjeni tekst pitanja se ne prepoznaju i izostavljaju se.
+const _QUIZ_LANGS = ['sr', 'en', 'de', 'fr', 'es', 'it', 'pt', 'ru'];
+async function _quizLangStats() {
+  let quiz = _quizDataCache;
+  if (!quiz) quiz = JSON.parse(fs.readFileSync(path.join(__dirname, 'public', 'data', 'all_questions_v2.json'), 'utf-8'));
+  const key = (lang, t) => lang + '|' + String(t || '').slice(0, 90);
+  const map = new Map();
+  const dup = new Set();
+  quiz.forEach((qq, idx) => {
+    for (const L of _QUIZ_LANGS) {
+      const k = key(L, qq[L] && qq[L].q);
+      if (map.has(k) && map.get(k) !== idx) dup.add(k);
+      map.set(k, idx);
+    }
+  });
+  const r = await db.query(`
+    SELECT event_data->>'lang' AS lang, event_data->>'qtext' AS qtext, COUNT(*)::int AS n,
+      (COUNT(*) FILTER (WHERE (event_data->>'correct')::boolean = true))::int AS ok
+    FROM analytics_events
+    WHERE event_name = 'quiz_answer' AND created_at > now() - interval '30 days'
+      AND event_data->>'qtext' IS NOT NULL
+    GROUP BY 1, 2`);
+  const agg = new Map();
+  for (const row of r.rows) {
+    const lang = _QUIZ_LANGS.includes(row.lang) ? row.lang : null;
+    let idx;
+    if (lang) { const k = key(lang, row.qtext); if (!dup.has(k)) idx = map.get(k); }
+    else { // nepoznat jezik: probaj sve jezike
+      for (const L of _QUIZ_LANGS) { const k = key(L, row.qtext); if (map.has(k) && !dup.has(k)) { idx = map.get(k); break; } }
+    }
+    if (idx === undefined) continue;
+    const L = lang || 'sr';
+    const k2 = idx + '|' + L;
+    const o = agg.get(k2) || { idx, lang: L, n: 0, ok: 0 };
+    o.n += row.n; o.ok += row.ok; agg.set(k2, o);
+  }
+  return { quiz, rows: [...agg.values()] };
+}
 const _randoriDataCache = _loadStaticJsonCache('randori_db_v2.json', 'randori baza');
 const _recnikDataCache = _loadStaticJsonCache('recnik_v1.json', 'recnik (glosar)');
 const _tehnikaDataCache = _loadStaticJsonCache('tehnika_db_v2.json', 'tehnika baza');
@@ -2946,15 +2987,67 @@ app.get('/api/admin/dashboard', adminLimiter, async (req, res) => {
       // pomaze sadrzajnom timu da nadje konkretno lose formulisano pitanje. Zahteva 'qtext' polje u
       // 'quiz_answer' eventu (dodato uz ovu izmenu) - prazno dok se ne objavi nova verzija app-a.
       // HAVING >= 5 da izbaci sum od pitanja odgovorenih samo jednom-dvaput.
-      content_quiz_hardest_questions: q(`
-        SELECT event_data->>'type' AS category, event_data->>'qtext' AS question_excerpt,
-          COUNT(*) AS total_answers,
-          ROUND(100.0 * COUNT(*) FILTER (WHERE (event_data->>'correct')::boolean = true) / COUNT(*), 1) AS accuracy_pct
-        FROM analytics_events
-        WHERE event_name = 'quiz_answer' AND created_at > now() - interval '30 days'
-          AND event_data->>'qtext' IS NOT NULL
-        GROUP BY 1, 2 HAVING COUNT(*) >= 5 ORDER BY accuracy_pct ASC LIMIT 20
-      `),
+      // IZMENJENO (18.12.2026): "najtezija pitanja" se agregiraju PO PITANJU preko svih jezika (ranije je
+      // qtext = prevedeni tekst, pa je lista bila skoro samo pt). Veza qtext -> pitanje ide preko prvih
+      // 90 znakova teksta pitanja na svakom od 8 jezika iz all_questions_v2.json.
+      content_quiz_hardest_questions: async () => {
+        try {
+          const st = await _quizLangStats();
+          const per = new Map();
+          for (const r of st.rows) {
+            const o = per.get(r.idx) || { idx: r.idx, total: 0, ok: 0, langs: new Set() };
+            o.total += r.n; o.ok += r.ok; o.langs.add(r.lang); per.set(r.idx, o);
+          }
+          return [...per.values()].filter(o => o.total >= 5)
+            .map(o => ({
+              question_no: o.idx,
+              category: st.quiz[o.idx].type || null,
+              question_excerpt: String(st.quiz[o.idx].sr?.q || '').slice(0, 90),
+              total_answers: o.total,
+              accuracy_pct: Math.round(1000 * o.ok / o.total) / 10,
+              languages: o.langs.size,
+            }))
+            .sort((x, y) => x.accuracy_pct - y.accuracy_pct || y.total_answers - x.total_answers)
+            .slice(0, 20);
+        } catch (err) { return { error: err.message }; }
+      },
+      // DODATAK (18.12.2026): isto pitanje, ali po jeziku - prikazuje samo (pitanje, jezik) parove sa
+      // tacnoscu ispod praga (40%) i >=5 odgovora, uz tacnost istog pitanja na ostalim jezicima.
+      // Ako je jezik mnogo losiji od ostalih (>=25 p.p.) -> "moguc los prevod".
+      content_quiz_lang_suspects: async () => {
+        try {
+          const st = await _quizLangStats();
+          const per = new Map();
+          for (const r of st.rows) {
+            const o = per.get(r.idx) || { total: 0, ok: 0 };
+            o.total += r.n; o.ok += r.ok; per.set(r.idx, o);
+          }
+          const out = [];
+          for (const r of st.rows) {
+            if (r.n < 5) continue;
+            const acc = 100 * r.ok / r.n;
+            if (acc >= 40) continue;
+            const t = per.get(r.idx);
+            const nOther = t.total - r.n;
+            const otherAcc = nOther > 0 ? 100 * (t.ok - r.ok) / nOther : null;
+            let flag = 'tesko pitanje';
+            if (nOther < 10) flag = 'malo podataka za poredjenje';
+            else if (otherAcc - acc >= 25) flag = 'MOGUC LOS PREVOD';
+            out.push({
+              question_no: r.idx,
+              lang: r.lang,
+              question_excerpt: String(st.quiz[r.idx][r.lang]?.q || st.quiz[r.idx].sr?.q || '').slice(0, 80),
+              total_answers: r.n,
+              accuracy_pct: Math.round(10 * acc) / 10,
+              other_langs_answers: nOther,
+              other_langs_pct: otherAcc === null ? null : Math.round(10 * otherAcc) / 10,
+              verdict: flag,
+            });
+          }
+          const rank = v => v === 'MOGUC LOS PREVOD' ? 0 : 1;
+          return out.sort((x, y) => rank(x.verdict) - rank(y.verdict) || x.accuracy_pct - y.accuracy_pct).slice(0, 40);
+        } catch (err) { return { error: err.message }; }
+      },
       // IZMENJENO (22.09.2026, korisnikov zahtev): spojeno sa tacnoscu odgovora (ranije samo views).
       // Zahteva 'randori_answer' event (dodato u index.html uz ovu izmenu, ranije se tacnost
       // pratila SAMO lokalno na uredjaju, nikad nije slata na server) - dok se ne objavi nova verzija
@@ -3093,15 +3186,27 @@ app.get('/api/admin/dashboard', adminLimiter, async (req, res) => {
           FROM analytics_events
           WHERE user_id IS NOT NULL
             AND event_data->>'localeRegion' ~ '^[A-Za-z]{2}$'
-            AND created_at > NOW() - INTERVAL '90 days'
           ORDER BY user_id, created_at DESC
+        ),
+        base AS (
+          -- 17.12.2026: uneta i izvedena zemlja u JEDNOJ liniji. Uneta zemlja je "🇧🇷 Brazil" (zastavica +
+          -- naziv): iz zastavice (dva regional-indicator znaka) se vadi ISO kod, pa se spaja sa izvedenim kodom.
+          -- Uneta zemlja bez zastavice (slobodan tekst) ostaje kakva je.
+          SELECT NULLIF(TRIM(u.country), '') AS entered,
+                 CASE
+                   WHEN NULLIF(TRIM(u.country), '') IS NOT NULL
+                        AND ascii(substr(TRIM(u.country), 1, 1)) BETWEEN 127462 AND 127487
+                     THEN chr(ascii(substr(TRIM(u.country), 1, 1)) - 127397)
+                          || chr(ascii(substr(TRIM(u.country), 2, 1)) - 127397)
+                   WHEN NULLIF(TRIM(u.country), '') IS NULL THEN i.region
+                 END AS code
+          FROM users u
+          LEFT JOIN inferred i ON i.user_id = u.id
         )
-        SELECT COALESCE(NULLIF(TRIM(u.country), ''),
-                        CASE WHEN i.region IS NOT NULL THEN '(izvedeno) ' || i.region END,
-                        '(bez zemlje)') AS country,
-               COUNT(*) AS users
-        FROM users u
-        LEFT JOIN inferred i ON i.user_id = u.id
+        SELECT COALESCE(code, entered, '(bez zemlje)') AS country,
+               COUNT(*) AS users,
+               COUNT(*) FILTER (WHERE entered IS NULL AND code IS NOT NULL) AS izvedeno
+        FROM base
         GROUP BY 1 ORDER BY users DESC LIMIT 30
       `),
 
