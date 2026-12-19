@@ -1575,6 +1575,7 @@ app.get('/api/admin/users/list', adminLimiter, async (req, res) => {
               (SELECT f.first_seen_at FROM user_first_seen f WHERE f.user_id = users.id) AS registered_at,
               (SELECT e.event_data->>'appVersion' FROM analytics_events e WHERE e.user_id = users.id AND e.event_data->>'appVersion' IS NOT NULL ORDER BY e.created_at DESC LIMIT 1) AS app_version,
               (SELECT e.event_data->>'appBuild' FROM analytics_events e WHERE e.user_id = users.id AND e.event_data->>'appVersion' IS NOT NULL ORDER BY e.created_at DESC LIMIT 1) AS app_build,
+              COALESCE(questions_today, 0) AS lim_sensei, COALESCE(scouting_questions_today, 0) AS lim_scouting, COALESCE(journal_ai_today, 0) AS lim_journal,
               (SELECT UPPER(e.event_data->>'localeRegion') FROM analytics_events e WHERE e.user_id = users.id AND e.event_data->>'localeRegion' ~ '^[A-Za-z]{2}$' ORDER BY e.created_at DESC LIMIT 1) AS country_inferred
        FROM users
        ${whereClause}
@@ -2739,6 +2740,35 @@ app.get('/api/admin/dashboard', adminLimiter, async (req, res) => {
         FROM analytics_events
         WHERE event_name = 'premium_checkout_confirmed' AND created_at > now() - interval '90 days'
         GROUP BY 1
+      `),
+      // DODATAK (19.12.2026, korisnikov zahtev): koliko je svaki FREE korisnik potrosio od limita koji bi
+      // inace bio Premium-only/ogranicen: Sensei 5x, Scouting 3x, Dnevnik AI 3x (dozivotno za Free, vidi
+      // /api/sensei/limit/me). Brojaci su kolone u users tabeli. Za korisnike koji su ranije bili Premium
+      // brojac je dnevni (resetuje se) pa vrednost ne mora biti tacna dozivotna.
+      paywall_free_limit_usage: q(`
+        SELECT f.feature, COUNT(*) AS free_users,
+          COUNT(*) FILTER (WHERE f.used > 0) AS used_any,
+          COUNT(*) FILTER (WHERE f.used >= f.lim) AS exhausted
+        FROM (
+          SELECT 'Sensei (5x)' AS feature, COALESCE(questions_today, 0) AS used, 5 AS lim FROM users WHERE NOT ${_SQL_PREMIUM_ACTIVE}
+          UNION ALL SELECT 'Scouting (3x)', COALESCE(scouting_questions_today, 0), 3 FROM users WHERE NOT ${_SQL_PREMIUM_ACTIVE}
+          UNION ALL SELECT 'Dnevnik AI (3x)', COALESCE(journal_ai_today, 0), 3 FROM users WHERE NOT ${_SQL_PREMIUM_ACTIVE}
+        ) f
+        GROUP BY f.feature ORDER BY f.feature
+      `),
+      paywall_free_limit_users: q(`
+        SELECT LEFT(id::text, 8) AS user_id, username,
+          LEAST(COALESCE(questions_today, 0), 5) || '/5' AS sensei,
+          LEAST(COALESCE(scouting_questions_today, 0), 3) || '/3' AS scouting,
+          LEAST(COALESCE(journal_ai_today, 0), 3) || '/3' AS journal,
+          ((COALESCE(questions_today, 0) >= 5)::int + (COALESCE(scouting_questions_today, 0) >= 3)::int + (COALESCE(journal_ai_today, 0) >= 3)::int) AS exhausted_features,
+          (SELECT COUNT(*) FROM analytics_events e WHERE e.user_id = users.id AND e.event_name = 'premium_modal_view' AND e.created_at > now() - interval '30 days') AS paywall_views_30d,
+          TO_CHAR(updated_at, 'YYYY-MM-DD') AS last_active
+        FROM users
+        WHERE NOT ${_SQL_PREMIUM_ACTIVE}
+          AND COALESCE(questions_today, 0) + COALESCE(scouting_questions_today, 0) + COALESCE(journal_ai_today, 0) > 0
+        ORDER BY exhausted_features DESC, (COALESCE(questions_today, 0) + COALESCE(scouting_questions_today, 0) + COALESCE(journal_ai_today, 0)) DESC
+        LIMIT 100
       `),
       paywall_retarget_candidates: q(`
         SELECT user_id, COUNT(*) AS paywall_hits, MAX(created_at) AS last_hit
