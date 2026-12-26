@@ -975,6 +975,21 @@ app.post('/api/billing/refresh', _requireAuth, async (req, res) => {
     }
     res.json({ success: true, active: true, expires_at: result.expiresAt, state: result.state });
   } catch (err) {
+    // FIX (26.12.2026, v1.19, logovi): Google Play vraca 410 "subscription purchase is no longer available for
+    // query because it has been expired for too long" za odavno istekle pretplate. To je ocekivano stanje
+    // (pretplata je istekla), ne greska servera: ranije je zavrsavalo kao HTTP 500, a throttle se nije upisivao
+    // pa je klijent odmah ponavljao poziv. Sada: spusti Play izvor na free, upisi throttle i vrati active:false.
+    const _gMsg = String((err && err.message) || '');
+    if ((err && (err.code === 410 || err.status === 410)) || /expired for too long/i.test(_gMsg)) {
+      try {
+        _billingRefreshThrottle.set(userId, Date.now());
+        const promoUntil = await _markPlayInactive(userId, 'refresh_expired_too_long', 'EXPIRED_TOO_LONG');
+        if (promoUntil) return res.json({ success: true, active: true, expires_at: promoUntil, promo: true });
+        return res.json({ success: true, active: false, state: 'SUBSCRIPTION_STATE_EXPIRED' });
+      } catch (err2) {
+        return _sendServerError(res, err2, 'billing][osvezavanje410');
+      }
+    }
     _sendServerError(res, err, 'billing][osvezavanje');
   }
 });
@@ -3238,6 +3253,29 @@ app.get('/api/admin/dashboard', adminLimiter, async (req, res) => {
                COUNT(*) FILTER (WHERE entered IS NULL AND code IS NOT NULL) AS izvedeno
         FROM base
         GROUP BY 1 ORDER BY users DESC LIMIT 30
+      `),
+
+      // ---------- PODSETNICI (26.12.2026, v1.19) ----------
+      // Funnel lokalnih podsetnika iz vec postojecih eventa (notif_permission_state, notif_soft_prompt,
+      // notif_permission_result, notif_scheduled, notif_opened) u poslednjih 30 dana. Beleze se samo za
+      // prijavljene korisnike. 'users' = jedinstveni korisnici, 'events' = ukupno dogadjaja.
+      notif_funnel: q(`
+        SELECT label, COUNT(DISTINCT user_id) AS users, COUNT(*) AS events FROM (
+          SELECT 'dozvola (stanje): ' || COALESCE(event_data->>'state', '?') AS label, user_id
+            FROM analytics_events WHERE event_name = 'notif_permission_state' AND created_at > now() - interval '30 days'
+          UNION ALL
+          SELECT 'kartica: ' || COALESCE(event_data->>'action', '?') || ' (' || COALESCE(event_data->>'source', '?') || ')', user_id
+            FROM analytics_events WHERE event_name = 'notif_soft_prompt' AND created_at > now() - interval '30 days'
+          UNION ALL
+          SELECT 'sistemski dijalog: ' || CASE WHEN event_data->>'granted' = 'true' THEN 'odobreno' ELSE 'odbijeno' END, user_id
+            FROM analytics_events WHERE event_name = 'notif_permission_result' AND created_at > now() - interval '30 days'
+          UNION ALL
+          SELECT 'zakazano: ' || COALESCE(event_data->>'type', '?'), user_id
+            FROM analytics_events WHERE event_name = 'notif_scheduled' AND created_at > now() - interval '30 days'
+          UNION ALL
+          SELECT 'otvoreno iz podsetnika: ' || COALESCE(event_data->>'type', '?') || CASE WHEN COALESCE(event_data->>'v', '') <> '' THEN ' / ' || (event_data->>'v') ELSE '' END, user_id
+            FROM analytics_events WHERE event_name = 'notif_opened' AND created_at > now() - interval '30 days'
+        ) t GROUP BY label ORDER BY label
       `),
 
       // ---------- RAST / GROWTH (22.09.2026, korisnikov zahtev - dodatni predlozi) ----------

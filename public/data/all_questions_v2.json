@@ -10740,94 +10740,94 @@
     "type": "filozofija",
     "videoId": null,
     "sr": {
-      "q": "Šta Kano podrazumeva pod 'maksimalnom efikasnošću' van tatamija?",
+      "q": "Šta je prema Kanou krajnji cilj vežbanja džudoa?",
       "opts": [
-        "Primena principa optimalne efikasnosti na sva životna područja",
-        "Primena principa jedino u oblasti borilačkih veština",
-        "Metod bržeg i jačeg treniranja za bolje rezultate",
-        "Pravilo da se uvek štedi energija i izbegava napor"
+        "Osvojiti što više turnira",
+        "Usavršiti sebe i doprineti društvu",
+        "Postati najjači borac u klubu",
+        "Naučiti da se brani na ulici"
       ],
-      "c": 0,
-      "exp": "Kano nije mislio samo na džudo! Seiryoku-zenyo = koristi energiju i um optimalno u poslu, učenju, porodici. Džudo kao filozofija života."
+      "c": 1,
+      "exp": "Kano je džudo video kao put usavršavanja: treniraš da postaneš bolji čovek i da doprineseš svetu oko sebe, a ne samo da pobeđuješ."
     },
     "en": {
-      "q": "What does Kano mean by 'maximum efficiency' beyond the Tatami?",
+      "q": "According to Kano, what is the final goal of judo practice?",
       "opts": [
-        "Applying the principle of maximum efficiency to every area of life",
-        "Applying the principle only within the field of martial arts",
-        "A method of training faster and harder to achieve better results",
-        "A rule to always save energy and avoid effort"
+        "To win as many tournaments as possible",
+        "To perfect yourself and benefit society",
+        "To become the strongest fighter in the club",
+        "To learn to defend yourself on the street"
       ],
-      "c": 0,
-      "exp": "Kano was not thinking of judo alone! Seiryoku-zenyo = use energy and mind optimally in work, study, family. Judo as a life philosophy."
+      "c": 1,
+      "exp": "Kano saw judo as a path of self-improvement: you train to become a better person and to contribute to the world around you, not only to win."
     },
     "de": {
-      "q": "Was meint Kano mit 'höchster Wirksamkeit' über die Tatami hinaus?",
+      "q": "Was ist nach Kano das letzte Ziel des Judotrainings?",
       "opts": [
-        "Das Prinzip der höchsten Wirksamkeit auf jeden Bereich des Lebens anwenden",
-        "Das Prinzip nur im Bereich der Kampfkünste anwenden",
-        "Eine Methode, schneller und härter zu trainieren, um bessere Ergebnisse zu erzielen",
-        "Die Regel, immer Energie zu sparen und Anstrengung zu meiden"
+        "So viele Turniere wie möglich gewinnen",
+        "Sich selbst vervollkommnen und der Gesellschaft nützen",
+        "Der stärkste Kämpfer im Verein werden",
+        "Lernen, sich auf der Straße zu verteidigen"
       ],
-      "c": 0,
-      "exp": "Kano dachte nicht nur an Judo! Seiryoku-zenyo = Energie und Geist optimal einsetzen – bei der Arbeit, beim Lernen, in der Familie. Judo als Lebensphilosophie."
+      "c": 1,
+      "exp": "Kano sah Judo als Weg der Selbstverbesserung: Man trainiert, um ein besserer Mensch zu werden und zur Welt um sich herum beizutragen, nicht nur um zu gewinnen."
     },
     "fr": {
-      "q": "Qu'entend Kano par 'efficacité maximale' au-delà du Tatami ?",
+      "q": "Selon Kano, quel est le but ultime de la pratique du judo ?",
       "opts": [
-        "Appliquer le principe d'efficacité maximale à tous les domaines de la vie",
-        "Appliquer le principe uniquement dans le domaine des arts martiaux",
-        "Une méthode pour s'entraîner plus vite et plus fort afin d'obtenir de meilleurs résultats",
-        "La règle d'économiser toujours son énergie et d'éviter l'effort"
+        "Gagner le plus de tournois possible",
+        "Se perfectionner et être utile à la société",
+        "Devenir le combattant le plus fort du club",
+        "Apprendre à se défendre dans la rue"
       ],
-      "c": 0,
-      "exp": "Kano ne pensait pas qu'au judo ! Seiryoku-zenyo = utiliser son énergie et son esprit de façon optimale au travail, dans les études, en famille. Le judo comme philosophie de vie."
+      "c": 1,
+      "exp": "Kano voyait le judo comme une voie de perfectionnement : on s'entraîne pour devenir une meilleure personne et contribuer au monde qui nous entoure, pas seulement pour gagner."
     },
     "es": {
-      "q": "¿Qué quiere decir Kano con 'máxima eficacia' más allá del Tatami?",
+      "q": "Según Kano, ¿cuál es el objetivo final de la práctica del judo?",
       "opts": [
-        "Aplicar el principio de máxima eficacia a todos los ámbitos de la vida",
-        "Aplicar el principio únicamente dentro del campo de las artes marciales",
-        "Un método para entrenar más rápido y más duro y obtener mejores resultados",
-        "Una regla de ahorrar siempre energía y evitar el esfuerzo"
+        "Ganar el mayor número de torneos posible",
+        "Perfeccionarse a uno mismo y beneficiar a la sociedad",
+        "Convertirse en el luchador más fuerte del club",
+        "Aprender a defenderse en la calle"
       ],
-      "c": 0,
-      "exp": "¡Kano no pensaba solo en el judo! Seiryoku-zenyo = usar la energía y la mente de forma óptima en el trabajo, el estudio y la familia. El judo como filosofía de vida."
+      "c": 1,
+      "exp": "Kano veía el judo como un camino de superación: se entrena para ser mejor persona y contribuir al mundo que nos rodea, no solo para ganar."
     },
     "it": {
-      "q": "Cosa intende Kano con 'massima efficacia' al di là del Tatami?",
+      "q": "Secondo Kano, qual è lo scopo ultimo della pratica del judo?",
       "opts": [
-        "Applicare il principio della massima efficacia a ogni area della vita",
-        "Applicare il principio solo nell'ambito delle arti marziali",
-        "Un metodo per allenarsi più velocemente e intensamente per ottenere risultati migliori",
-        "La regola di risparmiare sempre energia ed evitare lo sforzo"
+        "Vincere più tornei possibile",
+        "Perfezionare sé stessi e giovare alla società",
+        "Diventare il combattente più forte del club",
+        "Imparare a difendersi per strada"
       ],
-      "c": 0,
-      "exp": "Kano non pensava solo al judo! Seiryoku-zenyo = usare energia e mente in modo ottimale nel lavoro, nello studio, in famiglia. Il judo come filosofia di vita."
+      "c": 1,
+      "exp": "Kano vedeva il judo come una via di miglioramento: ci si allena per diventare persone migliori e contribuire al mondo che ci circonda, non solo per vincere."
     },
     "pt": {
-      "q": "O que Kano quer dizer com 'máxima eficácia' fora do Tatame?",
+      "q": "Segundo Kano, qual é o objetivo final da prática do judô?",
       "opts": [
-        "Aplicar o princípio da máxima eficácia a todas as áreas da vida",
-        "Aplicar o princípio apenas dentro das artes marciais",
-        "Um método de treinar mais rápido e com mais intensidade para ter melhores resultados",
-        "A regra de poupar sempre energia e evitar esforço"
+        "Ganhar o maior número possível de torneios",
+        "Aperfeiçoar-se e beneficiar a sociedade",
+        "Tornar-se o lutador mais forte do clube",
+        "Aprender a se defender na rua"
       ],
-      "c": 0,
-      "exp": "Kano não estava pensando só no judô! Seiryoku-zenyo = usar a energia e a mente da melhor forma no trabalho, nos estudos e na família. O judô como filosofia de vida."
+      "c": 1,
+      "exp": "Kano via o judô como um caminho de aperfeiçoamento: treina-se para ser uma pessoa melhor e contribuir com o mundo ao redor, não apenas para vencer."
     },
     "ru": {
-      "q": "Что Кано имел в виду под «максимальной эффективностью» за пределами Татами?",
+      "q": "Какова, по Кано, конечная цель занятий дзюдо?",
       "opts": [
-        "Применять принцип максимальной эффективности в каждой сфере жизни",
-        "Применять этот принцип только в области боевых искусств",
-        "Метод тренировок: заниматься быстрее и интенсивнее ради лучших результатов",
-        "Правило всегда беречь силы и избегать усилий"
+        "Выиграть как можно больше турниров",
+        "Совершенствовать себя и приносить пользу обществу",
+        "Стать самым сильным бойцом в клубе",
+        "Научиться защищаться на улице"
       ],
-      "c": 0,
-      "exp": "Кано думал не только о дзюдо! Сэйрёку-дзэнъё = использовать энергию и разум оптимально в работе, учёбе, семье. Дзюдо как философия жизни."
+      "c": 1,
+      "exp": "Кано видел в дзюдо путь самосовершенствования: тренируются, чтобы стать лучше как человек и приносить пользу миру вокруг, а не только чтобы побеждать."
     },
-    "c": 0
+    "c": 1
   },
   {
     "level": 3,
@@ -44182,10 +44182,10 @@
     "sr": {
       "q": "Šta znači 'Shodan'?",
       "opts": [
-        "Prvi kyu",
-        "Prvi dan",
-        "Drugi dan",
-        "Počasni dan"
+        "Prvi kyu stepen",
+        "Prvi dan stepen",
+        "Drugi dan stepen",
+        "Počasni dan stepen"
       ],
       "c": 1,
       "exp": "'Sho' je prvi, a 'dan' stepen. Shodan je prvi crni pojas."
